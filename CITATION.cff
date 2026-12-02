@@ -6,7 +6,7 @@ type: dataset
 authors:
   - family-names: "Wolff"
     given-names: "Fernanda"
-version: "v1"
+version: "v.1.1"
 date-released: "2026-12-02"
 license: "CC-BY-SA-4.0"
 repository-code: "https://github.com/fernandaalvaf/ZenonArchive"

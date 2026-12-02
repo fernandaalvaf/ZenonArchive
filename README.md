@@ -22,8 +22,8 @@ the edge and node lists they were built from are (see [`notebooks/README.md`](no
 
 ## How to cite
 
-Wolff, F. 2026. *ZenonArchive: The Zenon Database and the Code of Exploring the Zenon Archive*. Version v1.0.
-Zenodo. https://doi.org/10.5281/zenodo.24755179
+Wolff, F. 2026. *ZenonArchive: The Zenon Database and the Code of Exploring the Zenon Archive*. Version v.1.1.
+Zenodo. https://doi.org/10.5281/zenodo.24758193
 
 To cite all versions, use the concept DOI https://doi.org/10.5281/zenodo.8185081, which always resolves to the latest
 version. An earlier record of this repository (2023, published under the name Alvares Freire, containing only a single
