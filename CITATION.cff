@@ -1,15 +1,18 @@
 cff-version: 1.2.0
 message: "If you use this database or code, please cite it as below."
 title: "ZenonArchive: the Zenon database and the code of Exploring the Zenon Archive"
+abstract: "A relational database of the 829 papyri of the Zenon archive in the Cairo Museum (P.Cair.Zen.), the people and places they mention and the interactions and relationships between those people, with the notebooks that produce the charts and tables of the book Exploring the Zenon Archive."
 type: dataset
 authors:
   - family-names: "Wolff"
     given-names: "Fernanda"
+version: "v1"
+date-released: "2026-12-02"
+license: "CC-BY-SA-4.0"
 repository-code: "https://github.com/fernandaalvaf/ZenonArchive"
-license:
-  - CC-BY-SA-4.0
-  - MIT
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.8185082
-    description: "Version 1 (2023)"
+keywords:
+  - papyrology
+  - Zenon archive
+  - Ptolemaic Egypt
+  - social network analysis
+  - digital humanities
