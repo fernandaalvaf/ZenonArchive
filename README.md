@@ -22,9 +22,12 @@ the edge and node lists they were built from are (see [`notebooks/README.md`](no
 
 ## How to cite
 
-Version 1 (2023, published under the name Alvares Freire): Alvares Freire, F. *fernandaalvaf/ZenonArchive: V1*. Zenodo.
-https://doi.org/10.5281/zenodo.8185082. Each GitHub release receives its own Zenodo DOI; see
-[`CITATION.cff`](CITATION.cff).
+Wolff, F. 2026. *ZenonArchive: The Zenon Database and the Code of Exploring the Zenon Archive*. Version v1.0.
+Zenodo. https://doi.org/10.5281/zenodo.24755179
+
+To cite all versions, use the concept DOI https://doi.org/10.5281/zenodo.8185081, which always resolves to the latest
+version. An earlier record of this repository (2023, published under the name Alvares Freire, containing only a single
+notebook) is https://doi.org/10.5281/zenodo.8185082. See also [`CITATION.cff`](CITATION.cff).
 
 ## Use of AI tools
 
