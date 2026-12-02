@@ -155,6 +155,7 @@ TMID,Content,Sentence,Request Type,Request Verb
 815,letter,None,None,None
 816,letter,None,None,None
 817,letter,"πρεσβευ|gap=unknown| τῆς καινῆς , καλῶς οὖ[ν] [ποιήσεις]",καλῶς (οὖν) ποιήσεις,παραγίγνομαι
+818,letter,None,None,None
 819,contract,None,None,None
 820,letter,None,None,None
 821,letter,None,None,None
@@ -470,10 +471,10 @@ TMID,Content,Sentence,Request Type,Request Verb
 1127,letter,None,None,None
 1128,letter,καλῶς οὖν ποιήσε[ις] [ἵ]να μηθεὶς αὐτὸν,καλῶς (οὖν) ποιήσεις,ἀδικέω
 1129,letter,κα-λῶς ποιήσις*,καλῶς (οὖν) ποιήσεις,μεταπέμπω
-1130,petition,None,None,None
+1130,letter,None,None,None
 1131,petition,None,None,None
 1132,letter,None,None,None
-1133,letter,None,None,None
+1133,petition,None,None,None
 1134,letter,σὺ οὖν καλῶς ἂν ποήσαις*,καλῶς ἂν (οὖν) ποιήσαις,γράφω
 1135,letter,None,None,None
 1136,petition/letter,"καλῶς ἂν ποιήσαις , εἰ καί σοι",καλῶς ἂν (οὖν) ποιήσαις,δοκέω
@@ -590,7 +591,7 @@ TMID,Content,Sentence,Request Type,Request Verb
 1251,petition,None,None,None
 1252,petition,None,None,None
 1253,petition,None,None,None
-1254,petition,None,None,None
+1254,letter,None,None,None
 1255,petition,None,None,None
 1256,letter,[κα]λ̣ῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,σπουδάζω
 1257,petition,None,None,None
@@ -837,7 +838,6 @@ TMID,Content,Sentence,Request Type,Request Verb
 2296,list,None,None,None
 2373,account,None,None,None
 2413,letter,καλ[ῶς] ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,γράφω
-2426,letter,None,None,None
+2426,petition,None,None,None
 2456,account,None,None,None
 4205,contract,None,None,None
-18825,contract,None,None,None

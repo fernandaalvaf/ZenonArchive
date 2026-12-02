@@ -1,6 +1,5 @@
 Unnamed: 0,TMID,Phrase,Phrase position,Opening Formula,Genre,Content
-804,18825,"Φ̣[λα]υ̣ίοις̣ Ἑρμ̣α̣υ̣ῶτι Ἀβρααμίο(υ) καὶ Ἀνο(υ)φίῳ Ὥρο(υ) , κεφαλαιωταῖς [κ]α̣ὶ ὁμοτέχνῃ ἡμῶν ἀπὸ κώμης Ἀφροδίτης τοῦ Ἀνταιοπολίτου νομοῦ , κοινότης τῶν ἀγρευτῶν τῶν καὶ διαφερόντων τῷ ἐνδόξῳ οἴκῳ τῆς αὐτῆς κώμης Ἀφροδίτης πρὸς τὴν ὑπογραφὴν τῶν εἰδότων καὶ <ὑπὲρ> τῶν μὴ εἰδότων ὑπογραψάντων , χαίρ(ειν).",2,DAT NOM χαίρειν,contract,contract
-1511,2426,Ζήνωνι χαίρειν Ἀπο|gap=unknown|,1,NOM DAT χαίρειν,declaration,letter
+1511,2426,Ζήνωνι χαίρειν Ἀπο|gap=unknown|,1,NOM DAT χαίρειν,declaration,petition
 1717,1654,Ζήνωνι χα[ίρει]ν |gap=1||gap=unknown|ν,1,NOM DAT χαίρειν,declaration,petition
 2167,681,Ἀπολ[λων]ίωι χαίρειν Δημήτριος.,1,DAT χαίρειν NOM,declaration,letter
 2168,694,Ἀπολλωνίωι χαίρειν Ζωίλος Ἀσ̣π̣έ̣ν̣[δ]ι̣ο̣ς τ[ῶν] |gap=unknown|,1,DAT χαίρειν NOM,declaration,petition
@@ -38,8 +37,8 @@ Unnamed: 0,TMID,Phrase,Phrase position,Opening Formula,Genre,Content
 2200,1119,Ζήνωνι χαίρειν Πα-ῆσις.,1,DAT χαίρειν NOM,declaration,letter
 2201,1120,ὑπόμνημα Ζήνωνι παρὰ Παθιώφιος.,1,ὑπόμνημα DAT παρὰ GEN,declaration,petition
 2202,1121,Ζήνωνι χαίρειν Πᾶις.,1,DAT χαίρειν NOM,declaration,letter
-2203,1130,"Ζήνωνι χαίρειν Παῶσις ὁ πατὴρ Ὥρου τοῦ κοντωτίτου Ἀπολλωνίου , ὃς καὶ λα-βών με τῆς χερὸς* ἔδωκέν σοι καὶ σὺ ἔλεγες ὅτι , ἐάν τίς σε ἀδικῆι , ἀνάγγελλέ μοι.",1,DAT χαίρειν NOM,declaration,petition
-2204,1133,Ζήνωνι χαίρειν Πετενοῦρις Σαμῶυς οἱ ὑοφορβοί.,1,DAT χαίρειν NOM,declaration,letter
+2203,1130,"Ζήνωνι χαίρειν Παῶσις ὁ πατὴρ Ὥρου τοῦ κοντωτίτου Ἀπολλωνίου , ὃς καὶ λα-βών με τῆς χερὸς* ἔδωκέν σοι καὶ σὺ ἔλεγες ὅτι , ἐάν τίς σε ἀδικῆι , ἀνάγγελλέ μοι.",1,DAT χαίρειν NOM,declaration,letter
+2204,1133,Ζήνωνι χαίρειν Πετενοῦρις Σαμῶυς οἱ ὑοφορβοί.,1,DAT χαίρειν NOM,declaration,petition
 2205,1136,Ζήνωνι χαίρειν Πετοβάσ-τις περιστεροτρόφος.,1,DAT χαίρειν NOM,declaration,petition/letter
 2206,1138,Ζήνωνι χαίρειν Πεττυκᾶμις ὁ κεραμεὺς ἀφʼ Ἱερᾶς Νήσου.,1,DAT χαίρειν NOM,declaration,letter
 2207,1147,[Ζήνω]νι χαίρειν Σομοῆλ̣[ις] [φύλ]αξ ἐκ Φιλαδελφείας.,1,DAT χαίρειν NOM,declaration,letter
@@ -47,7 +46,7 @@ Unnamed: 0,TMID,Phrase,Phrase position,Opening Formula,Genre,Content
 2209,1165,Ζήνωνι χαίρειν Χεσθ|gap=unknown|,1,NOM DAT χαίρειν,declaration,petition
 2210,1234,Ζήνωνι χ[αίρειν] |gap=unknown|,1,NOM DAT χαίρειν,declaration,petition
 2211,1251,βασιλεῖ Πτολεμαίωι χαίρε[ιν] |gap=unknown|,1,NOM DAT χαίρειν,declaration,petition
-2212,1254,Ζήνωνι χαίρειν Νικία[ς] [.],1,DAT χαίρειν NOM,declaration,petition
+2212,1254,Ζήνωνι χαίρειν Νικία[ς] [.],1,DAT χαίρειν NOM,declaration,letter
 2213,1258,|gap=unknown| [χαίρειν] [Ἰν]αρῶς μάχιμος |gap=7|ι̣ος.,2,DAT χαίρειν NOM,declaration,petition
 2214,1259,Ζήνωνι χαίρειν |gap=1||gap=unknown|εσθαι,1,NOM DAT χαίρειν,declaration,petition
 2215,1260,Ζήνωνι χαίρειν̣ |gap=2||gap=6| [κα]ὶ Φατρῆς οἱ γεωργοῦντες τὸ |gap=1||gap=unknown|,1,DAT χαίρειν NOM,declaration,petition
@@ -181,6 +180,7 @@ Unnamed: 0,TMID,Phrase,Phrase position,Opening Formula,Genre,Content
 9253,813,[Ἀπολ]λώνιος Ζήνω̣[νι] [χαί]ρ̣ε̣ιν.,1,NOM DAT χαίρειν,letter,letter
 9254,815,Ἀπολλώνιος Ζήνωνι χαίρε̣ι̣ν.,1,NOM DAT χαίρειν,letter,letter
 9255,816,[Ἀ]πολλώνιος Ζήνω[νι] [χαίρειν].,1,NOM DAT χαίρειν,letter,letter
+9256,818,ὑπόμνημα Ζήνωνι παρὰ Κομοάπιος.,1,ὑπόμνημα DAT παρὰ GEN,letter,letter
 9257,820,Σῶσος Ζήνωνι χαίρειν |gap=unknown|,1,NOM DAT χαίρειν,letter,letter
 9258,823,Ἀπολλ[ώνιος] [Ζήνωνι] [χαίρ]ειν.,1,NOM DAT χαίρειν,letter,letter
 9259,825,[Ἀπο]λλώνιος Ζήνωνι χαίρειν.,1,NOM DAT χαίρειν,letter,letter

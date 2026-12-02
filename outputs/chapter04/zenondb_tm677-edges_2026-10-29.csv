@@ -1,5 +1,5 @@
 Source,Target,Type,Id,Label,Class,ClassStd,Valence,Status
-1358,1757,Directed,237,Demetrios writes a letter to Zenon,communication,communication,Neutral,Declared
+1358,1757,Directed,237,Demetrios writes a letter to Zenon,communication,communication,neutral,declared
 2605,1757,Directed,278,Nikades gives the letter to Zenon,service,work,neutral,declared
 1358,2605,Directed,559,Demetrios gives the letter to Nikadas,service,work,neutral,declared
 1757,2605,Directed,585,Zenon gives Nikadas 150 dr.,resources,resource,positive,deduced

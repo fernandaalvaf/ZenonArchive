@@ -13,7 +13,7 @@ tables of the book.
 |---|---|
 | [`database/`](database/) | the Zenon database: 20 tables as CSV (the published form), the schema and the saved queries |
 | [`notebooks/`](notebooks/) | one folder per book chapter with the notebooks and scripts that make its charts and tables |
-| [`data/`](data/) | the input files of the notebooks: frozen snapshots of the database and of external sources, as they were when the figures were made |
+| [`data/`](data/) | the other input files of the notebooks: data collected from external sources and hand annotations |
 | [`outputs/`](outputs/) | what the notebooks and scripts produce (figures, tables, edge lists for Gephi) |
 | `Tools/Graph_Papovertime/` | the notebook of version 1 (2023), kept as it was |
 
@@ -57,8 +57,8 @@ text types, request formulas, corrections).
 
 | Source | What it provides here | Terms |
 |---|---|---|
-| [Trismegistos](https://www.trismegistos.org) (Depauw and Gheldof 2014) | TM numbers of texts, people (TM Per), attestations (TM Ref), functions and places (TM Geo), with their metadata (`DocumentsT`, `PeopleT`, `AttestationsT`, `PeoplesfunctionsT`, `FunctionsT`, `GeoT`, `ResidencesT`, `FathersT`); the snapshots in `data/chapter05/` and `data/chapter08/attestations_2022/` | CC BY-SA 4.0; published with the permission of the Trismegistos team |
-| Trismegistos Petitions; Baetens (2020) | petition formats and functions (`Baetens`, `data/chapter06/baetens_2020/`) | CC BY-SA 4.0; published with the permission of the Trismegistos team |
+| [Trismegistos](https://www.trismegistos.org) (Depauw and Gheldof 2014) | TM numbers of texts, people (TM Per), attestations (TM Ref), functions and places (TM Geo), with their metadata (`DocumentsT`, `PeopleT`, `AttestationsT`, `PeoplesfunctionsT`, `FunctionsT`, `GeoT`, `ResidencesT`, `FathersT`), and the family relationships of `KinshipT`; the snapshots in `data/chapter05/` and `data/chapter08/attestations_2022/` | CC BY-SA 4.0; published with the permission of the Trismegistos team |
+| Trismegistos Petitions; Baetens (2020) | petition formats and functions (`Baetens`) | CC BY-SA 4.0; published with the permission of the Trismegistos team |
 | [papyri.info](https://papyri.info): Duke Databank of Documentary Papyri (DDbDP) and Heidelberger Gesamtverzeichnis (HGV) | Greek texts and translations quoted in `EdgesT` and `DocumentsT`, links to papyri.info | CC BY 3.0 |
 | Keersmaekers, annotated corpus of the documentary papyri ([duke-nlp](https://github.com/alekkeersmaekers/duke-nlp); Keersmaekers et al. 2019) | words with morphology and lemma (`Wordsfinal`); the corpus read by `letters.ipynb`, which is not included | annotation CC BY-SA 4.0, texts CC BY 3.0 |
 | [ORBIS](https://orbis.stanford.edu) (Scheidel 2020) | travel times between Thebes and Alexandria, typed into the chapter 5 notebook (Fig. 18) | cited as a source; no ORBIS data files are included |

@@ -2,7 +2,7 @@
 
     from paths import SOURCE, PRODUCED, DATABASE, chapter, out
 
-  * inputs: data/ (frozen snapshots the figures were made from) and database/csv/
+  * inputs: database/csv/ (the Zenon database) and data/ (external data and hand annotations)
   * outputs: outputs/, or the folder named in the environment variable THESIS_OUT
     (use it for a test run that must not overwrite outputs/)
 """

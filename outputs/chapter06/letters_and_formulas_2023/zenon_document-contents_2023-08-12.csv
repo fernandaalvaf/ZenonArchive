@@ -152,6 +152,7 @@ TMID,Content
 815,letter
 816,letter
 817,letter
+818,letter
 819,contract
 820,letter
 821,letter
@@ -461,10 +462,10 @@ TMID,Content
 1127,letter
 1128,letter
 1129,letter
-1130,petition
+1130,letter
 1131,petition
 1132,letter
-1133,letter
+1133,petition
 1134,letter
 1135,letter
 1136,petition/letter
@@ -580,7 +581,7 @@ TMID,Content
 1251,petition
 1252,petition
 1253,petition
-1254,petition
+1254,letter
 1255,petition
 1256,letter
 1257,petition
@@ -824,7 +825,6 @@ TMID,Content
 2296,list
 2373,account
 2413,letter
-2426,letter
+2426,petition
 2456,account
 4205,contract
-18825,contract

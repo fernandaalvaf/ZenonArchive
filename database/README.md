@@ -17,9 +17,10 @@ indexes and relationships in SQL (SQLite), for loading the CSV files into a data
 | `FunctionsT` | 188 | functions and occupations (Trismegistos function IDs) |
 | `PeoplesfunctionsT` | 2,819 | person–function links, per attestation |
 | `FathersT` | 319 | patronymics (person → father) |
+| `KinshipT` | 385 | family relationships between people of the corpus (father/child, siblings, household), collected from Trismegistos and checked by hand; used for the networks of chapter 8 |
 | `ResidencesT` | 1,042 | person → place |
 | `GeoT` | 125 | places (Trismegistos Geo), with region and nome |
-| `EdgesT` | 2,113 | interactions between two people in a text: source, target, statement (with the Greek), basis, mood, class, valence |
+| `EdgesT` | 2,113 | interactions and relationships between two people in a text: source, target, statement (with the Greek), basis, mood, class, valence; for the network analysis of chapter 8 also the standardized class (`ClassStd`), the relationship type (`RelType`, empty for interactions) and `NetworkExcluded` (three edges left out of the network) |
 | `BasisT`, `basis_typeT`, `MoodT`, `Mood_typeT` | 2, 4, 6, 23 | vocabularies used by `EdgesT` |
 | `RequestsT` | 90 | request formulas (sentence, text, lines, type) |
 | `Progress` | 829 | work log per text (done, unsuited, remarks) |

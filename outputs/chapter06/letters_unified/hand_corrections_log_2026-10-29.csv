@@ -2,6 +2,7 @@ TMID,Content,raw extraction,after hand correction,action
 688,Letter: private,NOM DAT χαίρειν | NOM DAT χαίρειν,NOM DAT χαίρειν,relabelled/changed
 709,Letter: private,NOM DAT χαίρειν | NOM DAT χαίρειν,NOM DAT χαίρειν,relabelled/changed
 715,Letter: private,NOM DAT χαίρειν | NOM DAT χαίρειν,NOM DAT χαίρειν,relabelled/changed
+818,Letter: official,ὑπόμνημα DAT παρὰ GEN,,dropped (no greeting kept)
 834,Letter: official,NOM DAT χαίρειν,ὑπόμνημα παρὰ GEN,relabelled/changed
 863,List: note,ὑπόμνημα DAT | ὑπόμνημα DAT,ὑπόμνημα GEN DAT | ὑπόμνημα GEN DAT,relabelled/changed
 904,Letter: private,DAT NOM χαίρειν,NOM DAT χαίρειν,relabelled/changed
@@ -34,4 +35,3 @@ TMID,Content,raw extraction,after hand correction,action
 1988,Letter: official,ὑπόμνημα DAT | ὑπόμνημα DAT παρὰ GEN,ὑπόμνημα DAT παρὰ GEN | ὑπόμνημα DAT παρὰ GEN,relabelled/changed
 2296,List,ὑπόμνημα DAT | ὑπόμνημα DAT,DAT ὑπόμνημα | ὑπόμνημα DAT,relabelled/changed
 2426,petition,NOM DAT χαίρειν,DAT χαίρειν NOM,relabelled/changed
-18825,?,DAT NOM χαίρειν,,dropped (no greeting kept)

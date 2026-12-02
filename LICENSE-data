@@ -15,10 +15,11 @@ changes were made, and distribute your contributions under the same licence.
 Parts of the data derive from other sources, which must be credited as well when the data are reused:
 
 - Trismegistos (https://www.trismegistos.org): identifiers and metadata of texts, people, attestations,
-  functions and places, and the snapshots in data/chapter05/ and data/chapter08/attestations_2022/.
+  functions and places, family relationships (the table KinshipT), and the files in data/chapter05/ and
+  data/chapter08/attestations_2022/.
   Published here with the permission of the Trismegistos team.
 - Trismegistos Petitions and G. Baetens, A Survey of Petitions and Related Documents from Ptolemaic Egypt
-  (Leuven 2020): the table Baetens and data/chapter06/baetens_2020/.
+  (Leuven 2020): the table Baetens.
 - Duke Databank of Documentary Papyri and Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden
   Ägyptens, via papyri.info (CC BY 3.0): texts and translations.
 

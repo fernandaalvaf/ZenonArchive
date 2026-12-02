@@ -1,14 +1,15 @@
 # notebooks/
 
-One folder per book chapter. Each notebook reads its inputs from `../data/` (and, for chapter 6, from
-`../database/csv/`) through `paths.py`, and writes to `../outputs/<chapter>/`. 
+One folder per book chapter. Each notebook reads the Zenon database from `../database/csv/` and, where needed,
+external data and hand annotations from `../data/`, through `paths.py`, and writes to `../outputs/<chapter>/`. 
 
 Run a notebook from its own folder, for example:
 
     cd notebooks/chapter05
     jupyter nbconvert --to notebook --execute chapter05.ipynb --inplace
 
-The notebooks are cleaned-up copies of the original notebooks written in 2022–2023. Paths were updated and every changed line is marked `# CHANGED`.
+The notebooks are cleaned-up copies of the original notebooks written in 2022–2023. Paths were updated and every changed line is marked `# CHANGED`. Where a notebook originally read an
+export of the database, it now reads the database itself.
 
 ## Book figures and tables
 

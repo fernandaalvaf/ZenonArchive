@@ -102,6 +102,9 @@ CREATE TABLE "EdgesT" (
   "df1" TEXT,
   "Obs" TEXT,
   "Checked" INTEGER,
+  "ClassStd" TEXT,          -- class used in the network analysis (chapter 8)
+  "RelType" TEXT,           -- relationship type; empty = interaction
+  "NetworkExcluded" TEXT,   -- reason, if the edge is left out of the network analysis
   PRIMARY KEY ("EdgesID"),
   FOREIGN KEY ("basis_typeID") REFERENCES "basis_typeT"("basis_typeID"),
   FOREIGN KEY ("BasisID") REFERENCES "BasisT"("BasisID"),
@@ -109,6 +112,16 @@ CREATE TABLE "EdgesT" (
   FOREIGN KEY ("Mood_typeID") REFERENCES "Mood_typeT"("Mood_typeID"),
   FOREIGN KEY ("MoodID") REFERENCES "MoodT"("MoodID"),
   FOREIGN KEY ("Source") REFERENCES "PeopleT"("PerID")
+);
+
+CREATE TABLE "KinshipT" (
+  "KinID" INTEGER,
+  "Source" INTEGER,         -- TM Per ID
+  "Target" INTEGER,         -- TM Per ID
+  "Type" TEXT,
+  "Label" TEXT,             -- e.g. father/child, sibling
+  "TMID" INTEGER,           -- text, where the relationship is attested in a text of the corpus
+  PRIMARY KEY ("KinID")
 );
 
 CREATE TABLE "FathersT" (
