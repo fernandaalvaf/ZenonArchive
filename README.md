@@ -26,6 +26,19 @@ Version 1 (2023, published under the name Alvares Freire): Alvares Freire, F. *f
 https://doi.org/10.5281/zenodo.8185082. Each GitHub release receives its own Zenodo DOI; see
 [`CITATION.cff`](CITATION.cff).
 
+## Use of AI tools
+
+Generative AI (Claude by Anthropic, used through Claude Code) assisted in preparing this repository:
+
+- converting the Microsoft Access database to CSV and documenting its structure;
+- cleaning up the notebooks for publication (file paths, comments, removal of unused cells) and documenting every
+  change with `# CHANGED`;
+- reconstructing the plotting code of chapter 5 (2025), which follows the original notebooks of 2023;
+- checking the database for inconsistencies;
+- writing the README files.
+
+All corrections to the data were decided by the author and checked against the sources (Trismegistos, papyri.info). The collection of the data, the annotation of the interactions and relationships between people, and the analysis are the author's own work.
+
 ## Licence
 
 - **Data** (`database/`, `data/`, `outputs/`): [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/),
