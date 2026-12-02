@@ -1,0 +1,61 @@
+,TMID,content,editor,Greeting type,extended salutation,Content2,ἔντευξιν,request,verb,closing formula,appeal,request type,petitioner,P_ID,addreseee,A_ID,Formats,Functions,NewContent
+0,1258,petition,petition,[τῷ δεῖνι χαίρειν] ὁ δεινα,fragmented,dispute,no,fragmented,fragmented,εὐτύχει,fragmented,dispute,Inaroys,2093,,,enteuxis,petition,petition
+1,1109,petition,letter,[τῷ δεῖνι] χαίρειν ὁ δεινα,no,fragmented,fragmented,fragmented,fragmented,fragmented,fragmented,fragmented,Neesis,2558,fragmented,,enteuxis,without petitioning function,letter
+2,1250,petition,petition,fragmented,fragmented,fragmented,yes,fragmented,fragmented,εὐτύχει,fragmented,fragmented,fragmented,fragmented,fragmented,fragmented,enteuxis,petition,petition
+3,799,petition,petition,fragmented,fragmented,taxes,yes,fragmented,ἐπισκοπέω,εὐτύχει,fragmented,dispute,,,Apollonios,937,enteuxis,petition,petition
+4,1253,petition,petition,fragmented,fragmented,dispute,fragmented,no,no,fragmented,justice,fragmented,fragmented,fragmented,the king,,enteuxis,petition,petition
+5,1270,petition,petition,fragmented,fragmented,arrest,no,αξιω + δέομαι οὖν σου,μη περιοράω,fragmented,fragmented,arrest,fragmented,fragmented,fragmented,fragmented,enteuxis / hypomnema,petition,petition
+6,1450,petition,petition,fragmented,fragmented,dispute,no,δέομαι οὖν σου,γράψειν,fragmented,fragmented,dispute,fragmented,fragmented,fragmented,fragmented,enteuxis / hypomnema,petition,petition
+7,1255,petition,petition,fragmented,fragmented,dispute,no,δέομαι οὖν σου,ἐπισκοπέω,εὐτύχει,soteria,dispute,fragmented,fragmented,fragmented,fragmented,enteuxis / hypomnema,petition,petition
+8,1252,petition,petition,fragmented,fragmented,dispute,yes,δέομαι οὖν σου,,εὐτύχει,justice,fragmented,fragmented,fragmented,the king,,enteuxis,petition,petition
+9,1257,petition,petition,fragmented,fragmented,arrest,no,εἴ (οὖν) σοι δοκεῖ,διακούω,εὐτύχει,fairness,arrest,Kallisthenes,2152,,,enteuxis / hypomnema,petition,petition
+10,1011,petition,letter,ὁ δεινα τῷ δεῖνι χαίρειν,no,dispute,yes,πέμπετε,πέμπετε,ἔρρωσθε,dispute,dispute,Sostratos,3651,Zenon and Xenophon,1757 and 2718,early hypomnema,petition,letter
+11,1254,petition,petition,τῷ δεῖνι χαίρειν [ὁ δεινα],fragmented,fragmented,yes,fragmented,fragmented,fragmented,fragmented,fragmented,Nikias,2674,Zenon,1757,enteuxis,without petitioning function,letter
+12,2426,petition,petition,τῷ δεῖνι χαίρειν [ὁ δεινα],no,dispute,no,δέομαι οὖν σου,fragmented,εὐτύχει,justice,dispute,fragmented,fragmented,Zenon,1757,enteuxis,petition,petition
+13,1260,petition,petition,τῷ δεῖνι χαίρειν [ὁ δεινα],fragmented,dispute,no,δέομαι οὖν σου,ἐπισκοπέω,fragmented,fragmented,dispute,fragmented,fragmented,Zenon,1757,enteuxis,petition,petition
+14,1251,petition,petition,τῷ δεῖνι χαίρειν [ὁ δεινα],no,dispute,yes,δέομαι οὖν σου,ἀποστέλλω,fragmented,justice,fragmented,fragmented,fragmented,the king,,enteuxis,petition,petition
+15,1259,petition,petition,τῷ δεῖνι χαίρειν [ὁ δεινα],fragmented,debt,no,δέομαι οὖν σου + ἐνευχόμενος,τάσσω,εὐτύχει,fragmented,debt,fragmented,fragmented,Zenon,1757,enteuxis,petition,petition
+16,1654,petition,petition,τῷ δεῖνι χαίρειν [ὁ δεινα],no,dispute,no,"δέομαι οὖν σου, εἰ καί σοι δοκεῖ",fragmented,εὐτύχει,justice,dispute,fragmented,fragmented,Zenon,1757,enteuxis,petition,petition
+17,1234,petition,letter,τῷ δεῖνι χαίρειν [ὁ δεινα],no,arrest,no,ἐὰν (οὖν) σοι φαίνηται,fragmented,εὐτύχει,fragmented,arrest,fragmented,fragmented,Zenon,1757,enteuxis,petition,petition
+18,1112,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,fragmented,fragmented,fragmented,fragmented,fragmented,fragmented,fragmented,Nikias,2665,Zenon,1757,enteuxis,petition,petition
+19,771,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,fragmented,salary,no,fragmented,fragmented,fragmented,no,fragmented,Ktesias,2301,Zenon,1757,enteuxis,without petitioning function,letter
+20,1138,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,work,no,imperative,κέλευσόν,εὐτύχει,work,work,Pettykamis,3247,Zenon,1757,enteuxis,without petitioning function,letter
+21,1130,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,arrest,yes,imperative,ἐξαιρέω,εὐτύχει,no,arrest,Paosis,3098,Zenon,1757,enteuxis,petition,letter
+22,1118,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,costs,yes,no,no,no,no,no request,Paapis,2854,Zenon,1757,enteuxis,without petitioning function,letter
+23,770,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,business,no,no,no,ἔρρωσο,no,no request,Ktesias,2301,Zenon,1757,enteuxis,without petitioning function,letter
+24,1022,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,theft/distpute,yes,no/fragment,no,εὐτύχει,dispute,no request,Ammeneus,722,Zenon,1757,enteuxis,petition,petition
+25,1065,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,fragmented,fragmented,ἀξιοῦμέν σε,fragmented,fragmented,fragmented,fragmented,Drakon and Nechtminis,1560 and 2571,Zenon,1757,enteuxis,without petitioning function,letter
+26,1476,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,work,no,"ἀξιῶ δε σε, εἰ καί σοι φαίνομαι + καλῶς ἂν (οὖν) ποιήσαις",συντάσσω,fragmented,fragmented,work,Theon,2019,Zenon,1757,enteuxis,without petitioning function,letter
+27,1456,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,debt,no,ἀξιῶ οὖν,ὑπολογέω,fragmented,fragmented,debt,Zenon,1757,the king,,enteuxis,petition,petition
+28,1115,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,resources,no,ἀξιῶ σε,προχράω,εὐτύχει,no,resources,Nikolaos,2684,Zenon,1757,enteuxis,without petitioning function,letter
+29,681,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,καλῶς ἔχει εἰ αὐτός τε ἔρρωσαι καὶ τἆλλα* σοι κατὰ γνώμην ἐστίν.,mint,no,γ̣ρ̣ά̣ψον μοι περὶ τούτων ἵνα οὕτω ποιῶ.,γραφειν,ἔρρωσο.,no,instructions,Demetrios,1353,Apollonios,937,enteuxis,without petitioning function,letter
+30,1165,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,dispute,no,"δέομαι οὖν σου, εἰ καί σοι δοκεῖ",γράψειν,fragmented,fragmented,dispute,fragmented,fragmented,Zenon,1757,enteuxis,petition,petition
+31,994,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,dispute,no,"δέομαι οὖν σου, εἰ καί σοι δοκεῖ",προστάσσω,εὐτύχει,justice,dispute,Zenon,1757,the king,,enteuxis,petition,petition
+32,881,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,taxes,yes,"δέομαι οὖν σου, εἰ καί σοι δοκεῖ",ἐπισκοπέω,εὐτύχει,justice,dispute,Neoptolemos,35788,Diotimos,1542,enteuxis,petition,petition
+33,835,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,taxes,no,"δέομαι οὖν σου, εἰ καί σοι δοκεῖ",lost,fragmented,philantropia,dispute,Seleukos,3473,Zenon,1757,enteuxis,petition,petition
+34,793,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,theft,yes,"δέομαι οὖν σου, εἰ καί σοι δοκεῖ",ἐπισκοπέω,εὐτύχει,piety,redress,Sphragis,3616,Zenon,1757,enteuxis,petition,petition
+35,1157,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,dispute/arrest,no,"δέομαι οὖν σου, εἰ καί σοι δοκεῖ + ἱκετεύω",καταφθείρω,εὐτύχει,work,dispute,Parates,3829,Zenon,1757,enteuxis,petition,petition
+36,1061,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,arrest,no,δέομαί σου καὶ ἱκετεύ̣ω,ἐπισκοπέω,εὐτύχει,protection,arrest,Dionysios,1471,Zenon,1757,enteuxis,petition,petition
+37,1052,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,dispute,yes,"δέομεθα οὖν σου, εἰ καί σοι δοκεῖ",fragmented,εὐτύχει,dispute,fragmented,farmers,,Zenon,1757,enteuxis,without petitioning function,petition
+38,1105,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,dispute,no,"δεόμεθα οὖν σου, εἴ σοι δοκεῖ,",ἀποστέλλω,εὐτύχει,no,dispute,bee-keepers from the arsinoites,,Zenon,1757,enteuxis,without petitioning function,petition
+39,1094,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,resources,no,ἐὰν δέ σοι δόξῃ,διαλογίζομαι,εὐτύχει,no,resources,Kales,2132,Zenon,1757,enteuxis,without petitioning function,letter
+40,1099,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,dispute,no,"ἐὰν οὖν σοι δόξηι, καλῶς ἂν ποιήσαις",συντάσσω,εὐτύχει,justice,dispute,Korragos,2249,the king,,enteuxis,petition,petition
+41,1133,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,arrest,no,εἴ (οὖν) σοι δοκεῖ,ἐπισκοπέω,εὐτύχει,work,arrest,Petenouris and Samoys,3165 and 3448,Zenon,1757,enteuxis,petition,petition
+42,1121,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,resources,no,εἴ (οὖν) σοι δοκεῖ,συντάσσω,εὐτύχει,no,resources,Pais,2900,Zenon,1757,enteuxis,without petitioning function,letter
+43,1119,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,dispute,no,εἴ (οὖν) σοι δοκεῖ,προειστήκω,εὐτύχει,dispute,dispute,Paesis,2861,Zenon,1757,enteuxis,without petitioning function,letter
+44,1068,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,dispute,no,εἴ (οὖν) σοι δοκεῖ,γράψον ,εὐτύχει,philantropia,dispute,Hermias,1660,Zenon,1757,enteuxis,without petitioning function,letter
+45,869,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,theft,no,καλῶς (οὖν) ποιήσεις,ἀποκαθίστημι,εὐτύχει,justice,redress,Teos,3752,Zenon,1757,enteuxis,petition,petition
+46,1462,petition,request,τῷ δεῖνι χαίρειν ὁ δεινα,no,resources,no,καλῶς ἂν (οὖν) ποιήσαις,συντάσσω,fragmented,fragmented,resources,gardeners,,Zenon,1757,enteuxis,without petitioning function,letter
+47,1147,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,dispute,no,καλῶς ἂν (οὖν) ποιήσαις,γράψειν,εὐτύχει,no,dispute,Samoelis,3546,Zenon,1757,enteuxis,without petitioning function,letter
+48,1104,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,dispute,no,καλῶς ἂν (οὖν) ποιήσαις,συντάσσω,εὐτύχει,no,dispute,Meieus,2414,Zenon,1757,enteuxis,petition,petition
+49,1090,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,dispute,no,καλῶς ἂν (οὖν) ποιήσαις,συντάσσω,εὐτύχει,no,dispute,hierodouloi of boubastis,,Zenon,1757,enteuxis,petition,petition
+50,961,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,resources,no,καλῶς ἂν (οὖν) ποιήσαις,συντάσσω,εὐτύχει,work,resources,Horos,4077,Zenon,1757,enteuxis,without petitioning function,letter
+51,935,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,dispute,no,καλῶς ἂν (οὖν) ποιήσαις,ἐπισκοπέω,εὐτύχει,no,dispute,Harmais and Teos,1088 and 3746,Zenon,1757,enteuxis,petition,petition
+52,1110,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,dispute,no,"καλῶς ἂν (οὖν) ποιήσαις, εἴ σοι δοκεῖ",ἐπαναγκάζω,εὐτύχει,no,dispute,Nechtosiris,2583,Zenon,1757,enteuxis,without petitioning function,letter
+53,1136,petition,letter,τῷ δεῖνι χαίρειν ὁ δεινα,no,resources,no,"καλῶς ἂν (οὖν) ποιήσαις, εἴ σοι δοκεῖ + δέομαι οὖν σου, εἰ καί σοι δοκεῖ",συντάσσω,εὐτύχει,work,resources,Petobastis,3208,Zenon,1757,enteuxis,without petitioning function,petition/letter
+54,694,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,temple building,no,καλῶς οὖν ἔχει […] ,ἐπακολουθέω,εὐτύχει.,piety,money,Zoilos,1781,Apollonios,937,enteuxis,without petitioning function,petition
+55,1083,petition,petition,τῷ δεῖνι χαίρειν ὁ δεινα,no,violence,no,καλῶς οὖν ποιήσεις,ἐπισκοπέω,εὐτύχει,justice,violence,Samoys,3448,Zenon,1757,enteuxis,petition,petition
+56,814,petition,report,ὑπόμνημα παρὰ τοῦ δεινοῦ,no,resources,no,no,no,no,no,no request,Pasis,3014,,,Letter,Request letter?,report
+57,1282,petition,memorandum,ὑπόμνημα παρὰ τοῦ δεινοῦ,no,dispute,no,καλῶς ἂν (οὖν) ποιήσαις,ἐπαναγκάζω,fragmented,no,dispute,Nikarchos,2655,Zenon,1757,early hypomnema,petition,pettion
+58,1120,petition,memorandum,ὑπόμνημα τῷ δεῖνι παρὰ τοῦ δεινοῦ,no,arrest,no,ἐνεύχομαί σοι,ἀφει̣ς̣,εὐτύχει,soteria,arrest,Patiophis,2865,Zenon,1757,early hypomnema,petition,petition
+59,1113,petition,memorandum,,no,arrest,no,"δέομαι οὖν σου, εἰ καί σοι δοκεῖ",γράψον ,εὐτύχει,no,arrest,Nikias,2672,Zenon,1757,early hypomnema,petition,petition

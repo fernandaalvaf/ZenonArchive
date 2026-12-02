@@ -1,0 +1,25 @@
+Data licence
+
+Copyright (c) 2022-2026 Fernanda Wolff
+
+The data in this repository, that is the contents of database/ (tables, schema and queries), data/ and
+outputs/, are licensed under the Creative Commons Attribution-ShareAlike 4.0 International licence
+(CC BY-SA 4.0):
+
+    https://creativecommons.org/licenses/by-sa/4.0/
+    full legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+You may share and adapt the data for any purpose, provided that you give appropriate credit, indicate if
+changes were made, and distribute your contributions under the same licence.
+
+Parts of the data derive from other sources, which must be credited as well when the data are reused:
+
+- Trismegistos (https://www.trismegistos.org): identifiers and metadata of texts, people, attestations,
+  functions and places, and the snapshots in data/chapter05/ and data/chapter08/attestations_2022/.
+  Published here with the permission of the Trismegistos team.
+- Trismegistos Petitions and G. Baetens, A Survey of Petitions and Related Documents from Ptolemaic Egypt
+  (Leuven 2020): the table Baetens and data/chapter06/baetens_2020/.
+- Duke Databank of Documentary Papyri and Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden
+  Ägyptens, via papyri.info (CC BY 3.0): texts and translations.
+
+See the section "Sources and attribution" in README.md for the full list and citations.

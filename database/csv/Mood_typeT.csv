@@ -1,0 +1,24 @@
+Mood_typeID,values,MoodID
+1,null,1
+2,Patronym(gen.),2
+3,Service (περι + acc.),2
+4,Nominal Predicate,2
+5,Service (gen.),2
+6,Service (παρα + gen.),2
+7,Adjectival Predicate,2
+8,Prepositional,2
+9,noun phrase with v. ειμι,2
+10,Association (μετα + gen.),2
+11,null,3
+12,Declarative,4
+13,Hearsay,4
+14,Precative,5
+15,Hortative,5
+16,Inferential,5
+17,Permissive,5
+18,Imperative/Prohibitive,5
+19,Optative,5
+20,Conditional,5
+21,Subjunctive,5
+22,Vollitive,5
+23,null,6

@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# working copy of the database and its backups (the CSV files are the published form)
+database/zenon.sqlite
+database/zenon.sqlite-journal
+database/backups/
+
+# review material (checklist, decisions and change log) and the review tools: not published
+database/inconsistencies_*.csv
+database/app/
+database/scripts/
+
+# Keersmaekers' corpus (download, see data/chapter06/duke_nlp_keersmaekers/README.md)
+data/chapter06/duke_nlp_keersmaekers/xml/

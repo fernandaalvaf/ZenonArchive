@@ -1,0 +1,271 @@
+Id,region,nomos_code,Label,full_name,location,unicode_greek,provincia,coordinates;
+49,,,Egypt,Egypt,,Αἴγυπτος - Ἀερία - Ἀετία - Ἀρανκηλίς - Μύσρα - Ποταμῖτις - Ὠγυγία - Ἑρμοχύμιος - Ἡφαιστία - Χημία,Aegyptus,;
+100,L,L00,Alexandria,"Egypt, L00 - Alexandria",,Ἀλεξάνδρεια,Aegyptus,"31.1982456667,29.9079146667;"
+105,00,00b,Alexandrou Nesos,"Egypt, 00b - Alexandrou Nesos",near 00b Berenikis Aigialou (429),Ἀλεξάνδρου Νῆσος,Aegyptus,;
+144,00,00a,Ammonias,"Egypt, 00a - Ammonias",near 00a Arsinoe kat' Ammoniada (326),Ἀμμωνιάς,Aegyptus,;
+172,00,00b,Andromachis,"Egypt, 00b - Andromachis",,Ἀνδρομαχίς,Aegyptus,;
+182,U,U20,Ankyropolis,"Egypt, U20 - Ankyropolis (El-Hiba)",,Ἀγκυρῶν πόλις,Aegyptus,"28.766518,30.916624;"
+186,00,00b,Anoubias,"Egypt, 00b - Anoubias",,Ἀνουβιάς,Aegyptus,;
+188,U,U10a,Antaiopolis,"Egypt, U10a - Antaiopolis (Qaw el-Kebir)",on the eastern Nile bank,Ἀνταίου πόλις - Ἀνταιοπολιτῶν πόλις,Aegyptus,"26.8992835,31.517443;"
+236,U,U22,Aphroditopolis,"Egypt, U22 - Aphroditopolis (Atfih)",on the eastern Nile bank,Ἀφροδίτης πόλις,Aegyptus,"29.408419,31.25167;"
+237,U,U10a,Aphrodito,"Egypt, U10a - Aphrodito (Kom Ishgau)",on the western Nile bank opposite U10a Antaiopolis (188),Ἀφροδίτης πόλις - Ἀφροδίτης κώμη - Ἀφροδιτώ,Aegyptus,"26.833145,31.416623;"
+240,00,00b,Apias,"Egypt, 00b - Apias","near 00b Herakleia (772), 00b Archelais (290), 00b Euhemeria (Qasr el-Banat) (675), 00b Lysimachis (1275), 00b Pelousion (1661), 00b Psenhyris (1957), 00a Sebennytos (2103), 00b Sethrempais (2122), 00b Trikomia (2470); seems to have incorporated the nearby 00b Philopator Apiados (1775) in the early Roman period",Ἀπιάς,Aegyptus,;
+267,00,00c,Apollonopolis,"Egypt, 00c - Apollonopolis",near 00c Psinteo (1991),Ἀπόλλωνος πόλις,Aegyptus,;
+268,U,U10b,Apollonopolis,"Egypt, U10b - Apollonopolis (Kom Isfaht)",on the western Nile bank,Ἀπόλλωνος πόλις,Aegyptus,"26.937588,31.326702;"
+269,U,U02,Apollonopolis,"Egypt, U02 - Apollonopolis (Edfu)",on the western Nile bank,Ἀπόλλωνος πόλις Μεγάλη - Βαχθις - πόλις Φοίβου,Aegyptus,"24.9795361111,32.8732936296;"
+285,00,00a,Ptolemais Arabon,"Egypt, 00a - Ptolemais Arabon",near 00a Labyrinthos (1212),Πτολεμαὶς Ἀράβων - Ἀράβων κώμη,Aegyptus,;
+295,00,00c,Areos Kome,"Egypt, 00c - Areos Kome",,Ἄρεως κώμη,Aegyptus,;
+296,U,U15,Areos Kome,"Egypt, U15 - Areos Kome",,Ἄρεως κώμη,Aegyptus,;
+299,00,00b,Argeas,"Egypt, 00b - Argeas",near 00b Theadelpheia (Batn el-Harit) (2349),Ἀργεάς - Ἀργιάς - Ἀργειάς,Aegyptus,;
+323,U,U02,Arsinoe,"Egypt, U02 - Arsinoe",,Ἀρσινόη,Aegyptus,;
+324,L,L00,Arsinoe Dionos,"Egypt, L00 - Arsinoe Dionos",near L00 Alexandria (100),Ἀρσινόη Δίωνος,Aegyptus,;
+325,00,00b,Arsinoe epi tou zeugmatos,"Egypt, 00b - Arsinoe epi tou zeugmatos",,Ἀρσινόη ἐπὶ τοῦ ζεύγματος - Ἀρσινόη ἐπὶ τοῦ χώματος,Aegyptus,;
+327,00,00d,Krokodilopolis,"Egypt, 00d - Krokodilopolis (Medinet el-Fayum)",Tell Azab lies at ca. 3 km from Kiman Fares; El-Gebeli lies 'at 10 minutes' from Kiman Fares,Κροκοδίλων πόλις - Πτολεμαὶς Εὐεργέτις - Ἀρσινοιτῶν πόλις - Ἀρσινόη,Aegyptus,"29.320878,30.835832;"
+332,00,00,Arsinoites,"Egypt, 00 - Arsinoites (Fayum)",,Ἀρσινοίτης - Σουχου νόμος,Aegyptus,;
+369,L,L10,Athribis,"Egypt, L10 - Athribis (Tell el-Atrib)",near L10 Panaho (Benha) (13558),Ἀθριβις - Ἀθριβιτῶν πόλις,Aegyptus,"30.47243,31.184479;"
+383,00,00b,Autodike,"Egypt, 00b - Autodike","near 00b Pelousion (1661), 00b Berenikis Aigialou (429), 00b Andromachis (172), 00b Theoxenis (2386), 00b Theadelpheia (Batn el-Harit) (2349)",Αὐτοδίκη,Aegyptus,;
+389,L,L13,Babylon,"Egypt, L13 - Babylon (Fostat)",,Βαβυλών - Φοσσατον,Aegyptus,"30.006136,31.230256;"
+392,00,00a,Bakchias,"Egypt, 00a - Bakchias (Kom el-Atl)","near 00a Arsinoe (326), 00a Hephaistias (766), 00a Karanis (Kom Aushim) (1008), 00a Philadelpheia (Gharabet el-Gerza) (1760), 00a Psenharpsenesis (1955), 00a Soknopaiou Nesos (Dimeh) (2157)",Βακχιάς,Aegyptus,"29.536946,31.0041595;"
+416,Eastern desert,Eastern desert,Berenike,"Egypt, Eastern desert - Berenike (Bender el-Kebir)",at the Red Sea (3632),Βερενίκη,Aegyptus,"23.9103,35.4737;"
+425,L,L13?,Berenikes Hormos,"Egypt, L13? - Berenikes Hormos",northeast of L01 Memphis (1344) (Wilcken)? near L13 Heliou Polis (Edgar)?,Βερενίκης Ὅρμος,Aegyptus,;
+429,00,00b,Berenikis Aigialou,"Egypt, 00b - Berenikis Aigialou",,Βερενικὶς Αἰγιαλοῦ,Aegyptus,;
+430,00,00c,Berenikis Thesmophorou,"Egypt, 00c - Berenikis Thesmophorou",near 00c Kerkeosiris (1057),Βερενικὶς Θεσμοφόρου,Aegyptus,;
+462,L,L18,Boubastos,"Egypt, L18 - Boubastos (Tell Basta)",Tell Basta lies near Zagazig,Βουβαστος - Βουβαστις,Aegyptus,"30.576879,31.5072626667;"
+463,00,00a,Boubastos,"Egypt, 00a - Boubastos",near 00a Philadelpheia (Gharabet el-Gerza) (1760),Βουβαστος,Aegyptus,"29.44406,31.07904;"
+466,00,00c,Bousiris,"Egypt, 00c - Bousiris","near 00c Ptolemais Melissourgon (2026), 00c Theogonis (2376)",Βουσιρις,Aegyptus,;
+469,L,L09,Bousiris,"Egypt, L09 - Bousiris (Abusir)",,Βουσιρις,Aegyptus,"30.913368,31.2387955;"
+471,U,U20,Bousiris,"Egypt, U20 - Bousiris (Abusir el-Meleq)",,Βουσιρις,Aegyptus,"29.250259,31.086541;"
+478,Thracia,Thracia,Byzantion,"Turkey, Thracia - Byzantion (Istanbul)",,Βυζάντιον - Κωνσταντίνου πόλις - Κωνσταντινόπολις - Ῥώμη,Thracia,"41.005902,28.9738815;"
+496,00,00b,Chalkorychia,"Egypt, 00b - Chalkorychia",near 00b Dionysias (Qasr Qarun) (565),τὰ Χαλκωρύχια,Aegyptus,;
+513,U,U20,Choibnotmis,"Egypt, U20 - Choibnotmis",,Χοιβνωτμις,Aegyptus,;
+544,L,L,Delta,"Egypt, L - Delta",,Δέλτα - Πτιμυρις,Aegyptus,;
+559,00,00a,Dinneos Koite,"Egypt, 00a - Dinneos Koite","near 00a Onniton Koite (1503), 00a Kerkesoucha (1067)",Δίννεως κοίτη - Δίννις - Ζίννις,Aegyptus,;
+565,00,00b,Dionysias,"Egypt, 00b - Dionysias (Qasr Qarun)","near 00b Chalkorychia (496); east of 00b Philoteris (Wadfa) (1780), 00b Euhemeria (Qasr el-Banat) (675), 00b Theadelpheia (Batn el-Harit) (2349)",Διονυσιάς,Aegyptus,"29.40642,30.417435;"
+576,U,U04b,Dios Polis,"Egypt, U04b - Dios Polis (Thebes east)",on the eastern Nile bank,Διὸς πόλις Μεγάλη - Θῆβαι - Νο,Aegyptus,"25.68502752,32.6355911;"
+604,Mesopotamia,Mesopotamia,Doura,"Syria, Mesopotamia - Doura (Dura-Europos)",on the river Euphrates (11934),Δοῦρα - Εὐρωπός - Κολωνεία Εὐρωπαίων,Syria,"34.75007675,40.72782425;"
+619,"Western desert, Oasis Magna","Western desert, Oasis Magna",Oasis Magna,"Egypt, Western desert, Oasis Magna (El-Kharga)",,Ὄασις Μεγάλη - Ὄασις Θηβαίδος,Aegyptus,"25.442859,30.558298;"
+621,U,U01,Elephantine,"Egypt, U01 - Elephantine (Geziret Assuan)",,Ἐλεφαντίνη - Ἰηβ,Aegyptus,"24.09,32.889;"
+624,00,00c,Eleusis,"Egypt, 00c - Eleusis","near 00c Bousiris (466), 00c Magdola (1284), 00c Mouchis (1396), 00c Tebetny (2284); maybe alongside the canal (exagogos) which led from 00c Tebetny (2284) and 00c Kerkesephis (1063) to 00c Kerkeesis (1051)",Ἐλευσίς - Ἐλευσῖνα,Aegyptus,;
+675,00,00b,Euhemeria,"Egypt, 00b - Euhemeria (Qasr el-Banat)","near 00b Berenikis Aigialou (429), 00b Theadelpheia (Batn el-Harit) (2349)",Εὐημερία,Aegyptus,"29.383296,30.533289;"
+680,00,00a,Eupatoris,"Egypt, 00a - Eupatoris",near 00a Kerkesoucha (1067),Εὐπατορίς,Aegyptus,;
+747,00,00a,Haueris,"Egypt, 00a - Haueris (Hawara)",,Αὑηρις,Aegyptus,"29.253514,30.895832;"
+766,00,00a,Hephaistias,"Egypt, 00a - Hephaistias","near 00a Arsinoe (326), 00a Bakchias (Kom el-Atl) (392), 00a Karanis (Kom Aushim) (1008), 00a Philadelpheia (Gharabet el-Gerza) (1760), 00a Psenharpsenesis (1955), 00a Soknopaiou Nesos (Dimeh) (2157)",Ἡφαιστιάς,Aegyptus,;
+772,00,00b,Herakleia,"Egypt, 00b - Herakleia","near 00b Pisais (Ibshaway) (1836), 00b Apias (240), 00a Neilou Polis (Tell el-Rusas) (1433), 00a Soknopaiou Nesos (Dimeh) (2157)",Ἡράκλεια,Aegyptus,;
+788,00,00a,Herakleidou Meris,"Egypt, 00a - Herakleidou Meris",,Ἡρακλείδου μερίς,Aegyptus,;
+801,U,U20,Herakleopolis,"Egypt, U20 - Herakleopolis (Ihnasya el-Medina)",,Ἡρακλέους πόλις Μεγάλη,Aegyptus,"29.08554,30.934549;"
+812,U,U04a,Hermonthis,"Egypt, U04a - Hermonthis (Armant)",on the western Nile bank,Ἑρμωνθις (Ἑρμονθις) - Ἐρεσβυθος,Aegyptus,"25.550269,32.508054;"
+813,00,00b,Hermopolis,"Egypt, 00b - Hermopolis","near 00b Andromachis (172), 00b Theoxenis (2386)",Ἑρμοῦ πόλις,Aegyptus,;
+816,U,U15,Hermopolis,"Egypt, U15 - Hermopolis (El-Ashmunein)",on the western Nile bank,Ἑρμοῦ πόλις Μεγάλη - Ἑρμοπολιτῶν πόλις - Ζμουν,Aegyptus,"27.7756214,30.8047827;"
+864,U,U11,Hypsele,"Egypt, U11 - Hypsele (Shutb)",,Ὑψηλή - Ψυλή,Aegyptus,"27.146592,31.234697;"
+882,00,00c,Ibion Argaiou,"Egypt, 00c - Ibion Argaiou",near 00c Tebtynis (2287),Ἰβιὼν Ἀργαίου,Aegyptus,;
+885,00,00c,Ibion Eikosipentarouron,"Egypt, 00c - Ibion Eikosipentarouron","near 00c Kerkeosiris (1057), 00c Narmouthis (1421), 00c Talithis (2236)",Ἰβιὼν Εἰκοσιπενταρούρων,Aegyptus,;
+890,00,00b,Ibion Krotou,"Egypt, 00b - Ibion Krotou",,Ἰβιὼν Κρότου,Aegyptus,;
+932,,,Italy,Italy,,Ἰταλία - Αὐσωνίων Χώρη,Regio I-X,;
+952,U,U06,Kaine,"Egypt, U06 - Kaine (Qena)",,Καινή - Μαξιμιανοῦ πόλις,Aegyptus,"26.1498853333,32.7018756667;"
+958,Palestina,Palestina,Kaisareia,"Israel, Palestina - Kaisareia",,Καισάρεια - Στράτωνος Πύργος,Iudaea,"32.5791643333,34.8991616667;"
+994,00,00c,Kaminoi,"Egypt, 00c - Kaminoi",,Κάμινοι,Aegyptus,;
+1000,00,00b,Kanopias,"Egypt, 00b - Kanopias",near 00b Philoteris (Wadfa) (1780); east of 00b Dionysias (Qasr Qarun) (565),Κανωπιάς - Κάνωπος,Aegyptus,;
+1008,00,00a,Karanis,"Egypt, 00a - Karanis (Kom Aushim)",,Καρανίς,Aegyptus,"29.5164395,30.897603;"
+1022,Caria,Caria,Kaunos,"Turkey, Caria - Kaunos (Dalyan)",,Καῦνος,Asia,"36.825909,28.621536;"
+1049,L,L01,Kerke,"Egypt, L01 - Kerke (Girza)",,Κερκη,Aegyptus,"29.442956,31.194872;"
+1051,00,00c,Kerkeesis,"Egypt, 00c - Kerkeesis","near 00c Oxyryncha (1523), 00c Tebetny (2284), 00c Tebtynis (2287)",Κερκεησις - Κερκησις,Aegyptus,;
+1057,00,00c,Kerkeosiris,"Egypt, 00c - Kerkeosiris","near 00c Berenikis Thesmophorou (430), 00c Ibion Eikosipentarouron (885), 00c Magdola (1284), 00c Talithis (2236), 00c Tebtynis (2287)",Κερκεοσιρις,Aegyptus,"29.13416,30.693397;"
+1063,00,00c,Kerkesephis,"Egypt, 00c - Kerkesephis","near 00c Samareia (2077), 00c Tebtynis (2287)",Κερκεσηφις,Aegyptus,;
+1067,00,00a,Kerkesoucha,"Egypt, 00a - Kerkesoucha",near 00a Karanis (Kom Aushim) (1008),Κερκεσουχα - Κερκεσουχα Ἀγορᾶς,Aegyptus,;
+1077,U,U19,Kerkeura,"Egypt, U19 - Kerkeura",near U19 Peenno (2874),Κερκευρα - Κερκευρις - Κερκευρωσις,Aegyptus,;
+1152,U,U20,Koma,"Egypt, U20 - Koma (Qiman el-Arus)",,Κομα - Κωμα,Aegyptus,"29.303135,31.168106;"
+1159,U,U05,Koptos,"Egypt, U05 - Koptos (Qift)",on the eastern Nile bank,Κοπτος - Ἰουστινιανούπολις,Aegyptus,"25.996402,32.815787;"
+1192,Palestina,Palestina,Kydisos,"Israel, Palestina - Kydisos (Tel Kedesh)",near the border between modern Israel and Lebanon,Κύδισος,Iudaea,"33.11071425,35.5304471;"
+1195,00,00c,Kynopolis,"Egypt, 00c - Kynopolis",,Κυνῶν πόλις,Aegyptus,;
+1196,U,U17,Kynopolis,"Egypt, U17 - Kynopolis (El-Qeis)",,Κυνῶν πόλις,Aegyptus,"28.479495,30.782897;"
+1208,Mysia,Mysia,Kyzikos,"Turkey, Mysia - Kyzikos (Belkiz Kale)",,Κύζικος,Asia,"40.389806,27.874127;"
+1212,00,00a,Labyrinthos,"Egypt, 00a - Labyrinthos",near 00a Haueris (Hawara) (747),Λαβύρινθος,Aegyptus,"29.27412,30.898765;"
+1216,00,00b,Lagis,"Egypt, 00b - Lagis","near 00b Theadelpheia (Batn el-Harit) (2349), 00b Trikomia (2470)",Λαγίς,Aegyptus,;
+1238,L,L11,Leontopolis,"Egypt, L11 - Leontopolis (Tell el-Moqdam)",,Λεόντων πόλις,Aegyptus,"30.683333,31.35;"
+1271,U,U13,Lykopolis,"Egypt, U13 - Lykopolis (Assiut)",on the western Nile bank,Λύκων πόλις,Aegyptus,"27.181346,31.1825335;"
+1283,00,00b,Magais,"Egypt, 00b - Magais","near 00b Euhemeria (Qasr el-Banat) (675), 00b Hermopolis (813), 00b Arsinoe epi tou zeugmatos (325)?",Μαγαίς,Aegyptus,;
+1284,00,00c,Magdola,"Egypt, 00c - Magdola (Medinet Nehas)",,Μαγδωλα,Aegyptus,"29.132354,30.588404;"
+1341,U,U04b,Memnoneia - Djeme,"Egypt, U04b - Memnoneia - Djeme (Thebes west)",,τὰ Μεμνόνεια,Aegyptus,"25.631139,32.560331;"
+1343,00,00c,Memphis,"Egypt, 00c - Memphis",near 00c Phnebie (1785),Μεμφις,Aegyptus,;
+1344,L,L01,Memphis,"Egypt, L01 - Memphis",on the western Nile bank,Μεμφις,Aegyptus,"29.849491,31.255061;"
+1351,L,L16,Mendes,"Egypt, L16 - Mendes (Tell el-Rub’a)",,Μενδης,Aegyptus,"30.9660215,31.555712;"
+1367,00,00a,Metrodorou Epoikion,"Egypt, 00a - Metrodorou Epoikion",near 00a Archelais (290),Μητροδώρου ἐποίκιον,Aegyptus,;
+1386,L,L01,Moithymis,"Egypt, L01 - Moithymis (Meidum)",on the western Nile bank,Μοιθυμις,Aegyptus,"29.376311,31.167999;"
+1396,00,00c,Mouchis,"Egypt, 00c - Mouchis","near 00c Eleusis (624), 00c Aphrodites Polis (233), 00c Oxyryncha (1523)",Μουχις,Aegyptus,;
+1418,00,00c,Naqlun,"Egypt, 00c - Naqlun",ca. 16 km south of 00d Medinet el-Fayum (327),ὄρος Κελλῶν - Νεκλόνιον,Aegyptus,"29.1635734,30.7700199;"
+1421,00,00c,Narmouthis,"Egypt, 00c - Narmouthis (Medinet Madi)",northwest of 00c Kerkeosiris (1057),Ναρμουθις,Aegyptus,"29.191783,30.641461;"
+1433,00,00a,Neilopolis,"Egypt, 00a - Neilopolis (Tell el-Rusas)","at the northeast shore of 00 Moiris (Birket Qarun) (1384), between 00a Soknopaiou Nesos (Dimeh) (2157) and 00a Karanis (Kom Aushim) (1008)); near 00a Psenhyris (1957)",Νείλου πόλις,Aegyptus,"29.53079,30.82813;"
+1499,U,U01,Omboi,"Egypt, U01 - Omboi (Kom Ombo)",on the eastern Nile bank,Ὀμβοι - Ὀμβος,Aegyptus,"24.4520527778,32.9282444444;"
+1503,00,00a,Onniton Koite,"Egypt, 00a - Onniton Koite",near 00a Dinneos Koite (559),Ὀννιτῶν κοίτη,Aegyptus,;
+1523,00,00c,Oxyryncha,"Egypt, 00c - Oxyryncha","center for 00c Areos Kome (295), 00c Kerkeesis (1051), 00c Tebetny (2284), 00c Ptolemais Melissourgon (2026), 00c Mouchis (1396)",Ὀξύρυγχα,Aegyptus,;
+1524,U,U19,Oxyrynchos,"Egypt, U19 - Oxyrynchos (Bahnasa)",on the western Nile bank,Ὀξύρυγχος - Ὀξυρύγχων πόλις - Ὀξυρυγχιτῶν πόλις - Νέα Ἰουστίνου πόλις,Aegyptus,"28.542574,30.65172;"
+1561,U,U19,Pakerke [Apeliotou],"Egypt, U19 - Pakerke [Apeliotou] (Girga)",,Πακερκη,Aegyptus,"28.534866,30.790823;"
+1568,Palestina,Palestina,Palestina,Israel - Palestina,in modern Israel and the Palestinian Territories,Παλαιστίνη,Iudaea,;
+1589,U,U09,Panopolis,"Egypt, U09 - Panopolis (Akhmim)",on the eastern Nile bank near U09 Sohag (2820),Πανὸς πόλις - Χεμμις,Aegyptus,"26.565878,31.746075;"
+1628,U,U04a,Pathyris,"Egypt, U04a - Pathyris (Gebelein)",,Παθυρις - Ἀφροδίτης πόλις - Ἐνταιγις,Aegyptus,"25.369659,32.473946;"
+1645,U,U20,Peenpasbytis,"Egypt, U20 - Peenpasbytis",,Πεενπασβυτις,Aegyptus,;
+1661,00,00b,Pelousion,"Egypt, 00b - Pelousion",,Πηλούσιον,Aegyptus,;
+1662,L,L14?,Pelousion,"Egypt, L14? - Pelousion (Tell el-Farama)","in the northeastern Delta, near the Mediterranean (47793)",Πηλούσιον,Aegyptus,"31.049917,32.600128;"
+1690,U,U04b,Peri Thebas,"Egypt, U04b - Peri Thebas",,Περὶ Θήβας,Aegyptus,;
+1750,00,00a,Pharbaithos,"Egypt, 00a - Pharbaithos",near 00a Persea (1701),Φαρβαιθος,Aegyptus,;
+1760,00,00a,Philadelpheia,"Egypt, 00a - Philadelpheia (Gharabet el-Gerza)",,Φιλαδέλφεια,Aegyptus,"29.453786,31.08033;"
+1766,00,00b,Philagris - Perkethayt,"Egypt, 00b - Philagris - Perkethayt (Hamuli)",near 00b Euhemeria (Qasr el-Banat) (675),Φιλαγρίς - Περκεθαυτ,Aegyptus,"29.27687,30.607072;"
+1775,00,00b,Philopator Apiados,"Egypt, 00b - Philopator Apiados","near 00b Apias (240), 00b Euhemeria (Qasr el-Banat) (675), 00b Herakleia (772)",Φιλοπάτωρ Ἀπιάδος,Aegyptus,;
+1779,00,00a,Philoteris,"Egypt, 00a - Philoteris",near 00a Tamais (2238),Φιλωτερίς,Aegyptus,;
+1786,U,U20,Phnebieus,"Egypt, U20 - Phnebieus",,Φνεβιευς,Aegyptus,;
+1812,00,00,Pia Baneos Epoikion,"Egypt, 00 - Pia Baneos Epoikion",,Πια Βανεως ἐποίκιον,Aegyptus,;
+1882,00,00c,Polemonos Meris,"Egypt, 00c - Polemonos Meris",,Πολέμωνος μερίς,Aegyptus,;
+1887,00,00b,Polydeukeia,"Egypt, 00b - Polydeukeia","near 00b Sethrempais (2122), 00b Theadelpheia (Batn el-Harit) (2349)",Πολυδεύκεια,Aegyptus,"29.333647,30.635694;"
+1916,Aethiopia,Aethiopia,Primis,"Egypt, Aethiopia - Primis (Qasr Ibrim)",on the eastern Nile bank,Πριμις - Πρημνις - Πρῖμα,Aegyptus,"22.6499972,32.0166707;"
+1944,00,00a?,Psei,"Egypt, 00a? - Psei",,Ψει,Aegyptus,;
+1949,Aethiopia,Aethiopia,Pselkis,"Egypt, Aethiopia - Pselkis (El-Dakka)",on the western Nile bank,Ψελκις - Ψελχις,Aegyptus,"23.8933915,32.8345775;"
+1956,00,00a,Psenharyo,"Egypt, 00a - Psenharyo","near 00a Ptolemais Hormou (El-Lahun) (2024), 00a Tanchoiris (2249)",Ψεναρυω,Aegyptus,"29.407835,30.764563;"
+1971,00,00a,Pseonnophris,"Egypt, 00a - Pseonnophris",,Ψεοννωφρις,Aegyptus,;
+1991,00,00c,Psinteo,"Egypt, 00c - Psinteo","near 00c Apollonopolis (267), 00c Bousiris (466), 00c Tebetny (2284)",Ψιντεω,Aegyptus,;
+1998,L,L01,Psychis,"Egypt, L01 - Psychis",,Ψυχις,Aegyptus,;
+2020,Phoenicia,Phoenicia,Ptolemais Akko,"Israel, Phoenicia - Ptolemais Akko (Ake)",,Πτολεμαίς,Syria,"32.922928375,35.07864225;"
+2023,U,U08,Ptolemais Hermeiou,"Egypt, U08 - Ptolemais Hermeiou (El-Mansha)",on the western Nile bank,Πτολεμαὶς Ἑρμείου,Aegyptus,"26.476779,31.802059;"
+2024,00,00a,Ptolemais Hormou,"Egypt, 00a - Ptolemais Hormou (El-Lahun)","near 00a Kerkesoucha Orous (1069), at the Moiris canal (1385)",Πτολεμαὶς Ὅρμου,Aegyptus,"29.206382,30.968603;"
+2027,00,00a,Ptolemais Nea,"Egypt, 00a - Ptolemais Nea","near 00a Karanis (Kom Aushim) (1008), 00a Tamauis (2238)",Πτολεμαὶς Νέα,Aegyptus,;
+2036,00,00b,Pyrreia,"Egypt, 00b - Pyrreia",,Πύρρεια,Aegyptus,;
+2058,Latium,Latium,Rome,"Italy, Latium - Rome",in the provincia di Roma,Ῥώμη,Latium et Campania (Regio I),"41.8917375,12.4861685;"
+2069,L,L02,Sachmis,"Egypt, L02 - Sachmis",,Σαχμις,Aegyptus,;
+2077,00,00c,Samareia,"Egypt, 00c - Samareia","near 00c Kerkesephis (1063), 00c Boukolos (2475)",Σαμάρεια,Aegyptus,;
+2096,L,L07?,Schedia,"Egypt, L07? - Schedia (El-Giza)","in the western Delta, ca. 30 km south of L00 Alexandria (100), ca. 3 km from L03? Kafr el-Dauwar (4403)",Σχεδία,Aegyptus,"31.13965,30.192032;"
+2122,00,00b,Sethrempais,"Egypt, 00b - Sethrempais","near 00b Alexandrou Nesos (105), 00b Polydeukeia (1887), 00b Theadelpheia (Batn el-Harit) (2349)",Σεθρεμπαις - Σεντρεμπαις,Aegyptus,;
+2126,U,U19,Sesphtha,"Egypt, U19 - Sesphtha (Sumusta)",,Σεσφθα - Σεφθα,Aegyptus,;
+2134,Phoenicia,Phoenicia,Sidon,"Lebanon, Phoenicia - Sidon (Saida)",,Σιδών,Syria,"33.560243,35.371208;"
+2157,00,00a,Soknopaiou Nesos,"Egypt, 00a - Soknopaiou Nesos (Dimeh)",near 00a Neilou Polis (Tell el-Rusas) (1433),Σοκνοπαιου Νῆσος,Aegyptus,"29.5334745,30.668916;"
+2207,U,U01,Syene,"Egypt, U01 - Syene (Assuan)",on the eastern Nile bank,Συηνη - Σοηνη,Aegyptus,"24.081158,32.89804;"
+2211,Syria,Syria,Syria,Syria - Syria,,Συρία - Κοίλη Συρία,Syria,;
+2216,00,00a,Syron Kome,"Egypt, 00a - Syron Kome","near 00a Ptolemais Hormou (El-Lahun) (2024), 00a Haueris (Hawara) (747)",Σύρων κώμη,Aegyptus,;
+2231,U,U19,Takona,"Egypt, U19 - Takona",on the western Nile bank,Τακονα,Aegyptus,;
+2233,U,U20,Talae,"Egypt, U20 - Talae (Tala)",,Ταλαη,Aegyptus,;
+2234,U,U19,Talao [Kato],"Egypt, U19 - Talao [Kato]",,Ταλαω,Aegyptus,"28.86996,30.850006;"
+2236,00,00c,Talithis,"Egypt, 00c - Talithis (Kom Talit)","near 00c Ibion Eikosipentarouron (885), 00c Kaminoi (994), 00c Kerkeosiris (1057), 00c Kerkesephis (1063), 00c Kerkethoeris, 00c Mouchis (1396), 00c Narmouthis (1421), 00c Tebtynis (2287)",Ταλιθις - Ταλι - Ταλει,Aegyptus,"29.121111,30.723889;"
+2251,00,00a,Tanis,"Egypt, 00a - Tanis",near 00a Philadelpheia (Gharabet el-Gerza) (1760),Τανις,Aegyptus,"29.3698,31.0427;"
+2284,00,00c,Tebetny,"Egypt, 00c - Tebetny","near 00c Kerkeesis (1051), 00c Magdola (1284), 00c Ptolemais Melissourgon (2026), 00c Samareia (2077), 00c Eleusis (624)",Τεβετνυ - Τεβετνοι,Aegyptus,"29.230607,30.808346;"
+2287,00,00c,Tebtynis,"Egypt, 00c - Tebtynis (Umm el-Baragat)",near 00c Theogonis (2376),Τεβτυνις - Τεπτυνις,Aegyptus,"29.107063,30.762808;"
+2288,U,U20,Techtho,"Egypt, U20 - Techtho (Dashtut)",,Τεχθω,Aegyptus,"28.769908,30.91132;"
+2293,U,U20,Tekmi,"Egypt, U20 - Tekmi",,Τεκμι,Aegyptus,;
+2349,00,00b,Theadelpheia,"Egypt, 00b - Theadelpheia (Batn el-Harit)","near 00b Alexandrou Nesos (105), 00b Polydeukeia (1887), 00b Philagris (1766); southeast of 00b Euhemeria (Qasr el-Banat) (675)",Θεαδέλφεια,Aegyptus,"29.348065,30.49696;"
+2355,U,U04b,Thebes,"Egypt, U04b - Thebes",,,Aegyptus,"25.68502752,32.6355912;"
+2366,00,00b,Themistou Meris,"Egypt, 00b - Themistou Meris",,Θεμίστου μερίς,Aegyptus,;
+2376,00,00c,Theogonis,"Egypt, 00c - Theogonis","near 00c Kerkeosiris (1057), 00c Talithis (2236), 00c Tebtynis (2287)",Θεογονίς - Θεαγενίς,Aegyptus,;
+2386,00,00b,Theoxenis,"Egypt, 00b - Theoxenis","near 00b Andromachis (172), 00b Hermopolis (813), 00c Narmouthis (1421), 00b Theadelpheia (Batn el-Harit) (2349)",Θεοξενίς - Θεαξενίς,Aegyptus,;
+2409,U,U19,Tholthis [Kato],"Egypt, U19 - Tholthis [Kato] (Talt)",,Θωλθις,Aegyptus,"28.8549407,30.8181533;"
+2417,00,00b,Thraso,"Egypt, 00b - Thraso",near 00b Theadelpheia (Batn el-Harit) (2349),Θρασω - Σαθρω,Aegyptus,;
+2427,U,U20,Tilothis - Neilopolis,"Egypt, U20 - Tilothis - Neilopolis (El-Dallas)",,Τιλωθις - Νείλου πόλις,Aegyptus,"29.184652,31.12046;"
+2470,00,00b,Trikomia,"Egypt, 00b - Trikomia",near 00b Lagis (1216),Τρικωμία,Aegyptus,;
+2475,00,00c,Tristomon,"Egypt, 00c - Tristomon",,Τρίστομον - Βούκολος - Βουκόλιον,Aegyptus,;
+2630,L,L00,Alexandreon Chora,"Egypt, L00 - Alexandreon Chora",near L00 Alexandria (100),Ἀλεξανδρέων χώρα,Aegyptus,;
+2634,U,U20,Hipponon,"Egypt, U20 - Hipponon (Qarara)",on the eastern Nile bank south of U20 El-Hiba (182),Ἱππώνων,Aegyptus,"28.649751,30.8668;"
+2641,L,L16?,Nesyt,"Egypt, L16? - Nesyt",in the eastern Delta,Νεσυτ - Νεουτ,Aegyptus,;
+2672,U,U19,Syron Kome,"Egypt, U19 - Syron Kome",,Σύρων κώμη,Aegyptus,;
+2712,L,L,Lower Egypt,"Egypt, L - Lower Egypt",,Κάτω Αἴγυπτος,Aegyptus,;
+2713,U,U20,Herakleopolites,"Egypt, U20 - Herakleopolites",,Ἡρακλεοπολίτης,Aegyptus,;
+2714,L,L01,Memphites,"Egypt, L01 - Memphites",,Μεμφίτης,Aegyptus,;
+2715,L,L12,Sebennytes,"Egypt, L12 - Sebennytes",,Σεβεννύτης,Aegyptus,;
+2717,U,U02,Apollonopolites,"Egypt, U02 - Apollonopolites",,Ἀπολλωνοπολίτης,Aegyptus,;
+2719,U,U09,Panopolites,"Egypt, U09 - Panopolites",,Πανοπολίτης,Aegyptus,;
+2720,U,U15,Hermopolites,"Egypt, U15 - Hermopolites",,Ἑρμοπολίτης,Aegyptus,;
+2721,U,U20,Koites,"Egypt, U20 - Koites",,Κωίτης,Aegyptus,;
+2722,U,U19,Oxyrynchites,"Egypt, U19 - Oxyrynchites",,Ὀξυρυγχίτης - Ἰουστινουπολίτης,Aegyptus,;
+2723,U,U20,Phathor,"Egypt, U20 - Phathor",,Φαθωρ - Ἁθορ,Aegyptus,;
+2727,Eastern desert,Eastern desert,Abu Sha'ar,"Egypt, Eastern desert - Abu Sha'ar","along the Hadriane Hodos (8313), at the Red Sea (3632)",,Aegyptus,"27.355677,33.679368;"
+2761,"Western desert, Oasis Magna","Western desert, Oasis Magna",Kysis,"Egypt, Western desert, Oasis Magna - Kysis (Dush)",in the territory of Hibis (El-Hiba) (2786); in the El-Kharga oasis (619),Κυσις,Aegyptus,"24.5664825,30.702219;"
+2762,"Western desert, Oasis Magna","Western desert, Oasis Magna",Kellis,"Egypt, Western desert, Oasis Magna - Kellis (Ismant el-Kharab)",in the El-Dakhla oasis (2753),Κελλις,Aegyptus,"25.517958,29.0756475;"
+2766,U,U,Upper Egypt,"Egypt, U - Upper Egypt",,Ἄνω Αἴγυπτος - Ἄνω χώρα - Ἑρμῆς,Aegyptus,;
+2774,U,U15,Antinoopolis,"Egypt, U15 - Antinoopolis (El-Sheikh Ibada)",on the eastern Nile bank,Ἀντινόου πόλις - Νέοι Ἕλληνες,Aegyptus,"27.8105625,30.8810025;"
+2775,Palestina,Palestina,Engada,"Israel, Palestina - Engada (En-Gedi)",at the west coast of the Dead Sea,Ἐνγαδα,Iudaea,"31.4626925,35.3877485;"
+2794,Eastern desert,Eastern desert,Klysma,"Egypt, Eastern desert - Klysma (Qulzum)",on the Isthmos near the Suez Canal,Κλύσμα,Aegyptus,"29.9701405,32.5601425;"
+2829,"Western desert, Oasis Parva","Western desert, Oasis Parva",Oasis Parva,"Egypt, Western desert, Oasis Parva (Bahariya)",,Ὄασις Μικρά,Aegyptus,"28.386613,28.910334;"
+2849,U,U04a,Pathyrites,"Egypt, U04a - Pathyrites",,Παθυρίτης,Aegyptus,;
+2851,U,U19,Ibion Chyseos,"Egypt, U19 - Ibion Chyseos",near U19 Chysis (6170),Ἰβιὼν Χυσεως,Aegyptus,;
+2857,U,U19,Kesmouchis,"Egypt, U19 - Kesmouchis",,Κεσμουχις,Aegyptus,;
+2860,U,U19,Monimou Epoikion,"Egypt, U19 - Monimou Epoikion",,Μονίμου ἐποίκιον,Aegyptus,;
+2862,U,U19,Nemera,"Egypt, U19 - Nemera",,Νεμερα - Νεμεραι - Νεμερων,Aegyptus,;
+2863,U,U19,Neophytou,"Egypt, U19 - Neophytou",near U19 Akoubiou Epoikion (47764),Νεοφύτου - Νεόφυτον,Aegyptus,;
+2868,U,U19,Ophis,"Egypt, U19 - Ophis",,Ὠφις,Aegyptus,"28.5854,30.770392;"
+2869,U,U19,Paeimis,"Egypt, U19 - Paeimis",,Παειμις,Aegyptus,"28.595648,30.691337;"
+2875,U,U19,Pela,"Egypt, U19 - Pela (Bella el-Mustagadda)",,Πελα,Aegyptus,"28.470193,30.663126;"
+2877,U,U19,Petne [Mese],"Egypt, U19 - Petne [Mese] (Etnia)",,Πετνη - Μετνη,Aegyptus,"28.661106,30.816665;"
+2885,U,U19,Psobthis [Apeliotou],"Egypt, U19 - Psobthis [Apeliotou] (Saft Abu Girg)",,Ψωβθις,Aegyptus,;
+2887,U,U19,Psobthis [Mese],"Egypt, U19 - Psobthis [Mese]",,Ψωβθις,Aegyptus,;
+2889,U,U19,Senao,"Egypt, U19 - Senao (Seila?)",,Σεναω,Aegyptus,;
+2897,U,U19,Seryphis,"Egypt, U19 - Seryphis (Eshruba)",ca. 6 km east of U19 Oxyrynchos (1524),Σερυφις,Aegyptus,"28.509504,30.706236;"
+2900,U,U19,Sinkepha,"Egypt, U19 - Sinkepha",,Σιγκεφα - Σινκεφα - Σινκιφα,Aegyptus,;
+2902,U,U19,Stephanitidos Ktema,"Egypt, U19 - Stephanitidos Ktema",,Στεφανίτιδος κτῆμα,Aegyptus,;
+2904,U,U19,Taampeti,"Egypt, U19 - Taampeti (Tambadi)",,Τααμπετι - Ταμπετι - Τααμπιτει,Aegyptus,"28.629198,30.784812;"
+2905,U,U19,Tanais,"Egypt, U19 - Tanais",,Ταναις - Τανις,Aegyptus,;
+2906,U,U19,Tarouthinou,"Egypt, U19 - Tarouthinou",,Ταρουθίνου,Aegyptus,;
+2907,U,U19,Teis,"Egypt, U19 - Teis",,Τηις,Aegyptus,;
+2909,U,U19,Thmoinepsobthis,"Egypt, U19 - Thmoinepsobthis",,Θμοινεψωβθις,Aegyptus,;
+2911,U,U19,Thosbis,"Egypt, U19 - Thosbis",,Θωσβις,Aegyptus,;
+2914,U,U19,Toka,"Egypt, U19 - Toka",,Τοκα,Aegyptus,;
+2925,U,U15,Tertembythis,"Egypt, U15 - Tertembythis",,Τερτεμβυθις,Aegyptus,;
+2939,U,U15,Sesoncha,"Egypt, U15 - Sesoncha",,Σεσογχα,Aegyptus,;
+2950,U,U15,Pesla,"Egypt, U15 - Pesla",on the eastern Nile bank,Πεσλα,Aegyptus,;
+2965,U,U15,Iliou Epoikion,"Egypt, U15 - Iliou Epoikion",,Ἰλίου ἐποίκιον,Aegyptus,;
+2972,U,U15,Damaratou,"Egypt, U15 - Damaratou",,Δαμαράτου,Aegyptus,;
+2973,U,U15,Antinoites,"Egypt, U15 - Antinoites",,Ἀντινοίτης,Aegyptus,;
+2978,U,U03,Latopolites,"Egypt, U03 - Latopolites",,Λατοπολίτης,Aegyptus,;
+2982,U,U,Thebais,"Egypt, U - Thebais",,Θηβαίς,Aegyptus,;
+2987,Arabia,Arabia,Bostra,"Syria, Arabia - Bostra (Bosra)",in the Haurana (Hauran) region (748),Βόστρα,Arabia,"32.517971025,36.481471925;"
+2998,U,U07,Diospolites,"Egypt, U07 - Diospolites",,Διοπολίτης Μικρός,Aegyptus,;
+2999,U,U08,Thinites,"Egypt, U08 - Thinites",,Θινίτης,Aegyptus,;
+3011,U,U09,Psonis,"Egypt, U09 - Psonis (Bassuna)",northwest of U09 Panopolis (Akhmim) (1589),Ψωνις,Aegyptus,"26.665459,31.602632;"
+3017,U,U10b,Apollonopolites Heptakomias,"Egypt, U10b - Apollonopolites Heptakomias",on the western Nile bank opposite the U10a Antaiopolites (3020),Ἀπολλωνοπολίτης Ἑπτακωμίας - Ἀπόλλωνος Παγαρχία,Aegyptus,;
+3018,U,U10b,Naboo,"Egypt, U10b - Naboo",,Ναβοω,Aegyptus,;
+3019,U,U10b,Tanyaithis,"Egypt, U10b - Tanyaithis",,Τανυαιθις,Aegyptus,;
+3020,U,U10a,Antaiopolites,"Egypt, U10a - Antaiopolites",on the eastern Nile bank opposite the U10a Aphroditopolites and the U10b Apollonopolites Heptakomias,Ἀνταιοπολίτης,Aegyptus,;
+3023,U,U10a,Psinomerp( ),"Egypt, U10a - Psinomerp( )",,Ψινομερπ( ),Aegyptus,;
+3025,U,U13,Apa Apollo Monasterion,"Egypt, U13 - Apa Apollo Monasterion (Deir el-Bala’izah)","on the western Nile bank, ca. 15 km south of U13 Assiut (1271)",Ἀββᾶ Ἀπολλῶ μοναστήριον - Ἀββᾶ Πουλει Πἐτρα,Aegyptus,"27.00798,31.23217;"
+3027,U,U13,Lykopolites,"Egypt, U13 - Lykopolites",,Λυκοπολίτης,Aegyptus,;
+3031,U,U17,Apollonopolis,"Egypt, U17 - Apollonopolis",,Ἀπόλλωνος πόλις,Aegyptus,;
+3032,U,U17,Kynopolites,"Egypt, U17 - Kynopolites",,Κυνοπολίτης,Aegyptus,;
+3037,U,U20,Chennis,"Egypt, U20 - Chennis",,Χεννις,Aegyptus,;
+3039,U,U20,Gessias,"Egypt, U20 - Gessias",,Γεσσιάς,Aegyptus,;
+3045,U,U20,Neson Kome,"Egypt, U20 - Neson Kome (Mayyanat el-Waqf?)",,Νήσων κώμη - Μουη,Aegyptus,;
+3047,U,U20,Onosis,"Egypt, U20 - Onosis",,Ὀνωσις,Aegyptus,;
+3053,U,U20,Taamorou,"Egypt, U20 - Taamorou (Dahamaru)",,Τααμορου - Τααμωρου - Ταμμωρου,Aegyptus,"28.690262,30.813912;"
+3055,U,U20,Tebetny,"Egypt, U20 - Tebetny",,Τεβετνυ,Aegyptus,;
+3062,U,U20,Tlesidos Epoikion,"Egypt, U20 - Tlesidos Epoikion",,Τλεσιδος ἐποίκιον,Aegyptus,;
+3063,U,U20,Toemesis,"Egypt, U20 - Toemesis",,Τοεμησις,Aegyptus,;
+3069,L,L06?,Kabasites,"Egypt, L06? - Kabasites",,Καβασίτης,Aegyptus,;
+3072,L,L07?,Metelites,"Egypt, L07? - Metelites",in the western Delta,Μετηλίτης,Aegyptus,;
+3080,L,L03,Gynaikopolites,"Egypt, L03 - Gynaikopolites",,Γυναικοπολίτης,Aegyptus,;
+3081,L,L04,Prosopites,"Egypt, L04 - Prosopites",,Προσωπίτης,Aegyptus,;
+3084,L,L05,Therythis,"Egypt, L05 - Therythis",,Θερυθις,Aegyptus,;
+3086,L,L10,Athribites,"Egypt, L10 - Athribites",,Ἀθριβίτης,Aegyptus,;
+3089,L,L14,Sethroites,"Egypt, L14 - Sethroites",,Σεθρωίτης,Aegyptus,;
+3090,L,L16,Mendesios,"Egypt, L16 - Mendesios",,Μενδήσιος,Aegyptus,;
+3097,U,U13,Ptemo,"Egypt, U13 - Ptemo",,Πτεμω,Aegyptus,;
+3113,Mesopotamia,Mesopotamia,Beth Phouraia,"Syria, Mesopotamia - Beth Phouraia",on the river Euphrates (11934) in the district of Appadana (4091),Βηθ Φουραια,Syria,;
+3130,Palestina,Palestina,Elousa,"Israel, Palestina - Elousa (Halasa)",in the Negev,Ἔλουσα,Arabia,"31.0995445,34.6483245;"
+3146,Arabia,Arabia,Maoza,"Jordan, Arabia - Maoza",south of the Dead Sea; near Zoara (Ghor el-Safi) (10609); near Petra (3184),Μαωζα,Arabia,;
+3148,Palestina,Palestina,Masada,"Israel, Palestina - Masada (El-Sebbe)",,Μασάδα,Iudaea,"31.317111,35.353756;"
+3152,Campania,Campania,Misenum,"Italy, Campania - Misenum (Miseno)",near Bauli (Bacoli) (32281); in the provincia di Napoli,Μισηνόν - Μισηνοί,Latium et Campania (Regio I),"40.786279,14.084884;"
+3154,"Western desert, Oasis Magna","Western desert, Oasis Magna",Mothis,"Egypt, Western desert, Oasis Magna - Mothis (Mut)",in the El-Dakhla oasis (2753),Μωθις - Μωθιτῶν πόλις - Μαθων,Aegyptus,"25.483192,28.980561;"
+3156,Eastern desert,Eastern desert,Myos Hormos,"Egypt, Eastern desert - Myos Hormos (Quseir el-Qadim)",at the Red Sea (3632),Μυὸς Ὅρμος - Ἀφροδίτης Ὅρμος,Aegyptus,"26.156611,34.24401;"
+3162,Palestina,Palestina,Nessana,"Israel, Palestina - Nessana (Auja Hafir)",,Νεσσανα,Arabia,"30.87626,34.427774;"
+3184,Arabia,Arabia,Petra,"Jordan, Arabia - Petra",,Πέτρα,Arabia,"30.328981,35.442275;"
+3189,Campania,Campania,Puteoli,"Italy, Campania - Puteoli (Pozzuoli)",near Cumae (Cuma) (14437); in the provincia di Napoli,Ποτίολοι - Δικαιάρχεια,Latium et Campania (Regio I),"40.827957,14.121869;"
+3217,Syria,Syria,Apameia,"Syria, Apameia (Qala’at el-Medik)",at the river Orontes (47885); ca. 44 km northwest of Epiphaneia (Hama) (11862),Ἀπαμεία,Syria,"35.422241,36.402509;"
+3332,U,U20,Toy,"Egypt, U20 - Toy (Tuwa)",,Τωυ - Τωου,Aegyptus,;
+3346,U,U10b,Apotheke,"Egypt, U10b - Apotheke (Abutig)",,Ἀποθήκη,Aegyptus,"27.043246,31.318371;"
+3365,Campania,Campania,Herculaneum,"Italy, Campania - Herculaneum (Ercolano)",in the provincia di Napoli,,Latium et Campania (Regio I),"40.805843,14.348058;"
+3385,U,U20,Peene,"Egypt, U20 - Peene (Baha)",,Πεενη,Aegyptus,;
+3586,Caria,Caria,Aphrodisias,"Turkey, Caria - Aphrodisias (Geira)",,Ἀφροδισιάς - Νινόη,Asia,"37.7085907133,28.7236076307;"
+3717,U,U20,Peenschon,"Egypt, U20 - Peenschon",,Πεενσχων,Aegyptus,;
+3797,U,U15,Berky,"Egypt, U15 - Berky (Kom el-Rahib)",,Βερκυ - ἐποίκιον Βερκυ,Aegyptus,"28.333897,30.607999;"
+4085,U,U15,Peentalis,"Egypt, U15 - Peentalis (Bihdal)",,Πεενταλις,Aegyptus,"28.113288,30.699977;"
+4584,U,U15,Ibion Panektyreos,"Egypt, U15 - Ibion Panektyreos",,Ἰβιὼν Πανεκτυρεως,Aegyptus,;
+4652,U,U19,Isieion Ano,"Egypt, U19 - Isieion Ano",,Ἰσιεῖον Ἄνω,Aegyptus,;
+6170,U,U19,Chysis,"Egypt, U19 - Chysis (Shusha)",on the western Nile bank,Χυσις,Aegyptus,"28.300524,30.667061;"
+7670,U,U09,Toeto,"Egypt, U09 - Toeto",,Τοετω,Aegyptus,"26.768177,31.498968;"
+9124,U,U19,Tholthis [Thmoisepho],"Egypt, U19 - Tholthis [Thmoisepho]",,Θωλθις,Aegyptus,"28.850057,30.827262;"
+10454,U,U15,Abba Apollotos Monasterion,"Egypt, U15 - Abba Apollotos Monasterion (Bawit)",near U15 Titkois (2921),Ἀββᾶ Ἀπόλλωτος μοναστήριον,Aegyptus,"27.550975,30.7099896;"
+10610,U,U15,Psenamosis,"Egypt, U15 - Psenamosis",,Ψεναμωσις,Aegyptus,;
+11742,L,L18,Boubastites,"Egypt, L18 - Boubastites",,Βουβαστίτης,Aegyptus,;
+11755,U,U19,Naoueos,"Egypt, U19 - Naoueos",,Ναουεως,Aegyptus,;

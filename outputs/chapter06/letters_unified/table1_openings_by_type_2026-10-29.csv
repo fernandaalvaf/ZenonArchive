@@ -1,0 +1,44 @@
+Type of text,Opening formula (or TOTAL),Texts
+letter,TOTAL,543
+letter,NOM DAT χαίρειν,350
+letter,ὑπόμνημα DAT παρὰ GEN,25
+letter,DAT χαίρειν NOM,23
+letter,ὑπόμνημα DAT,3
+letter,ὑπόμνημα παρὰ GEN,3
+letter,DAT NOM χαίρειν,1
+letter,DAT ὑπόμνημα παρὰ GEN,1
+letter,ὑπόμνημα,1
+letter,ὑπόμνημα GEN,1
+letter,none detected,135
+account,TOTAL,158
+account,NOM DAT χαίρειν,1
+account,none detected,157
+petition,TOTAL,39
+petition,DAT χαίρειν NOM,26
+petition,ὑπόμνημα DAT παρὰ GEN,3
+petition,DAT χαίρειν,1
+petition,ὑπόμνημα παρὰ GEN DAT,1
+petition,none detected,8
+receipt,TOTAL,34
+receipt,NOM DAT χαίρειν,2
+receipt,none detected,32
+list,TOTAL,27
+list,ὑπόμνημα DAT,1
+list,ὑπόμνημα GEN,1
+list,ὑπόμνημα GEN DAT,1
+list,none detected,24
+contract,TOTAL,14
+contract,none detected,14
+declaration,TOTAL,5
+declaration,NOM DAT χαίρειν,1
+declaration,none detected,4
+administration,TOTAL,5
+administration,none detected,5
+report,TOTAL,1
+report,none detected,1
+judicial,TOTAL,1
+judicial,none detected,1
+petition/letter,TOTAL,1
+petition/letter,DAT χαίρειν NOM,1
+estimate,TOTAL,1
+estimate,none detected,1

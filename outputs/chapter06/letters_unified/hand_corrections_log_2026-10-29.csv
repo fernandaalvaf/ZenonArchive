@@ -1,0 +1,37 @@
+TMID,Content,raw extraction,after hand correction,action
+688,Letter: private,NOM DAT χαίρειν | NOM DAT χαίρειν,NOM DAT χαίρειν,relabelled/changed
+709,Letter: private,NOM DAT χαίρειν | NOM DAT χαίρειν,NOM DAT χαίρειν,relabelled/changed
+715,Letter: private,NOM DAT χαίρειν | NOM DAT χαίρειν,NOM DAT χαίρειν,relabelled/changed
+834,Letter: official,NOM DAT χαίρειν,ὑπόμνημα παρὰ GEN,relabelled/changed
+863,List: note,ὑπόμνημα DAT | ὑπόμνημα DAT,ὑπόμνημα GEN DAT | ὑπόμνημα GEN DAT,relabelled/changed
+904,Letter: private,DAT NOM χαίρειν,NOM DAT χαίρειν,relabelled/changed
+936,Account,ὑπόμνημα DAT,,dropped (no greeting kept)
+941,Letter: official,ὑπόμνημα DAT παρὰ GEN,,dropped (no greeting kept)
+951,Letter: official,ὑπόμνημα DAT παρὰ GEN | ὑπόμνημα DAT παρὰ GEN,ὑπόμνημα DAT παρὰ GEN,relabelled/changed
+952,Letter: private,DAT NOM χαίρειν,NOM DAT χαίρειν,relabelled/changed
+1011,letter,NOM DAT χαίρειν | NOM DAT χαίρειν | NOM DAT χαίρειν | ὑπόμνημα DAT παρὰ GEN,NOM DAT χαίρειν | NOM DAT χαίρειν | ὑπόμνημα DAT παρὰ GEN,relabelled/changed
+1048,Letter: official,NOM DAT χαίρειν,ὑπόμνημα παρὰ GEN,relabelled/changed
+1080,Letter: business,NOM DAT χαίρειν,,dropped (no greeting kept)
+1113,petition,ὑπόμνημα DAT,ὑπόμνημα παρὰ GEN DAT,relabelled/changed
+1127,Letter: official,NOM DAT χαίρειν,DAT ὑπόμνημα παρὰ GEN,relabelled/changed
+1137,Letter: official,NOM DAT χαίρειν | ὑπόμνημα DAT | ὑπόμνημα DAT παρὰ GEN,NOM DAT χαίρειν | ὑπόμνημα DAT παρὰ GEN,relabelled/changed
+1155,Letter: official,NOM DAT χαίρειν,ὑπόμνημα παρὰ GEN,relabelled/changed
+1165,petition,NOM DAT χαίρειν,DAT χαίρειν NOM,relabelled/changed
+1208,Letter: private,NOM DAT χαίρειν,ὑπόμνημα GEN,relabelled/changed
+1214,Letter: private,NOM DAT χαίρειν | NOM DAT χαίρειν,NOM DAT χαίρειν,relabelled/changed
+1217,Letter: private,NOM DAT χαίρειν,,dropped (no greeting kept)
+1234,petition,NOM DAT χαίρειν,DAT χαίρειν,relabelled/changed
+1251,petition,NOM DAT χαίρειν,DAT χαίρειν NOM,relabelled/changed
+1259,petition,NOM DAT χαίρειν,DAT χαίρειν NOM,relabelled/changed
+1264,Administration: report,NOM DAT χαίρειν,,dropped (no greeting kept)
+1280,Letter: official,ὑπόμνημα DAT παρὰ GEN,ὑπόμνημα DAT,relabelled/changed
+1282,petition,NOM DAT χαίρειν | ὑπόμνημα DAT παρὰ GEN,ὑπόμνημα DAT παρὰ GEN,relabelled/changed
+1284,Letter: official,ὑπόμνημα DAT παρὰ GEN,ὑπόμνημα,relabelled/changed
+1310,List,NOM DAT χαίρειν,ὑπόμνημα GEN,relabelled/changed
+1318,Letter: official,ὑπόμνημα DAT,,dropped (no greeting kept)
+1428,Letter: private,NOM DAT χαίρειν | NOM DAT χαίρειν,NOM DAT χαίρειν,relabelled/changed
+1654,petition,NOM DAT χαίρειν,DAT χαίρειν NOM,relabelled/changed
+1988,Letter: official,ὑπόμνημα DAT | ὑπόμνημα DAT παρὰ GEN,ὑπόμνημα DAT παρὰ GEN | ὑπόμνημα DAT παρὰ GEN,relabelled/changed
+2296,List,ὑπόμνημα DAT | ὑπόμνημα DAT,DAT ὑπόμνημα | ὑπόμνημα DAT,relabelled/changed
+2426,petition,NOM DAT χαίρειν,DAT χαίρειν NOM,relabelled/changed
+18825,?,DAT NOM χαίρειν,,dropped (no greeting kept)

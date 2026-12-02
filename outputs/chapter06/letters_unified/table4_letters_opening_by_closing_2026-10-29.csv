@@ -1,0 +1,20 @@
+Opening formula,Closing formula,Letters
+DAT NOM χαίρειν,none detected,1
+DAT χαίρειν NOM,εὐτύχει,11
+DAT χαίρειν NOM,ἐρρῶσθαι/ἔρρωσο,3
+DAT χαίρειν NOM,none detected,10
+DAT ὑπόμνημα παρὰ GEN,ἐρρῶσθαι/ἔρρωσο,1
+NOM DAT χαίρειν,ἐρρῶσθαι/ἔρρωσο,269
+NOM DAT χαίρειν,εὐτύχει,7
+NOM DAT χαίρειν,none detected,74
+ὑπόμνημα,none detected,1
+ὑπόμνημα DAT,none detected,3
+ὑπόμνημα DAT παρὰ GEN,εὐτύχει,6
+ὑπόμνημα DAT παρὰ GEN,ἐρρῶσθαι/ἔρρωσο,2
+ὑπόμνημα DAT παρὰ GEN,none detected,17
+ὑπόμνημα GEN,ἐρρῶσθαι/ἔρρωσο,1
+ὑπόμνημα παρὰ GEN,none detected,3
+none detected,ἐρρῶσθαι/ἔρρωσο,56
+none detected,εὐτύχει,3
+none detected,none detected,76
+TOTAL,,544

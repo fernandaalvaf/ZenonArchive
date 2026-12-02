@@ -1,0 +1,843 @@
+TMID,Content,Sentence,Request Type,Request Verb
+663,contract,None,None,None
+664,receipt,None,None,None
+665,contract,None,None,None
+666,account,None,None,None
+667,account,None,None,None
+668,account,None,None,None
+669,account,None,None,None
+670,account,None,None,None
+671,account,None,None,None
+672,letter,None,None,None
+673,account,None,None,None
+674,account,None,None,None
+675,account,None,None,None
+677,letter,καλῶς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,δίδωμι
+678,letter,None,None,None
+679,letter,None,None,None
+680,letter,None,None,None
+681,letter,None,None,None
+682,account,None,None,None
+683,letter,καλῶς ἂν ποι(ήσαις) τὸν,καλῶς ἂν (οὖν) ποιήσαις,ὑπάρχω
+684,letter,None,None,None
+685,letter,καλῶς οὖν ποήσεις*,καλῶς (οὖν) ποιήσεις,ἀποστέλλω
+686,letter,καλῶς ἂ[ν] [οὖν] [ποιήσαις],καλῶς ἂν (οὖν) ποιήσαις,μιμνῄσκω
+687,letter,None,None,None
+688,letter,καλῶς ἂν οὖμ* ποήσαις*,καλῶς ἂν (οὖν) ποιήσαις,ἐπισκοπέω
+688,letter,καλῶς ἂν οὖμ* ποήσαις* καὶ περὶ τούτων,καλῶς ἂν (οὖν) ποιήσαις,ἐπισκοπέω
+689,letter,None,None,None
+690,letter,καλῶς ἂν οὖν̣ ποιήσα[ι]ς |gap=unknown||gap=2|λ̣ε̣λ̣ειμμένωι,καλῶς ἂν (οὖν) ποιήσαις,ἐπισκοπέω
+691,letter,None,None,None
+692,letter,None,None,None
+693,letter,None,None,None
+694,petition,None,None,None
+695,letter,καλῶς ἂν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,δίδωμι
+696,letter,καλῶς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,ἐπιστέλλω
+696,letter,καλῶς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,συντάσσω
+697,letter,None,None,None
+698,letter,"|gap=unknown| [ἐὰν] [οὖν] σ̣ο̣ι̣ φ̣α̣ί̣ν̣η̣τ̣αι , καλ̣ῶ̣ς̣ ἂν̣ ποιήσαι̣ς̣ |gap=4||gap=2|",καλῶς ἂν (οὖν) ποιήσαις,κομίζω
+699,letter,None,None,None
+700,letter,None,None,None
+701,letter,καλ[ῶς] ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,φιλοτιμέομαι
+702,letter,None,None,None
+703,letter,[καλῶς] [οὖν] [ποιήσεις],καλῶς (οὖν) ποιήσεις,γράφω
+704,letter,καλῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,ἐπισκοπέω
+705,letter,"καλῶς ἂν οὖν ποιήσαις , ὡς ἂν",καλῶς ἂν (οὖν) ποιήσαις,εὐκαιρέω
+706,letter,καλῶς ἂν οὖν ποι̣ή̣σαις,καλῶς ἂν (οὖν) ποιήσαις,δίδωμι
+707,letter,καλῶς ἂν οὖν ποιήσαις |gap=7| [τ]ή̣[ν] τε ἐπιστολὴν,καλῶς ἂν (οὖν) ποιήσαις,ἀποδίδωμι
+708,letter,None,None,None
+709,letter,καλῶς ἂν οὖν ποιή[σαις] [μὴ],καλῶς ἂν (οὖν) ποιήσαις,ἀμελέω
+710,letter,|gap=unknown||gap=4||gap=4||gap=1| Μέλανθον καλῶς ποιήσεις γινώσ-|gap=unknown|α̣,καλῶς (οὖν) ποιήσεις,ἀμελέω
+711,letter,None,None,None
+712,letter,καλῶς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,φροντίζω
+713,letter,None,None,None
+714,letter,καλῶς δʼ ἂν ποιήσαις καὶ σὺ ἐκείνοις τε,καλῶς ἂν (οὖν) ποιήσαις,γράφω
+715,letter,σὺ δὲ καλῶς ποιήσεις,καλῶς (οὖν) ποιήσεις,ἐκπονέω
+716,letter,None,None,None
+717,letter,None,None,None
+718,letter,None,None,None
+719,letter,None,None,None
+720,letter,None,None,None
+721,letter,None,None,None
+722,letter,|gap=unknown||gap=3| καλῶς οὖν ἂν ποιήσαις συ|gap=unknown|,καλῶς ἂν (οὖν) ποιήσαις,ἐκπονέω
+723,letter,None,None,None
+724,letter,None,None,None
+725,list,None,None,None
+727,letter,None,None,None
+728,letter,None,None,None
+729,letter,None,None,None
+730,letter,None,None,None
+731,letter,None,None,None
+732,letter,None,None,None
+733,letter,None,None,None
+734,list,None,None,None
+735,letter,None,None,None
+736,letter,καλῶ̣[ς] [ἂν] [ποιήσαις] |gap=unknown|,καλῶς ἂν (οὖν) ποιήσαις,ἐκπονέω
+737,letter,None,None,None
+738,letter,None,None,None
+739,letter,ἐπισκεψ̣|gap=unknown| [καλῶς] [ἂν] [οὖν] [ποι]-ήσαις,καλῶς ἂν (οὖν) ποιήσαις,γράφω
+740,letter,None,None,None
+741,letter,None,None,None
+742,account,None,None,None
+743,account,None,None,None
+744,account,None,None,None
+745,account,None,None,None
+746,list,None,None,None
+747,letter,None,None,None
+748,letter,None,None,None
+749,letter,καὶ καλῶς ἂν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,γράφω
+750,letter,None,None,None
+751,letter,None,None,None
+752,letter,None,None,None
+753,letter,"καλῶς ἂν οὖν ποιήσαις , κ̣α̣θ̣ὸ̣ ἄν σου χρείαν",καλῶς ἂν (οὖν) ποιήσαις,ἔχω
+754,receipt,None,None,None
+755,letter,None,None,None
+756,letter,None,None,None
+757,letter,None,None,None
+758,letter,None,None,None
+759,letter,None,None,None
+760,letter,None,None,None
+761,receipt,None,None,None
+762,receipt,None,None,None
+763,receipt,None,None,None
+764,receipt,None,None,None
+765,receipt,None,None,None
+766,receipt,None,None,None
+767,receipt,None,None,None
+768,receipt,None,None,None
+769,letter,None,None,None
+770,letter,None,None,None
+771,letter,None,None,None
+772,letter,None,None,None
+773,letter,[κ]αλῶς δὲ ποιήσεις καὶ αὐτὸς,καλῶς (οὖν) ποιήσεις,παραγίγνομαι
+774,letter,None,None,None
+775,letter,None,None,None
+776,receipt,None,None,None
+777,receipt,None,None,None
+778,letter,None,None,None
+779,letter,καλῶς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,γράφω
+780,letter,None,None,None
+781,letter,ὡς ἂν οὖν σοι φαί-νηται καὶ περὶ τ[ούτ]ω̣ν καλῶς ἂν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,ἐπιστέλλω
+782,declaration,None,None,None
+783,letter,None,None,None
+784,letter,None,None,None
+785,letter,None,None,None
+786,receipt,None,None,None
+787,receipt,None,None,None
+788,letter,None,None,None
+789,letter,None,None,None
+790,letter,None,None,None
+791,letter,None,None,None
+792,letter,None,None,None
+793,petition,None,None,None
+794,letter,None,None,None
+795,letter,"καλῶς ἄν ποιήσαις , ἐὰν καί σοι",καλῶς ἂν (οὖν) ποιήσαις,φαίνω
+796,letter,σὺ οὖν καλῶς ἂν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,πρίαμαι
+797,letter,καλῶς ἂν̣ [οὖν] [ποιήσαις],καλῶς ἂν (οὖν) ποιήσαις,συναναγκάζω
+798,letter,καλῶς ἂν οὖν ποήσαις*,καλῶς ἂν (οὖν) ποιήσαις,γράφω
+799,petition,None,None,None
+800,letter,None,None,None
+801,letter,[καλῶς] π̣[οιή]σ̣εις,καλῶς (οὖν) ποιήσεις,ἐπιμελέομαι
+802,letter,None,None,None
+803,letter,None,None,None
+804,letter,None,None,None
+805,letter,None,None,None
+806,letter,None,None,None
+807,letter,None,None,None
+808,letter,καλῶς ἂν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,γράφω
+808,letter,"εἰσὶν δὲ χοῖεις* πέντε , καὶ περὶ ὧν σοι πρότερον ἔγραψα , καλῶς ἂν ποι-ήσαις , ἐάν σοι",καλῶς ἂν (οὖν) ποιήσαις,φαίνω
+809,letter,None,None,None
+810,letter,None,None,None
+811,letter,None,None,None
+812,letter,None,None,None
+813,letter,None,None,None
+814,report,None,None,None
+815,letter,None,None,None
+816,letter,None,None,None
+817,letter,"πρεσβευ|gap=unknown| τῆς καινῆς , καλῶς οὖ[ν] [ποιήσεις]",καλῶς (οὖν) ποιήσεις,παραγίγνομαι
+819,contract,None,None,None
+820,letter,None,None,None
+821,letter,None,None,None
+822,account,None,None,None
+823,letter,None,None,None
+824,letter,None,None,None
+825,letter,"ἐπειδὴ οἱ [συ]νταξάμενοι οὐ συνήντησαν ἐπὶ τὴν [κρίσιν] [περὶ] τῶν ἀμφιζβητουμένων* ἀμπελώνων , [κα]λ̣ῶς ποιήσεις",καλῶς (οὖν) ποιήσεις,συντάσσω
+826,letter,None,None,None
+827,letter,καλῶς ἂν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,ἀποστέλλω
+828,contract,None,None,None
+829,letter,None,None,None
+830,letter,None,None,None
+831,letter,None,None,None
+832,letter,None,None,None
+833,letter,None,None,None
+834,letter,None,None,None
+835,petition,None,None,None
+836,letter,None,None,None
+837,letter,None,None,None
+838,letter,καλῶς [οὖν] [ποι]-ήσεις,καλῶς (οὖν) ποιήσεις,εὐχαριστέω
+839,letter,καλῶ̣ς οὖν πο̣ήσε̣ι̣ς̣*,καλῶς (οὖν) ποιήσεις,συντάσσω
+840,letter,καλῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,συμπέμπω
+841,letter,None,None,None
+842,letter,None,None,None
+843,letter,None,None,None
+844,letter,None,None,None
+845,letter,None,None,None
+846,letter,None,None,None
+847,letter,None,None,None
+848,letter,None,None,None
+849,letter,None,None,None
+850,letter,None,None,None
+851,account,None,None,None
+852,letter,None,None,None
+853,letter,None,None,None
+854,letter,None,None,None
+855,letter,None,None,None
+856,letter,None,None,None
+857,letter,|gap=unknown| [κα]λῶς ἂν οὖν ποιήισαις*,καλῶς ἂν (οὖν) ποιήσαις,σπουδάζω
+858,letter,ἱπ-|gap=unknown_lines| [καλῶς] [οὖν] [ποιήσεις] [τὴν] [πᾶ]σ̣αν̣ σ̣[πουδὴν],καλῶς (οὖν) ποιήσεις,ποάω
+859,letter,None,None,None
+860,letter,None,None,None
+861,letter,None,None,None
+862,letter,None,None,None
+863,list,None,None,None
+864,letter,None,None,None
+865,letter,None,None,None
+866,letter,None,None,None
+867,letter,None,None,None
+868,letter,None,None,None
+869,petition,[καλῶς] οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,γράφω
+870,letter,καλῶς ἂν οὖν ποήσαις* μάλιστα μὲν,καλῶς ἂν (οὖν) ποιήσαις,ἀγοράζω
+870,letter,καὶ περὶ τούτων οὖμ* μοι ἐπιστείλας καλῶς ἂν ποήσαις*.,καλῶς ἂν (οὖν) ποιήσαις,ἀγοράζω
+871,letter,None,None,None
+872,letter,None,None,None
+873,letter,None,None,None
+874,letter,None,None,None
+875,letter,καλῶς ποήσεις*,καλῶς (οὖν) ποιήσεις,ἀποστέλλω
+876,letter,None,None,None
+877,account,None,None,None
+878,letter,καλῶς οὖν ποι̣ή̣σ̣[εις],καλῶς (οὖν) ποιήσεις,ἀποστέλλω
+879,letter,None,None,None
+880,letter,[καλῶς] [οὖν] [ποιήσεις],καλῶς (οὖν) ποιήσεις,παραδίδωμι
+881,petition,None,None,None
+882,letter,καλῶς ἂν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,ἀγοράζω
+883,letter,[ο]ἰ̣κ̣οδομει|gap=1||gap=unknown| κ̣α̣λ̣ῶ̣ς̣ ο̣ὖ̣ν ποιήσε̣ις,καλῶς (οὖν) ποιήσεις,συντάσσω
+884,letter,None,None,None
+885,letter,"περὶ τῶν ἡμιόνων ὧν ἀπέ[στει]λα πρὸς σὲ τοὺς παῖδας ὅπως ἡμῖν ἀγορασθ[ῶσιν] καὶ πρὸς σὲ παρακομισθῶσιν καὶ περὶ τῶν παρʼ Ἀπολλω[νίου] ἀποσταλῶσιν εἰς τὴν δωρεὰν \ἐν/ \Μέμφει/ τὴν Ἀπολλωνίου , καλῶς ἂν ποιήσαις εἰ μὲν",καλῶς ἂν (οὖν) ποιήσαις,ἐπιμελέομαι
+886,letter,None,None,None
+887,letter,None,None,None
+888,letter,None,None,None
+889,letter,None,None,None
+890,letter,None,None,None
+891,letter,None,None,None
+892,letter,καλῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,ἀξιόω
+893,contract,None,None,None
+894,letter,None,None,None
+895,letter,None,None,None
+896,letter,καλῶς δʼ ἂμ* ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,ἀγοράζω
+897,account,None,None,None
+898,letter,None,None,None
+899,letter,καλῶς οὖν ποιήσεις καταλυμάτιόν μοι,καλῶς (οὖν) ποιήσεις,ἑτοιμάζω
+900,letter,None,None,None
+901,letter,None,None,None
+902,receipt,None,None,None
+903,letter,None,None,None
+904,letter,None,None,None
+905,letter,None,None,None
+906,letter,"|gap=unknown|τ̣άλη , καλῶς ποιήσεις",καλῶς (οὖν) ποιήσεις,ἀποστέλλω
+907,letter,None,None,None
+908,letter,None,None,None
+909,receipt,None,None,None
+910,receipt,None,None,None
+911,letter,None,None,None
+912,account,None,None,None
+913,account,None,None,None
+914,letter,None,None,None
+915,letter,None,None,None
+916,letter,"ἀ[ποδεδωκό]των ἡμῶν Πύθωνι τὴν παρὰ σοῦ ἐπιστολὴν π̣[ερὶ] τ̣ῶν Α̣ [δραχμῶν] [ὧν] [ἔ]γραψας αὐτῶι κατατάξαι ὑπὲρ ἡμῶν , ἔφη σε προελεῖν α|gap=11||gap=1| καλῶς̣ [ο]ὖ̣ν ποιήσεις",καλῶς (οὖν) ποιήσεις,ἐπιστέλλω
+917,letter,None,None,None
+918,account,None,None,None
+919,letter,καλῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,ἐντυγχάνω
+920,letter,None,None,None
+921,letter,None,None,None
+922,letter,None,None,None
+923,letter,None,None,None
+924,letter,None,None,None
+925,letter,None,None,None
+926,letter,None,None,None
+927,letter,|gap=unknown| [κ]α̣λῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,σπουδάζω
+928,letter,"[καλῶς] [ἂν] [οὖ]μ* ποιήσαις , ὡς ἄν σοι",καλῶς ἂν (οὖν) ποιήσαις,ἀφοδάω
+929,letter,None,None,None
+930,letter,None,None,None
+931,letter,None,None,None
+932,declaration,None,None,None
+933,declaration,None,None,None
+934,letter,καλῶς οὖν̣ π̣[ο]ιήσ[εις],καλῶς (οὖν) ποιήσεις,ἀποστέλλω
+935,petition,καλῶς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,ἐπισκοπέω
+936,account,None,None,None
+937,account,None,None,None
+938,letter,None,None,None
+939,list,None,None,None
+940,account,None,None,None
+941,letter,None,None,None
+942,letter,None,None,None
+943,letter,None,None,None
+944,letter,None,None,None
+945,letter,καλῶς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,δίεμαι
+946,contract,None,None,None
+947,letter,καλῶς οὖν ποι-ήσεις μὴ παρέργως περὶ αὐτοῦ τὴν ἐπίσκεψιν,καλῶς (οὖν) ποιήσεις,ποιέω
+948,letter,"ἔτι οὖν καὶ νῦν καλῶς ποήσ[ε]ις* , εἰ μὴ",καλῶς (οὖν) ποιήσεις,ἀποστέλλω
+949,letter,None,None,None
+950,letter,καλῶς οὖν ποιή-σεις,καλῶς (οὖν) ποιήσεις,γράφω
+951,letter,καλῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,δίδωμι
+952,letter,None,None,None
+953,letter,"καὶ πρότερον μέν σοι ἐγράψαμεν εὐχαριστοῦντες ὅτι οἰκονομήσω περὶ τῶν χαλκῶν τῶν ὀφειλομένων ἡμῖν , καὶ νῦν δὲ καλῶς ποήσεις* πρὸ τοῦ Διότιμον",καλῶς (οὖν) ποιήσεις,ἀναπλέω
+953,letter,"καὶ περὶ τῆς δὲ οἰκίας καὶ τοῦ ἀμπελωνιδίου οὗ ἔγραψας ἡμῖν , καλῶς \ἂν/ \ποησαις/⟦ποησεις⟧*",καλῶς ἂν (οὖν) ποιήσαις,διατίθημι
+954,letter,καλῶς ἂ̣ν̣ ο̣ὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,σπουδάζω
+955,letter,"καλῶς ο̣ὖ̣ν̣ π̣οιήσεις , εἰ μήπ̣ω̣",καλῶς (οὖν) ποιήσεις,παραλαμβάνω
+956,account,None,None,None
+957,letter,None,None,None
+958,letter,None,None,None
+959,letter,"ἐὰν οὖν σοι δόξηι , καλῶς ποιήσεις",καλῶς (οὖν) ποιήσεις,γράφω
+960,letter,None,None,None
+961,letter,καλῶς ἂν οὖν ποιησαι*,καλῶς ἂν (οὖν) ποιήσαις,συντάσσω
+961,letter,καλῶς ἂν ποιήσαις καὶ τοῦτο ἐμοὶ,καλῶς ἂν (οὖν) ποιήσαις,δίδωμι
+962,letter,None,None,None
+963,account,None,None,None
+964,account,None,None,None
+965,account,None,None,None
+966,letter,καλῶς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,φροντίζω
+967,letter,None,None,None
+968,letter,None,None,None
+969,account,None,None,None
+970,account,None,None,None
+971,list,None,None,None
+972,letter,κα̣λ̣[ῶς] [ἂν] ποήσαις*,καλῶς ἂν (οὖν) ποιήσαις,φροντίζω
+973,letter,None,None,None
+974,letter,καλῶς ἂ̣[ν] [οὖν] [ποιήσαις],καλῶς ἂν (οὖν) ποιήσαις,γράφω
+975,letter,καλῶς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,ἐνθυμέομαι
+976,account,None,None,None
+977,account,None,None,None
+978,letter,"|gap=unknown| [ἐ]πιλαμβάνηται αὐτῆς καὶ τοῦ παιδίου , καλῶ̣ς ποιή̣[σεις]",καλῶς (οὖν) ποιήσεις,ἐπιμελέομαι
+979,letter,[καλῶς] [ἂ]ν πο̣ι̣ήσαις σύμ-βολόν \μοι/,καλῶς ἂν (οὖν) ποιήσαις,λαμβάνω
+980,letter,None,None,None
+981,letter,None,None,None
+982,letter,None,None,None
+983,contract,None,None,None
+984,letter,καλῶς ἂν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,μιμνῄσκω
+984,letter,[καλ]ῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,γράφω
+985,letter,"ἐὰν οὖν σοι φαίνηται , καλῶς ποιήσεις",καλῶς (οὖν) ποιήσεις,γράφω
+986,letter,None,None,None
+987,letter,καλῶς ποιήσεις,καλῶς (οὖν) ποιήσεις,γράφω
+988,receipt,None,None,None
+989,letter,None,None,None
+990,judicial,None,None,None
+991,letter,None,None,None
+992,letter,καλῶς ποιήσεις,καλῶς (οὖν) ποιήσεις,δίδωμι
+994,petition,None,None,None
+995,letter,None,None,None
+996,letter,κα-λῶς \οὖν/ ποιήσεις,καλῶς (οὖν) ποιήσεις,ἀξιόω
+997,letter,None,None,None
+998,contract,None,None,None
+999,declaration,None,None,None
+1000,letter,"καλῶς οὖν ποιή-σεις ,",καλῶς (οὖν) ποιήσεις,ἐπαναγιγνώσκω
+1001,letter,None,None,None
+1002,letter,τὸ ἐπιστόλιον περὶ τοῦ κηπίου καλῶς ποήσεις*,καλῶς (οὖν) ποιήσεις,λαμβάνω
+1003,letter,None,None,None
+1004,account,None,None,None
+1006,letter,καλῶς ἂν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,ἀποστέλλω
+1007,letter,None,None,None
+1008,letter,"εἰ εὐκαιρεῖς καὶ \παρακεῖταί/⟦παρακειτται⟧ σοι τὸ κερμάτιον τῆς ὀλύρας , καλῶς ποιή-σεις , ἄν τις παρὰ σοῦ",καλῶς (οὖν) ποιήσεις,παραγίγνομαι
+1009,contract,None,None,None
+1010,letter,None,None,None
+1011,letter,None,None,None
+1012,letter,κα[λῶς] [οὖν] ποήσεις*,καλῶς (οὖν) ποιήσεις,γράφω
+1013,account,None,None,None
+1014,letter,None,None,None
+1015,receipt,None,None,None
+1016,letter,None,None,None
+1017,receipt,None,None,None
+1018,letter,None,None,None
+1019,account,None,None,None
+1020,letter,None,None,None
+1021,letter,καλῶς ποή-σεις* τὰ παιδάριά μοι,καλῶς (οὖν) ποιήσεις,ἀποδίδωμι
+1022,petition,None,None,None
+1023,letter,None,None,None
+1024,letter,None,None,None
+1025,letter,None,None,None
+1026,letter,None,None,None
+1027,letter,None,None,None
+1028,letter,None,None,None
+1029,letter,"\ιστ|gap=4||gap=1||gap=unknown|/ παραγίνῃ , καῶς* ποιή̣σ̣εις με|gap=unknown|",καλῶς (οὖν) ποιήσεις,ἀποδίδωμι
+1030,letter,None,None,None
+1031,letter,None,None,None
+1032,letter,None,None,None
+1033,letter,None,None,None
+1034,letter,None,None,None
+1035,letter,None,None,None
+1036,letter,None,None,None
+1037,letter,None,None,None
+1038,letter,None,None,None
+1039,letter,None,None,None
+1040,account,None,None,None
+1041,letter,None,None,None
+1042,letter,None,None,None
+1043,letter,None,None,None
+1044,letter,None,None,None
+1045,letter,καλῶς οὖν [ποιήσεις] |gap=unknown|,καλῶς (οὖν) ποιήσεις,ἀποδίδωμι
+1046,letter,None,None,None
+1047,letter,None,None,None
+1048,letter,None,None,None
+1049,letter,καλῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,γράφω
+1050,letter,"καλῶς ποιήσεις , περὶ ὧν σοι Εἰρη-ναῖος",καλῶς (οὖν) ποιήσεις,ἐντέλλω
+1051,letter,None,None,None
+1052,petition,None,None,None
+1053,letter,None,None,None
+1054,letter,None,None,None
+1055,letter,None,None,None
+1056,letter,νῦν οὖν καλῶς ποιήσεις,καλῶς (οὖν) ποιήσεις,γράφω
+1057,letter,None,None,None
+1058,letter,None,None,None
+1059,letter,καλῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,δίδωμι
+1060,letter,None,None,None
+1061,petition,None,None,None
+1062,letter,None,None,None
+1063,letter,[καλῶς] [ἂ]ν̣ [οὖ]ν ποιήσαις |gap=unknown_lines|,καλῶς ἂν (οὖν) ποιήσαις,δίδωμι
+1064,letter,None,None,None
+1065,letter,None,None,None
+1066,letter,None,None,None
+1067,letter,None,None,None
+1068,letter,None,None,None
+1069,account,None,None,None
+1070,account,None,None,None
+1071,letter,None,None,None
+1072,letter,None,None,None
+1073,letter,σὺ δ̣ὲ̣ κ̣α̣λῶς ποι-ήσεις,καλῶς (οὖν) ποιήσεις,γράφω
+1073,letter,καλῶς δ[ὲ] [ποιήσ]εις καὶ τοὺς Ἄραβας,καλῶς (οὖν) ποιήσεις,εἰσπράσσω
+1074,letter,None,None,None
+1075,letter,π|gap=unknown| καλῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,γράφω
+1075,letter,καλῶς ἂν οὖν ποιήσαις ἕνεκεν τοῦ |gap=unknown|,καλῶς ἂν (οὖν) ποιήσαις,γράφω
+1076,letter,None,None,None
+1077,letter,None,None,None
+1078,letter,καλῶς ἂν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,μεταπέμπω
+1079,letter,καλῶς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,συναποστέλλω
+1080,letter,None,None,None
+1081,letter,None,None,None
+1082,letter,None,None,None
+1083,petition,καλῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,μεταπέμπω
+1084,letter,None,None,None
+1085,letter,None,None,None
+1086,letter,None,None,None
+1087,letter,None,None,None
+1088,letter,None,None,None
+1089,letter,None,None,None
+1090,petition,"κα-λῶς ἂν οὖν ποιήσαις , καθὰ καὶ ὁ βασι-λ̣ε̣ὺ̣ς̣ καὶ Ἀπολλώνιος ὁ διοικητὴς",καλῶς ἂν (οὖν) ποιήσαις,συντάσσω
+1091,letter,None,None,None
+1092,letter,None,None,None
+1093,letter,None,None,None
+1094,letter,None,None,None
+1095,letter,None,None,None
+1096,letter,None,None,None
+1097,letter,None,None,None
+1098,letter,None,None,None
+1099,petition,"[ἐὰν] οὖν σοι δόξηι , καλῶς ἂν [ποιήσαις]",καλῶς ἂν (οὖν) ποιήσαις,συντάσσω
+1100,letter,καλῶ[ς] [ἂν] [ποι]ήσαις ἐπιστροφὴν ὑπὲρ ἐμοῦ,καλῶς ἂν (οὖν) ποιήσαις,ποιέω
+1101,letter,None,None,None
+1102,account,None,None,None
+1103,letter,None,None,None
+1104,petition,καλῶ-[ς] [ἂν] [οὖ]ν ποιήσαις ο̣ὕ̣τω,καλῶς ἂν (οὖν) ποιήσαις,συντάσσω
+1105,petition,None,None,None
+1106,letter,None,None,None
+1107,letter,None,None,None
+1108,letter,None,None,None
+1109,letter,καλῶς ἂν π̣[οιήσαις] |gap=unknown|,καλῶς ἂν (οὖν) ποιήσαις,συντάσσω
+1110,letter,"καλῶ̣ς̣ ἂν ποιήσαις , εἰ καί σοι",καλῶς ἂν (οὖν) ποιήσαις,δοκέω
+1111,letter,None,None,None
+1112,petition,None,None,None
+1113,petition,None,None,None
+1114,account,None,None,None
+1115,letter,None,None,None
+1116,letter,σὺ οὖν καλῶς ποιήσεις σ̣αυτοῦ τε,καλῶς (οὖν) ποιήσεις,ἐπιμελέομαι
+1117,letter,None,None,None
+1118,letter,None,None,None
+1119,letter,None,None,None
+1120,petition,None,None,None
+1121,letter,None,None,None
+1122,letter,None,None,None
+1123,letter,None,None,None
+1124,letter,None,None,None
+1125,letter,"[εγρα]-ψαμες* σοι καὶ τ̣[ὸ] [πρίν] , καὶ νυνὶ δὲ καλ[ῶς] [ποιή]-σεις",καλῶς (οὖν) ποιήσεις,ἀποστέλλω
+1126,letter,None,None,None
+1127,letter,None,None,None
+1128,letter,καλῶς οὖν ποιήσε[ις] [ἵ]να μηθεὶς αὐτὸν,καλῶς (οὖν) ποιήσεις,ἀδικέω
+1129,letter,κα-λῶς ποιήσις*,καλῶς (οὖν) ποιήσεις,μεταπέμπω
+1130,petition,None,None,None
+1131,petition,None,None,None
+1132,letter,None,None,None
+1133,letter,None,None,None
+1134,letter,σὺ οὖν καλῶς ἂν ποήσαις*,καλῶς ἂν (οὖν) ποιήσαις,γράφω
+1135,letter,None,None,None
+1136,petition/letter,"καλῶς ἂν ποιήσαις , εἰ καί σοι",καλῶς ἂν (οὖν) ποιήσαις,δοκέω
+1137,letter,None,None,None
+1138,letter,None,None,None
+1139,letter,"καλῶς ποιήσεις , ἐὰν καὶ Ἀπολλωνίωι",καλῶς (οὖν) ποιήσεις,ἀποστέλλω
+1140,letter,καλῶς δὲ̣ [ποιήσ]ε̣ις,καλῶς (οὖν) ποιήσεις,ἀποστέλλω
+1141,letter,None,None,None
+1142,letter,None,None,None
+1143,letter,None,None,None
+1144,letter,None,None,None
+1145,letter,καλῶς οὖν ποιήσεις τούτου τε \τοῦ/ \χρόνου/ \ἐάν/ σοι,καλῶς (οὖν) ποιήσεις,φαίνω
+1146,letter,καλῶς̣ ἂ̣ν̣ ο̣ὖ̣ν̣ ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,προσφέρω
+1147,letter,[καλῶς] [ἂν] [οὖ]ν̣ [ποιήσαις],καλῶς ἂν (οὖν) ποιήσαις,γράφω
+1148,letter,None,None,None
+1149,letter,None,None,None
+1150,letter,καλῶς ποήσεις*,καλῶς (οὖν) ποιήσεις,γράφω
+1151,letter,None,None,None
+1152,letter,None,None,None
+1153,letter,None,None,None
+1154,account,None,None,None
+1155,letter,None,None,None
+1156,letter,καλῶς οὐν πο̣ι̣ή̣σεις,καλῶς (οὖν) ποιήσεις,ἀποστέλλω
+1157,petition,None,None,None
+1158,letter,None,None,None
+1159,letter,None,None,None
+1160,letter,None,None,None
+1161,letter,καλῶς ἂν ποιήσαις τὰ λίνα τὰ δορκάδεια,καλῶς ἂν (οὖν) ποιήσαις,ἀποστέλλω
+1162,letter,ε|gap=unknown| [καλ]ῶ̣ς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,γράφω
+1163,letter,καλῶς ἂν οὖν̣ ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,συντάσσω
+1164,letter,καλῶς οὖν πο-ήσεις*,καλῶς (οὖν) ποιήσεις,δίδωμι
+1165,petition,None,None,None
+1166,letter,None,None,None
+1167,letter,None,None,None
+1172,list,None,None,None
+1173,letter,None,None,None
+1174,letter,None,None,None
+1175,account,None,None,None
+1176,letter,None,None,None
+1177,account,None,None,None
+1178,letter,ε̣π̣|gap=unknown| [καλῶς] [ἂν] [οὖν] ποιήσαις κα̣[θὸ] [ἄ]ν̣ σου χρείαν ἔχ[ηι],καλῶς ἂν (οὖν) ποιήσαις,παρίστημι
+1179,letter,None,None,None
+1180,letter,None,None,None
+1182,letter,None,None,None
+1183,account,None,None,None
+1184,receipt,None,None,None
+1185,receipt,None,None,None
+1186,receipt,None,None,None
+1187,letter,[καλῶς] [ἂν] [οὖν] [ποιή]-σαις,καλῶς ἂν (οὖν) ποιήσαις,δίδωμι
+1188,letter,None,None,None
+1189,letter,None,None,None
+1190,letter,None,None,None
+1191,letter,None,None,None
+1192,letter,None,None,None
+1193,letter,None,None,None
+1194,letter,None,None,None
+1195,letter,None,None,None
+1196,administration,None,None,None
+1197,letter,None,None,None
+1198,letter,"καλῶς ἂν οὖν ποιήσαις , ὡς ἂν",καλῶς ἂν (οὖν) ποιήσαις,οἶδα
+1199,account,None,None,None
+1200,letter,None,None,None
+1201,account,None,None,None
+1202,account,None,None,None
+1203,account,None,None,None
+1204,letter,None,None,None
+1205,letter,\[τὰ]/ \[δ]ὲ/ σ̣τ̣ρωμάτια καὶ τὰς ψιλὰς [καλ]ῶς ποιήσ[εις],καλῶς (οὖν) ποιήσεις,ἀγοράζω
+1206,letter,[καλῶς] [π]οιήσεις,καλῶς (οὖν) ποιήσεις,διαλογίζομαι
+1207,letter,None,None,None
+1208,letter,None,None,None
+1209,letter,None,None,None
+1210,letter,|gap=unknown| [ἵπ]πους καὶ τὴν χίμαιραν καὶ τὴν ἀμνάδα καλῶς ποιήσ[εις] |gap=unknown|,καλῶς (οὖν) ποιήσεις,διαλογίζομαι
+1210,letter,"καὶ σὺ δέ , καθάπερ σ[οι] [καὶ] [ἐνδημοῦντι] [ἐμνήσθην] [,] \[καλ]ῶς/ \ποιήσεις/",καλῶς (οὖν) ποιήσεις,γράφω
+1211,letter,None,None,None
+1212,letter,"καλῶς οὖ[ν] [ποιήσεις] [,] [ἐάν] [σοι]",καλῶς (οὖν) ποιήσεις,δοκέω
+1213,letter,None,None,None
+1214,letter,None,None,None
+1215,letter,None,None,None
+1216,letter,None,None,None
+1217,letter,None,None,None
+1218,letter,None,None,None
+1219,letter,None,None,None
+1220,letter,None,None,None
+1221,letter,[καλῶ]ς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,γράφω
+1222,letter,"ἀριθμ|gap=unknown| καλῶς οὖμ* ποιήσεις , εἰ μὲν",καλῶς (οὖν) ποιήσεις,ἐκποιέω
+1223,letter,None,None,None
+1224,letter,None,None,None
+1225,letter,None,None,None
+1226,letter,None,None,None
+1227,letter,None,None,None
+1228,letter,"καλῶς ποήσεις* , καθάπερ σοι καὶ",καλῶς (οὖν) ποιήσεις,πάρειμι
+1229,letter,None,None,None
+1230,letter,None,None,None
+1231,letter,None,None,None
+1232,letter,καλῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,φροντίζω
+1233,letter,None,None,None
+1234,petition,None,None,None
+1235,letter,None,None,None
+1236,letter,None,None,None
+1237,letter,None,None,None
+1238,letter,καλῶς ποή̣[σεις]*,καλῶς (οὖν) ποιήσεις,γράφω
+1239,letter,None,None,None
+1240,letter,"|gap=7| [συ]ν̣ῆκται ἡμῖν |gap=6||gap=2|ν κτημάτιον |gap=7||gap=1| , καλῶς ποιήσεις , [ἕως] [Ἀρίστα]νδρος",καλῶς (οὖν) ποιήσεις,ἐπιδημέω
+1241,letter,None,None,None
+1242,letter,None,None,None
+1243,letter,None,None,None
+1244,letter,None,None,None
+1245,letter,[κ]α̣λῶς ποιήσεις,καλῶς (οὖν) ποιήσεις,μισθόω
+1246,letter,None,None,None
+1247,letter,None,None,None
+1248,letter,None,None,None
+1249,letter,None,None,None
+1250,petition,None,None,None
+1251,petition,None,None,None
+1252,petition,None,None,None
+1253,petition,None,None,None
+1254,petition,None,None,None
+1255,petition,None,None,None
+1256,letter,[κα]λ̣ῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,σπουδάζω
+1257,petition,None,None,None
+1258,petition,None,None,None
+1259,petition,None,None,None
+1260,petition,None,None,None
+1261,letter,None,None,None
+1262,letter,"καθάπερ οὖν ἀνώτερον γεγράφαμεν , ἐ̣[ὰ]ν κρίνηις μέτριον εἶναι , ὅταν περί τινος ἐντύχ\ω/\σιν/⟦εντυ|gap=3|χ|gap=4|σιν⟧ ο̣ἱ̣ παρʼ ἡμῶν , ἐάνπερ ἐπιεικῆ α̣[ἰ]τ̣ῶ̣[σι]ν , \καλῶς/ \ποιήσεις/",καλῶς (οὖν) ποιήσεις,ἐπιστρέφω
+1263,letter,[καλῶς] [οὖν] [ποι]ήσεις Ζήνωνί τε |gap=unknown||gap=2||gap=unknown||gap=1|ου,καλῶς (οὖν) ποιήσεις,ἐπιστρέφω
+1264,administration,None,None,None
+1265,administration,καλῶς [ἂν] [οὖν] [ποι]ήσαις,καλῶς ἂν (οὖν) ποιήσαις,φροντίζω
+1266,letter,None,None,None
+1267,letter,None,None,None
+1268,letter,None,None,None
+1269,letter,None,None,None
+1270,petition,None,None,None
+1271,letter,"ἐπεὶ οὖν σαυτὸν ἐπι̣-δέδωκας ἡμῖν , καλῶς ποιήσεις",καλῶς (οὖν) ποιήσεις,φροντίζω
+1272,letter,None,None,None
+1273,letter,None,None,None
+1274,letter,None,None,None
+1275,letter,None,None,None
+1276,letter,None,None,None
+1277,letter,None,None,None
+1278,letter,[καὶ] [τὰ] [δὲ] [λ]ο̣ι̣π̣ὰ κ̣αλῶς π̣[οι]-ή̣σ̣ε̣ι̣ς̣ χ̣ά̣ρτας,καλῶς (οὖν) ποιήσεις,μεταπέμπω
+1279,letter,None,None,None
+1280,letter,None,None,None
+1281,letter,α|gap=unknown| ἐγὼ καταφθείρομαι καλῶς ἂν ποιήσα[ις] |gap=unknown|,καλῶς ἂν (οὖν) ποιήσαις,μεταπέμπω
+1282,petition,|gap=1||gap=unknown| καλῶς ἂ[ν] [ο]ὖν π[οι]-ήσαις,καλῶς ἂν (οὖν) ποιήσαις,ἐπαναγκάζω
+1283,letter,[καλῶ]ς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,συντάσσω
+1284,letter,None,None,None
+1285,letter,None,None,None
+1286,letter,None,None,None
+1287,letter,None,None,None
+1289,letter,None,None,None
+1290,declaration,None,None,None
+1291,letter,None,None,None
+1292,letter,None,None,None
+1293,estimate,None,None,None
+1295,receipt,None,None,None
+1296,contract,None,None,None
+1297,contract,None,None,None
+1298,receipt,None,None,None
+1299,account,None,None,None
+1300,account,None,None,None
+1301,account,None,None,None
+1303,account,None,None,None
+1304,list,None,None,None
+1305,list,None,None,None
+1306,list,None,None,None
+1307,list,None,None,None
+1308,list,None,None,None
+1309,list,None,None,None
+1310,list,None,None,None
+1311,list,None,None,None
+1312,list,None,None,None
+1313,account,None,None,None
+1314,account,None,None,None
+1315,account,None,None,None
+1316,account,None,None,None
+1317,account,None,None,None
+1318,letter,None,None,None
+1319,list,None,None,None
+1320,list,None,None,None
+1321,list,None,None,None
+1322,list,None,None,None
+1323,list,None,None,None
+1324,account,None,None,None
+1325,account,None,None,None
+1326,account,None,None,None
+1328,account,None,None,None
+1329,account,None,None,None
+1330,account,None,None,None
+1331,account,None,None,None
+1332,account,None,None,None
+1333,account,None,None,None
+1334,account,None,None,None
+1335,account,None,None,None
+1336,account,None,None,None
+1337,account,None,None,None
+1339,account,None,None,None
+1340,account,None,None,None
+1341,account,None,None,None
+1342,account,None,None,None
+1343,account,None,None,None
+1344,account,None,None,None
+1345,account,None,None,None
+1346,account,None,None,None
+1347,account,None,None,None
+1348,account,None,None,None
+1349,account,None,None,None
+1350,account,None,None,None
+1351,account,None,None,None
+1352,account,None,None,None
+1353,account,None,None,None
+1354,account,None,None,None
+1355,account,None,None,None
+1356,account,None,None,None
+1357,account,None,None,None
+1358,account,None,None,None
+1359,account,None,None,None
+1360,account,None,None,None
+1361,account,None,None,None
+1362,account,None,None,None
+1363,account,None,None,None
+1364,account,None,None,None
+1365,account,None,None,None
+1366,account,None,None,None
+1367,account,None,None,None
+1368,account,None,None,None
+1369,account,None,None,None
+1370,account,None,None,None
+1371,account,None,None,None
+1372,account,None,None,None
+1373,account,None,None,None
+1374,receipt,None,None,None
+1375,account,None,None,None
+1376,list,None,None,None
+1377,account,None,None,None
+1378,account,None,None,None
+1379,account,None,None,None
+1380,list,None,None,None
+1381,list,None,None,None
+1382,account,None,None,None
+1383,account,None,None,None
+1384,list,None,None,None
+1385,account,None,None,None
+1386,account,None,None,None
+1387,account,None,None,None
+1388,account,None,None,None
+1391,account,None,None,None
+1392,account,None,None,None
+1393,account,None,None,None
+1394,account,None,None,None
+1395,account,None,None,None
+1396,account,None,None,None
+1397,account,None,None,None
+1398,account,None,None,None
+1399,account,None,None,None
+1400,account,None,None,None
+1401,account,None,None,None
+1402,list,None,None,None
+1403,account,None,None,None
+1404,account,None,None,None
+1405,account,None,None,None
+1406,account,None,None,None
+1408,account,None,None,None
+1409,account,None,None,None
+1410,account,None,None,None
+1411,account,None,None,None
+1412,account,None,None,None
+1413,account,None,None,None
+1414,account,None,None,None
+1415,account,None,None,None
+1416,account,None,None,None
+1417,account,None,None,None
+1418,account,None,None,None
+1419,account,None,None,None
+1420,account,None,None,None
+1421,account,None,None,None
+1422,account,None,None,None
+1423,account,None,None,None
+1424,account,None,None,None
+1425,account,None,None,None
+1426,letter,None,None,None
+1427,account,None,None,None
+1428,letter,None,None,None
+1429,letter,None,None,None
+1430,letter,None,None,None
+1431,letter,None,None,None
+1432,letter,None,None,None
+1433,account,None,None,None
+1434,account,None,None,None
+1435,letter,None,None,None
+1436,letter,None,None,None
+1437,letter,καλῶ[ς] [ποιήσεις] |gap=unknown|,καλῶς (οὖν) ποιήσεις,μεταπέμπω
+1438,letter,None,None,None
+1439,letter,None,None,None
+1440,letter,None,None,None
+1441,letter,None,None,None
+1442,letter,None,None,None
+1443,letter,None,None,None
+1444,letter,None,None,None
+1445,letter,None,None,None
+1446,letter,None,None,None
+1447,letter,[κα]λῶς οὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,ἀποστέλλω
+1448,letter,None,None,None
+1449,letter,None,None,None
+1450,petition,None,None,None
+1451,letter,None,None,None
+1452,administration,None,None,None
+1453,letter,None,None,None
+1454,letter,None,None,None
+1456,petition,None,None,None
+1457,letter,None,None,None
+1458,letter,None,None,None
+1459,letter,None,None,None
+1460,letter,None,None,None
+1461,letter,None,None,None
+1462,letter,|gap=unknown| καλῶς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,συντάσσω
+1463,letter,None,None,None
+1464,letter,None,None,None
+1465,letter,None,None,None
+1466,letter,None,None,None
+1467,letter,|gap=unknown_lines| καλῶς [ο]ὖν ποιήσεις,καλῶς (οὖν) ποιήσεις,γράφω
+1468,letter,None,None,None
+1469,letter,None,None,None
+1470,contract,None,None,None
+1471,letter,None,None,None
+1472,receipt,None,None,None
+1473,receipt,None,None,None
+1474,account,None,None,None
+1475,account,None,None,None
+1476,letter,"εἰ δʼ ἐπὶ τοῦ παρόντος ἡσυχίαν ἄγειν κελεύεις , τὸμ* μὲν καιρὸν αὐτὸς εἰδήσεις , ἐμοὶ δὲ \καλῶς/⟦καιλως⟧ ἂν ποιήσαις",καλῶς ἂν (οὖν) ποιήσαις,συντάσσω
+1477,letter,None,None,None
+1510,letter,καλ[ῶς] ἂν οὖν π[οι]ήσαις καὶ σὺ,καλῶς ἂν (οὖν) ποιήσαις,λαμβάνω
+1535,letter,None,None,None
+1553,account,None,None,None
+1559,letter,None,None,None
+1654,petition,None,None,None
+1726,account,None,None,None
+1732,letter,None,None,None
+1784,account,None,None,None
+1832,receipt,None,None,None
+1838,receipt,None,None,None
+1841,receipt,None,None,None
+1842,receipt,None,None,None
+1843,receipt,None,None,None
+1851,contract,None,None,None
+1856,letter,None,None,None
+1857,letter,None,None,None
+1859,letter,None,None,None
+1863,letter,καλῶς οὖν̣ [ποιήσεις],καλῶς (οὖν) ποιήσεις,καταμετρέω
+1865,letter,None,None,None
+1891,receipt,None,None,None
+1906,letter,None,None,None
+1919,letter,None,None,None
+1988,letter,None,None,None
+2100,letter,κ̣αλῶ[ς] ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,γράφω
+2293,letter,None,None,None
+2294,administration,καλῶς ἂν οὖν ποιήσαις τὴμ* πᾶσαν σπουδὴν,καλῶς ἂν (οὖν) ποιήσαις,ποιέω
+2294,administration,τ̣|gap=2||gap=unknown| καλ̣[ῶς] [ἂν] [οὖν] [ποιήσαις] [τὴν] [π]ᾶσαν σπουδὴν,καλῶς ἂν (οὖν) ποιήσαις,ποιέω
+2294,administration,καλῶς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,συντάσσω
+2294,administration,καλῶς ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,γράφω
+2296,list,None,None,None
+2373,account,None,None,None
+2413,letter,καλ[ῶς] ἂν οὖν ποιήσαις,καλῶς ἂν (οὖν) ποιήσαις,γράφω
+2426,letter,None,None,None
+2456,account,None,None,None
+4205,contract,None,None,None
+18825,contract,None,None,None

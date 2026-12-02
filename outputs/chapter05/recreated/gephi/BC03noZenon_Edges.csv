@@ -1,0 +1,725 @@
+Label,Provenance,Provenance_id,Origin,Source,Destination,Target,Archive,Archive_id,Language,date,expanded,timestamp
+77953,Egypt,49,Egypt,49,,,,,Greek,BC04 - BC01,BC03,0
+2542,Egypt,49,Egypt,49,,,,,Greek,BC04 - BC01,BC03,0
+4098,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC04 - BC01,BC03,0
+78113,Egypt,49,Egypt,49,,,,,Greek,BC04 - BC01,BC03,0
+78235,Egypt,49,Egypt,49,,,,,Greek,BC04 - BC01,BC03,0
+8262,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+133349,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+4380,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+78110,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+132458,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+4409,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+99688,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+99649,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+7513,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7480,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+5932,Magdola (Medinet Nehas),1284,Magdola (Medinet Nehas),1284,,,,,Greek,BC03,BC03,0
+7475,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7484,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+70172,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+42858,Gurob,720,Polydeukeia,1887,,,,,Greek,BC03,BC03,0
+132172,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+99684,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+77926,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+70174,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+7483,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+132154,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7477,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+99687,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7469,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+43326,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7452,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7481,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+77927,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+99683,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+99681,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+99673,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+77931,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+7456,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7441,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7704,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+78153,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+70175,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+41811,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+42857,Gurob,720,Alexandrou Nesos,105,,,,,Greek,BC03,BC03,0
+132153,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+99690,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7470,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+70173,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+99682,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+99689,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7540,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+78787,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+42859,Gurob,720,Andromachis,172,,,,,Greek,BC03,BC03,0
+59757,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+43674,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+78268,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+7598,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+78267,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+99695,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+99709,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+132472,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+3228,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+78266,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+79292,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+99718,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+99694,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+78714,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+99716,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3216,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+99696,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7541,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+78715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+78509,Philadelpheia (Gharabet el-Gerza),1760,Philadelpheia (Gharabet el-Gerza),1760,,,,,Greek,BC03,BC03,0
+321693,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+7339,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+78469,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+78468,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7128,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+66252,Gurob,720,Egypt,49,,,,,Greek,BC03,BC03,0
+77937,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+7551,Gurob,720,Pseonnophris,1971,,,,,Greek,BC03,BC03,0
+78232,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+78742,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+78829,Pathyrites,2849,Pathyrites,2849,,,,,Greek,BC03,BC03,0
+97073,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+132551,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+78539,Soknopaiou Nesos (Dimeh),2157,Soknopaiou Nesos (Dimeh),2157,,,,,Greek,BC03 - BC02,BC03,0
+4264,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+1596,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+88761,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+78485,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+321309,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+321308,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+172219,Herakleopolites,2713,Herakleopolites,2713,,,,,Greek,BC03 - BC02,BC03,0
+321318,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC01,BC03,0
+3535,Memphis,1344,Memphis,1344,,,,,Demotic /  Greek,BC03 - BC01,BC03,0
+7131,Arsinoites (Fayum),332,Berenikis Aigialou,429,,,,,Greek,BC03 - BC01,BC03,0
+78238,Hermopolites,2720,Hermopolites,2720,,,,,Greek,BC03 - BC01,BC03,0
+78249,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC01,BC03,0
+144232,Egypt,49,Egypt,49,,,,,Greek,BC03 - AD07,BC03,0
+142642,Egypt,49,Egypt,49,,,,,Greek,BC03 - AD08,BC03,0
+143048,Egypt,49,Egypt,49,,,,,Greek,BC03 - AD08,BC03,0
+143155,Egypt,49,Egypt,49,,,,,Greek,BC03 - AD08,BC03,0
+142785,Egypt,49,Egypt,49,,,,,Greek,BC03 - AD08,BC03,0
+142845,Egypt,49,Egypt,49,,,,,Greek,BC03 - AD08,BC03,0
+79265,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+78295,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+8290,Ankyropolis (El-Hiba),182,Aphroditopolis (Atfih),236,,,,,Greek,BC03,BC03,0
+5934,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+8291,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+703067,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+703069,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+43028,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3148,Ghoran,715,Arsinoe epi tou zeugmatos,325,Thraso,2417,,,Greek,BC03,BC03,0
+703051,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+4373,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+6228,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+4155,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+8325,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+99685,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+110222,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+7896,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+7894,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+7895,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+8256,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+78426,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+2936,Herakleopolis (Ihnasya el-Medina),801,Oxyrynchites,2722,,,Hippodamos,104,Greek,BC03,BC03,0
+3125,Herakleopolis (Ihnasya el-Medina),801,Oxyrynchites,2722,,,Hippodamos,104,Greek,BC03,BC03,0
+4387,Herakleopolis (Ihnasya el-Medina),801,Oxyrynchites,2722,,,Hippodamos,104,Greek,BC03,BC03,0
+4386,Herakleopolis (Ihnasya el-Medina),801,Oxyrynchites,2722,,,Hippodamos,104,Greek,BC03,BC03,0
+4388,Herakleopolis (Ihnasya el-Medina),801,Oxyrynchites,2722,,,Hippodamos,104,Greek,BC03,BC03,0
+4396,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8213,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+8215,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+8190,Ankyropolis (El-Hiba),182,Koites,2721,,,,,Greek,BC03,BC03,0
+8272,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+8214,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+3257,Ptolemais Hormou (El-Lahun),2024,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7588,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5190,Ankyropolis (El-Hiba),182,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8193,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Harimouthes toparches,95,Greek,BC03,BC03,0
+5587,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3126,Herakleopolis (Ihnasya el-Medina),801,Oxyrynchites,2722,,,Hippodamos,104,Greek,BC03,BC03,0
+8194,Ankyropolis (El-Hiba),182,Pela (Bella el-Mustagadda),2875,,,Harimouthes toparches,95,Greek,BC03,BC03,0
+8192,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Harimouthes toparches,95,Greek,BC03,BC03,0
+5263,Herakleopolites,2713,Herakleopolites,2713,,,,,Demotic /  Greek,BC03,BC03,0
+8191,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Harimouthes toparches,95,Greek,BC03,BC03,0
+320885,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+5018,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7544,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+43302,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+43301,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+8228,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+5314,Tebtynis (Umm el-Baragat),2287,Tebtynis (Umm el-Baragat),2287,,,,,Greek,BC03,BC03,0
+5209,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+7611,Gurob,720,Alexandria,100,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7719,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7663,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7660,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+5202,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+381300,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+388474,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+388476,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+388477,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+388478,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+388479,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+388480,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+388484,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+388507,Gurob,720,Alexandria,100,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7659,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7657,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7636,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7451,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+44589,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+44596,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7653,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7642,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7637,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+6220,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7672,Gurob,720,Alexandria,100,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7671,Gurob,720,Alexandria,100,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7670,Gurob,720,Alexandria,100,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7676,Gurob,720,Alexandria,100,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7673,Gurob,720,Alexandria,100,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7679,Gurob,720,Alexandria,100,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7675,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+5191,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+5213,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+5212,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+7593,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5218,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+704380,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+704306,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+388482,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+388481,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7467,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+704342,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+78716,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+704323,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+704324,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+704336,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7443,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+48160,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+132145,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+132217,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+704363,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+704304,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+703560,Herakleopolites,2713,Herakleopolites,2713,,,,,Greek,BC03,BC03,0
+704332,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+704326,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+704333,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+704321,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7466,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7468,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+704351,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+704359,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+704367,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3212,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5451,Tebtynis (Umm el-Baragat),2287,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8602,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+8232,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+4013,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+5211,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+5210,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+5208,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+8200,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Leodamas,130,Greek,BC03,BC03,0
+8197,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Leodamas,130,Greek,BC03,BC03,0
+8196,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Leodamas,130,Greek,BC03,BC03,0
+3127,Herakleopolis (Ihnasya el-Medina),801,Oxyrynchites,2722,,,Hippodamos,104,Greek,BC03,BC03,0
+8201,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Leodamas,130,Greek,BC03,BC03,0
+4537,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8198,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Leodamas,130,Greek,BC03,BC03,0
+3134,Ghoran,715,Arsinoites (Fayum),332,,,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+132468,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+132470,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+132471,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+7639,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7643,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7635,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+5588,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7648,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+2905,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+132553,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+2491,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7638,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+3133,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3253,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+4985,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+704352,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8282,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+8199,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Leodamas,130,Greek,BC03,BC03,0
+7644,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7646,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7655,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7640,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7666,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7476,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+3135,Magdola (Medinet Nehas),1284,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+44588,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7651,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7650,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+8195,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Harimouthes toparches,95,Demotic /  Greek,BC03,BC03,0
+7457,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7458,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+4251,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+7654,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7680,Gurob,720,Alexandria,100,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+388475,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+78815,Philadelpheia (Gharabet el-Gerza),1760,Philadelpheia (Gharabet el-Gerza),1760,,,,,Greek,BC03,BC03,0
+8271,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+8229,Ankyropolis (El-Hiba),182,Herakleopolites,2713,,,,,Demotic /  Greek,BC03,BC03,0
+5644,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3138,Ghoran,715,Hermopolis,813,,,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3139,Ghoran,715,Oxyryncha,1523,,,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3140,Ghoran,715,Ibion Eikosipentarouron,885,,,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+5813,Ankyropolis (El-Hiba),182,Herakleopolites,2713,,,,,Demotic /  Greek,BC03,BC03,0
+3241,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3242,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3243,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3244,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3245,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3250,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3252,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+7594,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3137,Ghoran,715,Arsinoites (Fayum),332,,,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3142,Ghoran,715,Arsinoites (Fayum),332,,,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3143,Ghoran,715,Eleusis,624,,,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3144,Ghoran,715,Memphis,1343,,,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3145,Ghoran,715,Hermopolis,813,,,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3251,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+8268,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+8265,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+8223,Ankyropolis (El-Hiba),182,Herakleopolites,2713,,,,,Greek,BC03,BC03,0
+3141,Ghoran,715,Oxyryncha,1523,,,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3146,Ghoran,715,Arsinoites (Fayum),332,,,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3218,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+3246,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3247,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3248,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+3249,Ghoran,715,Polemonos Meris,1882,Polemonos Meris,1882,"Diogenes, head of the nomarchia (nomarches)",68,Greek,BC03,BC03,0
+5205,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+8266,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+5207,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+4972,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Akestias, official",4,Greek,BC03,BC03,0
+8205,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+8255,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+6200,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,,,Greek,BC03,BC03,0
+5722,,,Philadelpheia (Gharabet el-Gerza),1760,Philadelpheia (Gharabet el-Gerza),1760,"Hermolaos, oikonomos, or his agent Apollonios",382,Greek,BC03,BC03,0
+131523,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Akestias, official",4,Greek,BC03,BC03,0
+7448,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+131522,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Akestias, official",4,Greek,BC03,BC03,0
+131521,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Akestias, official",4,Greek,BC03,BC03,0
+8226,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+4975,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Akestias, official",4,Greek,BC03,BC03,0
+4971,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Akestias, official",4,Greek,BC03,BC03,0
+4973,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Akestias, official",4,Greek,BC03,BC03,0
+7447,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+8304,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Akestias, official",4,Greek,BC03,BC03,0
+388489,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7450,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7449,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+5204,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+5206,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+4358,Ghoran,715,Arsinoites (Fayum),332,,,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+4363,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+4362,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+121856,Ghoran,715,Arsinoites (Fayum),332,,,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+3222,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+3223,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+118707,Ghoran,715,Arsinoites (Fayum),332,,,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+118708,Ghoran,715,Arsinoites (Fayum),332,,,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+4361,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+699754,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+699744,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+1064,Philadelpheia (Gharabet el-Gerza),1760,Philadelpheia (Gharabet el-Gerza),1760,,,,,Greek,BC03,BC03,0
+699757,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+43267,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+2371,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Demotic /  Greek,BC03,BC03,0
+5919,Magdola (Medinet Nehas),1284,Magdola (Medinet Nehas),1284,,,Thraseas,657,Greek,BC03,BC03,0
+115548,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+117582,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+4136,,,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+8085,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3197,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Apollonios, oikonomos",17,Greek,BC03,BC03,0
+8327,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+77938,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+4343,Oxyrynchites,2722,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+79302,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+99719,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+5694,Tebtynis (Umm el-Baragat),2287,Tebtynis (Umm el-Baragat),2287,,,,,Greek,BC03,BC03,0
+5214,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+4974,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Akestias, official",4,Greek,BC03,BC03,0
+4336,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+8206,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+43092,Gurob,720,Arsinoites (Fayum),332,,,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+8225,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+7736,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+118703,Ghoran,715,Arsinoites (Fayum),332,,,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+5726,,,Philadelpheia (Gharabet el-Gerza),1760,Philadelpheia (Gharabet el-Gerza),1760,"Hermolaos, oikonomos, or his agent Apollonios",382,Greek,BC03,BC03,0
+5723,,,Philadelpheia (Gharabet el-Gerza),1760,Philadelpheia (Gharabet el-Gerza),1760,"Hermolaos, oikonomos, or his agent Apollonios",382,Greek,BC03,BC03,0
+8207,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+4357,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+5881,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+118709,Ghoran,715,Arsinoites (Fayum),332,,,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+5724,,,Philadelpheia (Gharabet el-Gerza),1760,Philadelpheia (Gharabet el-Gerza),1760,"Hermolaos, oikonomos, or his agent Apollonios",382,Greek,BC03,BC03,0
+8257,Ankyropolis (El-Hiba),182,Tholthis [Kato] (Talt),2409,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+4977,,,Egypt,49,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+4976,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,,,Nikanor banker,153,Greek,BC03,BC03,0
+8283,Ankyropolis (El-Hiba),182,Tholthis [Kato] (Talt),2409,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+5684,,,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+5215,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+4351,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+78108,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5679,Ghoran,715,Herakleopolites,2713,Herakleopolites,2713,Kresilaos,509,Greek,BC03,BC03,0
+8203,Ankyropolis (El-Hiba),182,Tholthis [Kato] (Talt),2409,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+4360,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+4326,,,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+5189,Ankyropolis (El-Hiba),182,Memphites,2714,,,,,Greek,BC03,BC03,0
+4978,,,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+5194,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+4981,,,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+4982,,,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+5201,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+8281,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+8280,Ankyropolis (El-Hiba),182,Talao [Kato],2234,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+5348,Tebtynis (Umm el-Baragat),2287,Oxyrynchites,2722,Oxyrynchites,2722,Patron archiphylakites?,409,Greek,BC03,BC03,0
+8202,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+8258,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+8209,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+41505,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8211,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+7632,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8212,Ankyropolis (El-Hiba),182,Egypt,49,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+8210,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+8204,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+8220,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+5347,Tebtynis (Umm el-Baragat),2287,Oxyrynchites,2722,Oxyrynchites,2722,Patron archiphylakites?,409,Greek,BC03,BC03,0
+7819,Ankyropolis (El-Hiba),182,Tholthis [Kato] (Talt),2409,Tholthis [Kato] (Talt),2409,Ptolemaios policeman,204,Greek,BC03,BC03,0
+8208,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,Ptolemaios policeman,204,Greek,BC03,BC03,0
+7560,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7543,Gurob,720,Kerkeesis,1051,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7573,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+4986,Panopolites,2719,Panopolites,2719,,,,,Greek,BC03,BC03,0
+8227,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+8222,Ankyropolis (El-Hiba),182,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+7561,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7559,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7416,Gurob,720,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,"Aphthonetos, governor (strategos) of the Arsinoite nome",400,Greek,BC03,BC03,0
+7415,Gurob,720,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,"Aphthonetos, governor (strategos) of the Arsinoite nome",400,Greek,BC03,BC03,0
+7418,Gurob,720,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,"Aphthonetos, governor (strategos) of the Arsinoite nome",400,Greek,BC03,BC03,0
+7417,Gurob,720,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,"Aphthonetos, governor (strategos) of the Arsinoite nome",400,Greek,BC03,BC03,0
+7414,Gurob,720,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,"Aphthonetos, governor (strategos) of the Arsinoite nome",400,Greek,BC03,BC03,0
+7419,Gurob,720,Krokodilopolis (Medinet el-Fayum),327,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7412,Gurob,720,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,"Aphthonetos, governor (strategos) of the Arsinoite nome",400,Greek,BC03,BC03,0
+4374,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+4378,Ghoran,715,Magdola (Medinet Nehas),1284,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7550,Gurob,720,Tebetny,2284,,,,,Greek,BC03,BC03,0
+7482,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+5681,Ghoran,715,Herakleopolites,2713,Herakleopolites,2713,Kresilaos,509,Greek,BC03,BC03,0
+5680,Ghoran,715,Herakleopolites,2713,Herakleopolites,2713,Kresilaos,509,Greek,BC03,BC03,0
+5350,Tebtynis (Umm el-Baragat),2287,Oxyrynchites,2722,Oxyrynchites,2722,Patron archiphylakites?,409,Greek,BC03,BC03,0
+5352,Tebtynis (Umm el-Baragat),2287,Oxyrynchites,2722,Oxyrynchites,2722,Patron archiphylakites?,409,Greek,BC03,BC03,0
+5349,Tebtynis (Umm el-Baragat),2287,Oxyrynchites,2722,Oxyrynchites,2722,Patron archiphylakites?,409,Greek,BC03,BC03,0
+5463,Tebtynis (Umm el-Baragat),2287,Tebtynis (Umm el-Baragat),2287,,,,,Greek,BC03,BC03,0
+5462,Tebtynis (Umm el-Baragat),2287,Ptolemais Arabon,285,,,,,Greek,BC03,BC03,0
+5351,Tebtynis (Umm el-Baragat),2287,Oxyrynchites,2722,Oxyrynchites,2722,Patron archiphylakites?,409,Greek,BC03,BC03,0
+99700,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5100,,,Herakleopolites,2713,Herakleopolites,2713,,,Greek,BC03,BC03,0
+132216,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+3219,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+5464,Tebtynis (Umm el-Baragat),2287,Tebtynis (Umm el-Baragat),2287,,,,,Greek,BC03,BC03,0
+704360,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3221,Ghoran,715,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Aristarchos, head of the nomarchia (nomarches)",23,Greek,BC03,BC03,0
+8221,Ankyropolis (El-Hiba),182,Herakleopolites,2713,,,Haryotes basilikos grammateus of the Herakleopolites,620,Greek,BC03,BC03,0
+3558,,,Dios Polis (Thebes east),576,Dios Polis (Thebes east),576,,,Greek,BC03,BC03,0
+4323,,,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+4327,,,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+4329,,,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+4330,,,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+4331,,,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+4332,,,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+4333,Oxyrynchos (Bahnasa),1524,Oxyrynchites,2722,,,Nikanor banker,153,Demotic /  Greek,BC03,BC03,0
+5010,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+7442,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7474,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7444,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+5591,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+4328,,,Oxyrynchos (Bahnasa),1524,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+4334,,,Oxyrynchites,2722,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+4335,,,Oxyrynchites,2722,Oxyrynchos (Bahnasa),1524,Nikanor banker,153,Greek,BC03,BC03,0
+44303,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+6216,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7509,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+3960,,,Oxyrynchites,2722,Oxyrynchites,2722,,,Greek,BC03,BC03,0
+5682,Ghoran,715,Herakleopolites,2713,Herakleopolites,2713,Kresilaos,509,Greek,BC03,BC03,0
+8230,Ankyropolis (El-Hiba),182,Theogonis,2376,,,,,Greek,BC03,BC03,0
+8231,Ankyropolis (El-Hiba),182,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7510,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+5465,Tebtynis (Umm el-Baragat),2287,Tebtynis (Umm el-Baragat),2287,,,,,Greek,BC03,BC03,0
+7455,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+388508,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+7446,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Kleon and Theodoros engineers,122,Greek,BC03,BC03,0
+2620,Gurob,720,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,"Python, royal banker at Krokodilopolis",376,Greek,BC03,BC03,0
+43253,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5129,Oxyrynchites,2722,Tholthis [Kato] (Talt),2409,,,,,Greek,BC03,BC03,0
+699746,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5264,Oxyrynchites,2722,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+7531,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5217,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+7740,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+100132,Arsinoites (Fayum),332,Magais,1283,,,"Diagoras and Beroties, directors of the granary (sitologoi) of Magais",67,Demotic /  Greek,BC03,BC03,0
+100135,Arsinoites (Fayum),332,Magais,1283,,,"Diagoras and Beroties, directors of the granary (sitologoi) of Magais",67,Greek,BC03,BC03,0
+100133,Arsinoites (Fayum),332,Magais,1283,,,"Diagoras and Beroties, directors of the granary (sitologoi) of Magais",67,Greek,BC03,BC03,0
+5317,Tebtynis (Umm el-Baragat),2287,Alexandria,100,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+99686,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8224,Ankyropolis (El-Hiba),182,Talae (Tala),2233,,,,,Greek,BC03,BC03,0
+5877,Apollonopolis (Edfu),269,Apollonopolis (Edfu),269,,,Pythonikos,292,Greek,BC03,BC03,0
+41535,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Dionysodoros subordinate of the oikonomos,70,Demotic /  Greek,BC03,BC03,0
+41533,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Dionysodoros subordinate of the oikonomos,70,Greek,BC03,BC03,0
+5316,Tebtynis (Umm el-Baragat),2287,Tebtynis (Umm el-Baragat),2287,,,,,Greek,BC03,BC03,0
+107323,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8831,Gurob,720,Arsinoites (Fayum),332,,,"Aphthonetos, governor (strategos) of the Arsinoite nome",400,Greek,BC03,BC03,0
+43896,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3949,Apollonopolis (Edfu),269,Apollonopolites,2717,Apollonopolites,2717,Pythonikos,292,Greek,BC03,BC03,0
+41538,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Dionysodoros subordinate of the oikonomos,70,Greek,BC03,BC03,0
+131629,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Dionysodoros subordinate of the oikonomos,70,Greek,BC03,BC03,0
+131628,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Dionysodoros subordinate of the oikonomos,70,Greek,BC03,BC03,0
+41537,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Dionysodoros subordinate of the oikonomos,70,Greek,BC03,BC03,0
+7485,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7133,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5878,Apollonopolis (Edfu),269,Apollonopolis (Edfu),269,,,Pythonikos,292,Greek,BC03,BC03,0
+5678,Apollonopolis (Edfu),269,Apollonopolis (Edfu),269,Apollonopolites,2717,Pythonikos,292,Greek,BC03,BC03,0
+5296,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+8219,Ankyropolis (El-Hiba),182,Egypt,49,Koites,2721,Kleitarchos banker,121,Greek,BC03,BC03,0
+8273,Ankyropolis (El-Hiba),182,Egypt,49,Koites,2721,Kleitarchos banker,121,Greek,BC03,BC03,0
+3149,Ghoran,715,Herakleopolites,2713,,,Haryotes basilikos grammateus of the Herakleopolites,620,Greek,BC03,BC03,0
+131671,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Pnephoros, village head (komarches) of Bousiris",422,Greek,BC03,BC03,0
+7242,Ankyropolis (El-Hiba),182,Koites,2721,,,Kleitarchos banker,121,Greek,BC03,BC03,0
+8274,Ankyropolis (El-Hiba),182,Egypt,49,Koites,2721,Kleitarchos banker,121,Greek,BC03,BC03,0
+8086,Arsinoites (Fayum),332,Oxyryncha,1523,,,Dionysodoros subordinate of the oikonomos,70,Greek,BC03,BC03,0
+5216,Ankyropolis (El-Hiba),182,Egypt,49,,,,,Greek,BC03,BC03,0
+131679,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Pnephoros, village head (komarches) of Bousiris",422,Greek,BC03,BC03,0
+131676,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Pnephoros, village head (komarches) of Bousiris",422,Greek,BC03,BC03,0
+131675,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Pnephoros, village head (komarches) of Bousiris",422,Greek,BC03,BC03,0
+97117,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+2494,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+131678,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Pnephoros, village head (komarches) of Bousiris",422,Greek,BC03,BC03,0
+131673,Arsinoites (Fayum),332,Bousiris,466,,,"Pnephoros, village head (komarches) of Bousiris",422,Greek,BC03,BC03,0
+7248,Ankyropolis (El-Hiba),182,Koites,2721,,,Kleitarchos banker,121,Greek,BC03,BC03,0
+7478,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+131674,Arsinoites (Fayum),332,Bousiris,466,Bousiris,466,"Pnephoros, village head (komarches) of Bousiris",422,Greek,BC03,BC03,0
+699752,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8218,Ankyropolis (El-Hiba),182,Choibnotmis,513,Koites,2721,Kleitarchos banker,121,Greek,BC03,BC03,0
+7403,Gurob,720,Alexandria,100,Arsinoites (Fayum),332,"Aphthonetos, governor (strategos) of the Arsinoite nome",400,Greek,BC03,BC03,0
+8217,Ankyropolis (El-Hiba),182,Ankyropolis (El-Hiba),182,Koites,2721,Kleitarchos banker,121,Greek,BC03,BC03,0
+8216,Ankyropolis (El-Hiba),182,Koites,2721,Koites,2721,Kleitarchos banker,121,Greek,BC03,BC03,0
+704366,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+114235,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+4403,,,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+699745,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8275,Ankyropolis (El-Hiba),182,Egypt,49,,,Kleitarchos banker,121,Greek,BC03,BC03,0
+8112,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+3059,Herakleopolis (Ihnasya el-Medina),801,Herakleopolis (Ihnasya el-Medina),801,,,,,Greek,BC03,BC03,0
+5097,Ankyropolis (El-Hiba),182,Egypt,49,,,Kleitarchos banker,121,Greek,BC03,BC03,0
+5357,Tebtynis (Umm el-Baragat),2287,Tebtynis (Umm el-Baragat),2287,,,,,Greek,BC03,BC03,0
+7479,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+78261,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+44158,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+44440,Ghoran,715,Arsinoites (Fayum),332,,,,,Demotic /  Greek,BC03,BC03,0
+121878,Ghoran,715,Arsinoites (Fayum),332,,,"Glaukos policeman (? and Demetrios, epistates) of Mouchis",384,Greek,BC03,BC03,0
+5037,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+2621,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3204,Egypt,49,Moithymis (Meidum),1386,,,,,Greek,BC03,BC03,0
+8734,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,,,,,Greek,BC03,BC03,0
+7830,Tebtynis (Umm el-Baragat),2287,Tebtynis (Umm el-Baragat),2287,,,Patron archiphylakites?,409,Greek,BC03,BC03,0
+7707,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+78358,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+41529,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Moithymis (Meidum),1386,,,Greek,BC03,BC03,0
+6217,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+4204,Upper Egypt,2766,Upper Egypt,2766,,,,,Greek,BC03,BC03,0
+78297,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+69146,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Demotic /  Greek,BC03,BC03,0
+704316,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8726,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,,,,,Demotic /  Greek,BC03,BC03,0
+7845,Tebtynis (Umm el-Baragat),2287,Tebtynis (Umm el-Baragat),2287,,,,,Greek,BC03,BC03,0
+699748,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7844,Tebtynis (Umm el-Baragat),2287,Tebtynis (Umm el-Baragat),2287,,,,,Greek,BC03,BC03,0
+78129,Diospolites,2998,Diospolites,2998,,,,,Greek,BC03,BC03,0
+7982,Tebtynis (Umm el-Baragat),2287,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+43353,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+44436,Ghoran,715,Arsinoites (Fayum),332,,,,,Demotic /  Greek,BC03,BC03,0
+78144,Diospolites,2998,Diospolites,2998,,,,,Greek,BC03,BC03,0
+4133,Upper Egypt,2766,Upper Egypt,2766,,,,,Greek,BC03 - BC02,BC03,0
+704315,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+704345,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+699751,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+4298,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+44502,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+78020,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+117587,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+41516,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+1586,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+1634,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+1694,Egypt,49,Egypt,49,,,,,Greek,BC03 - BC02,BC03,0
+102243,Egypt,49,Egypt,49,,,,,Demotic /  Greek,BC03 - BC02,BC03,0
+121880,Ghoran,715,Arsinoites (Fayum),332,,,"Glaukos policeman (? and Demetrios, epistates) of Mouchis",384,Greek,BC03,BC03,0
+3153,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+7473,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+7246,Ankyropolis (El-Hiba),182,Egypt,49,Koites,2721,Kleitarchos banker,121,Greek,BC03,BC03,0
+7240,Ankyropolis (El-Hiba),182,Egypt,49,Koites,2721,Kleitarchos banker,121,Greek,BC03,BC03,0
+5034,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5035,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5036,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+113010,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5842,Elephantine (Geziret Assuan),621,Apollonopolis (Edfu),269,,,Milon praktor,141,Greek,BC03,BC03,0
+3162,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+3166,Ghoran,715,Pelousion,1661,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+3167,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+3168,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+3170,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+3155,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+7542,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7245,Oxyrynchites,2722,Tholthis [Kato] (Talt),2409,,,,,Demotic /  Greek,BC03,BC03,0
+5262,Herakleopolites,2713,Herakleopolites,2713,,,,,Demotic /  Greek,BC03,BC03,0
+5843,Elephantine (Geziret Assuan),621,Apollonopolis (Edfu),269,,,Milon praktor,141,Greek,BC03,BC03,0
+5849,Elephantine (Geziret Assuan),621,Apollonopolites,2717,Arsinoe,323,Milon praktor,141,Greek,BC03,BC03,0
+5854,Elephantine (Geziret Assuan),621,Apollonopolites,2717,,,Milon praktor,141,Greek,BC03,BC03,0
+5859,Elephantine (Geziret Assuan),621,Apollonopolis (Edfu),269,,,Milon praktor,141,Greek,BC03,BC03,0
+7518,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5860,Elephantine (Geziret Assuan),621,Apollonopolites,2717,,,Milon praktor,141,Greek,BC03,BC03,0
+7533,Gurob,720,Berenikis Thesmophorou,430,,,,,Greek,BC03,BC03,0
+3154,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+3156,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+3157,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+3163,Ghoran,715,Argeas,299,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+3164,Ghoran,715,Philopator Apiados,1775,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+4126,Ghoran,715,Arsinoites (Fayum),332,,,"Glaukos policeman (? and Demetrios, epistates) of Mouchis",384,Greek,BC03,BC03,0
+7519,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+121879,Ghoran,715,Arsinoites (Fayum),332,,,"Glaukos policeman (? and Demetrios, epistates) of Mouchis",384,Greek,BC03,BC03,0
+121876,Ghoran,715,Arsinoites (Fayum),332,,,"Glaukos policeman (? and Demetrios, epistates) of Mouchis",384,Greek,BC03,BC03,0
+5844,Elephantine (Geziret Assuan),621,Dios Polis (Thebes east),576,Apollonopolites,2717,Milon praktor,141,Greek,BC03,BC03,0
+5845,Elephantine (Geziret Assuan),621,Dios Polis (Thebes east),576,Apollonopolites,2717,Milon praktor,141,Greek,BC03,BC03,0
+5846,Elephantine (Geziret Assuan),621,Dios Polis (Thebes east),576,Apollonopolis (Edfu),269,Milon praktor,141,Greek,BC03,BC03,0
+5847,Elephantine (Geziret Assuan),621,Apollonopolites,2717,,,Milon praktor,141,Greek,BC03,BC03,0
+5851,Elephantine (Geziret Assuan),621,Apollonopolites,2717,,,Milon praktor,141,Greek,BC03,BC03,0
+7407,Gurob,720,Krokodilopolis (Medinet el-Fayum),327,Arsinoites (Fayum),332,"Diophanes, governor (strategos) of the Arsinoite nome",71,Greek,BC03,BC03,0
+7408,Gurob,720,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,"Diophanes, governor (strategos) of the Arsinoite nome",71,Greek,BC03,BC03,0
+7409,Gurob,720,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,"Diophanes, governor (strategos) of the Arsinoite nome",71,Greek,BC03,BC03,0
+554,Gurob,720,Arsinoites (Fayum),332,Philadelpheia (Gharabet el-Gerza),1760,,,Demotic /  Greek,BC03,BC03,0
+5594,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,,,Greek,BC03,BC03,0
+5595,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,,,Greek,BC03,BC03,0
+5805,Ghoran,715,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3196,,,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Apollonios, oikonomos",17,Greek,BC03,BC03,0
+5011,Oxyrynchites,2722,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+5012,Oxyrynchites,2722,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+3081,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+316746,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+2637,Ghoran,715,Arsinoites (Fayum),332,,,"Glaukos policeman (? and Demetrios, epistates) of Mouchis",384,Greek,BC03,BC03,0
+3158,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+3165,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+121881,Ghoran,715,Arsinoites (Fayum),332,,,"Glaukos policeman (? and Demetrios, epistates) of Mouchis",384,Greek,BC03,BC03,0
+121883,Ghoran,715,Arsinoites (Fayum),332,,,"Glaukos policeman (? and Demetrios, epistates) of Mouchis",384,Greek,BC03,BC03,0
+121882,Ghoran,715,Arsinoites (Fayum),332,,,"Glaukos policeman (? and Demetrios, epistates) of Mouchis",384,Greek,BC03,BC03,0
+78296,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+43202,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+3160,Ghoran,715,Ibion Krotou,890,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+4125,Ghoran,715,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,"Glaukos policeman (? and Demetrios, epistates) of Mouchis",384,Greek,BC03,BC03,0
+5596,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Heliodoros in charge of the oil tax,420,Greek,BC03,BC03,0
+5597,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Heliodoros in charge of the oil tax,420,Greek,BC03,BC03,0
+5598,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Heliodoros in charge of the oil tax,420,Greek,BC03,BC03,0
+5599,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Heliodoros in charge of the oil tax,420,Greek,BC03,BC03,0
+44439,Ghoran,715,Dionysias (Qasr Qarun),565,,,,,Demotic /  Greek,BC03,BC03,0
+3644,Tebtynis (Umm el-Baragat),2287,Tebtynis (Umm el-Baragat),2287,,,,,Greek,BC03,BC03,0
+3159,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+3169,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+79294,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3161,Ghoran,715,Arsinoites (Fayum),332,,,"Tesenouphis, district head (toparches)",238,Greek,BC03,BC03,0
+3211,Ptolemais Hormou (El-Lahun),2024,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8122,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,,,,,Greek,BC03,BC03,0
+7700,Gurob,720,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7471,Gurob,720,Alexandria,100,Arsinoites (Fayum),332,,,Greek,BC03,BC03,0
+7734,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+8728,Ghoran,715,Krokodilopolis (Medinet el-Fayum),327,Arsinoe epi tou zeugmatos,325,,,Greek,BC03,BC03,0
+140710,Ptolemais Hormou (El-Lahun),2024,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5592,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3944,Herakleopolites,2713,Techtho (Dashtut),2288,Techtho (Dashtut),2288,Harmachis oikonomos,96,Greek,BC03,BC03,0
+3921,Herakleopolites,2713,Herakleopolites,2713,,,Harmachis oikonomos,96,Greek,BC03,BC03,0
+3938,Herakleopolites,2713,Herakleopolites,2713,,,Harmachis oikonomos,96,Greek,BC03,BC03,0
+5358,Tebtynis (Umm el-Baragat),2287,Tebtynis (Umm el-Baragat),2287,,,,,Greek,BC03,BC03,0
+3920,Herakleopolites,2713,Techtho (Dashtut),2288,,,Harmachis oikonomos,96,Greek,BC03,BC03,0
+3922,Herakleopolites,2713,Herakleopolites,2713,,,Harmachis oikonomos,96,Greek,BC03,BC03,0
+78357,Egypt,49,Moithymis (Meidum),1386,,,,,Greek,BC03,BC03,0
+112473,Herakleopolites,2713,Herakleopolites,2713,,,Theomnestos,437,Greek,BC03,BC03,0
+4256,Herakleopolites,2713,Herakleopolites,2713,,,Harmachis oikonomos,96,Greek,BC03,BC03,0
+5869,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+3199,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Apollonios, oikonomos",17,Greek,BC03,BC03,0
+8146,Oxyrynchites,2722,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+704864,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Apollonios, oikonomos",17,Greek,BC03,BC03,0
+5873,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+112485,Herakleopolites,2713,Herakleopolites,2713,,,Theomnestos,437,Greek,BC03,BC03,0
+112484,Herakleopolites,2713,Herakleopolites,2713,,,Theomnestos,437,Greek,BC03,BC03,0
+112486,Herakleopolites,2713,Herakleopolites,2713,,,Theomnestos,437,Greek,BC03,BC03,0
+7552,Gurob,720,Philadelpheia (Gharabet el-Gerza),1760,,,,,Greek,BC03,BC03,0
+2484,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Apollonios, oikonomos",17,Greek,BC03,BC03,0
+2485,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Apollonios, oikonomos",17,Greek,BC03,BC03,0
+2487,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Apollonios, oikonomos",17,Greek,BC03,BC03,0
+3193,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Apollonios, oikonomos",17,Greek,BC03,BC03,0
+3194,Arsinoites (Fayum),332,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Apollonios, oikonomos",17,Greek,BC03,BC03,0
+3195,,,Arsinoites (Fayum),332,Arsinoites (Fayum),332,"Apollonios, oikonomos",17,Greek,BC03,BC03,0
+112475,Herakleopolites,2713,Herakleopolites,2713,,,Theomnestos,437,Greek,BC03,BC03,0
+704862,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Apollonios, oikonomos",17,Greek,BC03,BC03,0
+112474,Herakleopolites,2713,Herakleopolites,2713,,,Theomnestos,437,Greek,BC03,BC03,0
+5698,Oxyrynchos (Bahnasa),1524,Tholthis [Kato] (Talt),2409,,,,,Greek,BC03,BC03,0
+704863,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Apollonios, oikonomos",17,Greek,BC03,BC03,0
+3065,,,Philadelpheia (Gharabet el-Gerza),1760,Kerke (Girza),1049,,,Greek,BC03,BC03,0
+112482,Herakleopolites,2713,Herakleopolites,2713,,,Theomnestos,437,Greek,BC03,BC03,0
+41531,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Automedon, director of the granary (sitologos)",40,Greek,BC03,BC03,0
+41530,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Automedon, director of the granary (sitologos)",40,Greek,BC03,BC03,0
+8761,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,"Automedon, director of the granary (sitologos)",40,Greek,BC03,BC03,0
+112477,Herakleopolites,2713,Herakleopolites,2713,,,Theomnestos,437,Demotic /  Greek,BC03,BC03,0
+4438,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+44207,Diospolites,2998,Diospolites,2998,,,,,Greek,BC03,BC03,0
+112479,Herakleopolites,2713,Herakleopolites,2713,,,Theomnestos,437,Demotic /  Greek,BC03,BC03,0
+112481,Herakleopolites,2713,Herakleopolites,2713,,,Theomnestos,437,Demotic /  Greek,BC03,BC03,0
+112480,Herakleopolites,2713,Herakleopolites,2713,,,Theomnestos,437,Demotic /  Greek,BC03,BC03,0
+45374,Arsinoites (Fayum),332,Krokodilopolis (Medinet el-Fayum),327,,,,,Greek,BC03,BC03,0
+3178,Memphis,1344,Memphis,1344,,,,,Greek,BC03 - BC02,BC03,0
+3951,,,Herakleopolites,2713,Herakleopolites,2713,,,Greek,BC03 - BC02,BC03,0
+112483,Ankyropolis (El-Hiba),182,Herakleopolites,2713,,,Theomnestos,437,Greek,BC03,BC03,0
+112476,Herakleopolites,2713,Herakleopolites,2713,,,Theomnestos,437,Greek,BC03,BC03,0
+3932,Ankyropolis (El-Hiba),182,Techtho (Dashtut),2288,Herakleopolites,2713,Hermias banker,372,Greek,BC03,BC03,0
+112478,Herakleopolites,2713,Herakleopolites,2713,,,Theomnestos,437,Demotic? /  Greek,BC03,BC03,0
+3933,Ankyropolis (El-Hiba),182,Herakleopolites,2713,,,Hermias banker,372,Greek,BC03,BC03,0
+2609,Philadelpheia (Gharabet el-Gerza),1760,Philadelpheia (Gharabet el-Gerza),1760,,,,,Greek,BC03,BC03,0
+3082,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+3930,Ankyropolis (El-Hiba),182,Techtho (Dashtut),2288,Herakleopolites,2713,Hermias banker,372,Greek,BC03,BC03,0
+3931,Ankyropolis (El-Hiba),182,Techtho (Dashtut),2288,Herakleopolites,2713,Hermias banker,372,Demotic /  Greek,BC03,BC03,0
+3934,Ankyropolis (El-Hiba),182,Herakleopolites,2713,,,Hermias banker,372,Greek,BC03,BC03,0
+3935,Ankyropolis (El-Hiba),182,Herakleopolites,2713,,,Hermias banker,372,Greek,BC03,BC03,0
+3950,Ankyropolis (El-Hiba),182,Herakleopolites,2713,Herakleopolites,2713,Hermias banker,372,Greek,BC03,BC03,0
+4558,Egypt,49,Egypt,49,,,,,Greek,BC03,BC03,0
+43029,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+4560,,,Arsinoites (Fayum),332,Arsinoites (Fayum),332,,,Greek,BC03 - BC02,BC03,0
+5872,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+5047,Apollonopolis (Edfu),269,Apollonopolis (Edfu),269,,,,,Greek,BC03,BC03,0
+3180,Arsinoites (Fayum),332,Philadelpheia (Gharabet el-Gerza),1760,,,,,Greek,BC03 - BC02,BC03,0
+3224,Ptolemais Hormou (El-Lahun),2024,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+704365,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03,BC03,0
+703256,Herakleopolites,2713,Herakleopolites,2713,,,Demetrios representative of the doiketes Athenodoros,579,Greek,BC03 - BC02,BC03,0
+8774,Arsinoites (Fayum),332,Polemonos Meris,1882,Mouchis,1396,"Peteminis alias Ptolemaios, district scribe (topogrammateus) at Mouchis",184,Greek,BC03,BC03,0
+4353,Magdola (Medinet Nehas),1284,Arsinoites (Fayum),332,Kaminoi,994,"Nektenibis, village head (komarches) of Kaminoi",148,Greek,BC03,BC03,0
+4354,Magdola (Medinet Nehas),1284,Arsinoites (Fayum),332,Kaminoi,994,"Nektenibis, village head (komarches) of Kaminoi",148,Greek,BC03,BC03,0
+4355,Magdola (Medinet Nehas),1284,Arsinoites (Fayum),332,Kaminoi,994,"Nektenibis, village head (komarches) of Kaminoi",148,Greek,BC03,BC03,0
+4356,Magdola (Medinet Nehas),1284,Arsinoites (Fayum),332,Kaminoi,994,"Nektenibis, village head (komarches) of Kaminoi",148,Greek,BC03,BC03,0
+4377,Magdola (Medinet Nehas),1284,Arsinoites (Fayum),332,Kaminoi,994,"Nektenibis, village head (komarches) of Kaminoi",148,Greek,BC03,BC03,0
+7892,Magdola (Medinet Nehas),1284,Kaminoi,994,,,"Nektenibis, village head (komarches) of Kaminoi",148,Greek,BC03,BC03,0
+43061,Arsinoites (Fayum),332,Herakleopolites,2713,Kaminoi,994,"Nektenibis, village head (komarches) of Kaminoi",148,Greek,BC03,BC03,0
+4559,Oxyrynchites,2722,Oxyrynchites,2722,,,,,Greek,BC03,BC03,0
+4352,Magdola (Medinet Nehas),1284,Arsinoites (Fayum),332,Kaminoi,994,"Nektenibis, village head (komarches) of Kaminoi",148,Greek,BC03,BC03,0
+704328,Gurob,720,Arsinoites (Fayum),332,,,,,Greek,BC03 - BC02,BC03,0
+5495,Tebtynis (Umm el-Baragat),2287,Berenikis Thesmophorou,430,,,,,Greek,BC03 - BC02,BC03,0
+8763,Arsinoites (Fayum),332,Trikomia,2470,,,,,Greek,BC03,BC03,0
+316205,Bousiris (Abusir el-Meleq),471,Herakleopolites,2713,,,,,Greek,BC03 - BC02,BC03,0
+316204,Bousiris (Abusir el-Meleq),471,Herakleopolites,2713,,,,,Greek,BC03 - BC02,BC03,0

@@ -1,0 +1,1261 @@
+Id,Label,originalname,description,residence,provenance,ethnicity,nameorigin,sex,check,Degree,Weighted Degree,Eccentricity,closnesscentrality,harmonicclosnesscentrality,betweenesscentrality,componentnumber,modularity_class,eigencentrality,clustering,triangles,stat_inf_class,Clustering Coefficient,Cluster
+571,A... - Ha...,...,,None,,None,unknown,male,false,1,5,1,1,1,0,0,7,0.000497,0,0,3,0,64
+576,...,...,,00 Arsinoites? L Lower Egypt?,,None,unknown,female,false,1,5,1,1,1,0,1,107,0.000497,0,0,50,0,126
+578,Abbaios,Ἀβαῖος,,Palestina,,None,Greek,male,true,1,5,7,0.279301,0.289971,0,2,81,0.002364,0,0,36,0,33
+584,Agathinos,Ἀγαθῖνος,,None,1201,Kyrenaios (Cyrenaica),Greek,male,false,6,10,6,0.387542,0.415787,814.75,2,166,0.057293,0.266667,4,36,0.266667,3
+585,Agathinos,Ἀγαθῖνος,,L01 Memphites,,None,Greek,male,false,7,9,5,0.39353,0.4209,115.716667,2,112,0.061057,0.4,6,36,0.4,0
+587,Agathokles,Ἀγαθοκλῆς,,None,,None,Greek,male,false,5,6,6,0.386806,0.413742,0,2,112,0.049458,1,3,36,1,0
+594,Agathon,Ἀγάθων,,None,,None,Greek,male,false,1,5,1,1,1,0,3,0,0.000497,0,0,0,0,283
+597,Agathon,Ἀγάθων,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,4,5,6,0.389393,0.415951,2436,2,48,0.048263,0.333333,1,36,0.333333,6
+599,Amamos,Ἀμαμως,,None,,None,Greek,female,false,1,5,1,1,1,0,4,1,0.000497,0,0,166,0,218
+601,Agenor,Ἀγήνωρ,,None,,None,Greek,male,false,1,5,7,0.280165,0.290952,0,2,59,0.002484,0,0,36,0,11
+602,Agenor,Ἀγήνωρ,strategos,00d Krokodilon Polis,,None,Greek,male,false,6,6,6,0.388095,0.416401,419.166667,2,112,0.054625,0.266667,4,36,0.266667,17
+609,Hegesilaos,Ἀγησιλάος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,3,9,5,0.388095,0.414663,1480.05,2,18,0.046023,0,0,36,0,5
+613,Agreophon,Ἀγρεοφῶν,,Kaunos (Asia Minor),,None,Greek,male,false,4,21,6,0.389766,0.41681,32.9,2,112,0.053359,0.666667,4,36,0.666667,0
+620,Addaios,Ἀδδαῖος,,L01 Memphis,,None,Semitic: Aramaic,male,false,6,14,6,0.387542,0.415378,1231.010606,2,82,0.051047,0.3,3,36,0.3,25
+625,Aetos,Ἄετος,,L Alexandreia,,None,Greek,male,false,1,5,1,1,1,0,5,20,0.000497,0,0,8,0,61
+627,Athemeus,Ἀθεμευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,6,2,0.000497,0,0,177,0,224
+637,Athenais,Ἀθηναίς,,None,,None,Greek,female,false,2,10,8,0.219381,0.225751,814,2,48,0.001102,0,0,36,0,6
+646,Athemeus,Ἀθεμευς,,00a Philadelpheia?,2480,L01 Troites,Egyptian,male,false,1,5,1,1,1,0,7,36,0.000497,0,0,15,0,88
+647,Athemeus,Ἀθεμευς,,00a Philadelpheia?,236,U22 Aphroditopolites,Egyptian,male,false,2,10,1,1,1,0,8,3,0.001103,1,1,1,1,34
+649,Aigyptos,Αἴγυπτος,,L16 Mendes,,None,Greek,male,false,2,6,6,0.386622,0.413129,0,2,112,0.047166,1,1,36,1,0
+654,Aithon,Αἴθων,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,5,1,1,1,0,9,131,0.000497,0,0,66,0,137
+659,Aineas,Αἰνέας,,Egypt; Transjordania,,None,Greek,male,false,7,28,7,0.234735,0.246415,3.333333,2,39,0.006342,0.333333,5,36,0.333333,1
+664,Aischines,Αἰσχίνης,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,306
+665,Aischrion,Αἰσχρίων,,None,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.048007,1,1,36,1,0
+674,Akrisios,Ἀκρίσιος,,Kalynda (Asia Minor),,None,Greek,male,false,1,-1,7,0.233457,0.241426,0,2,4,0.00098,0,0,36,0,307
+680,Alexandros,Ἀλέξανδρος,,L Alexandreia,,None,Greek,male,false,1,5,1,1,1,0,10,127,0.000497,0,0,64,0,136
+681,Alexandros,Ἀλέξανδρος,,L Alexandreia,,None,Greek,male,false,4,12,6,0.38699,0.413947,814,2,83,0.047974,0.333333,1,36,0.333333,35
+683,Alexandros,Ἀλέξανδρος,,00a Philadelpheia?,,None,Greek,male,false,3,5,6,0.386806,0.413333,0,2,112,0.047404,1,1,36,1,13
+684,Alexandros,Ἀλέξανδρος,,Palestina,,None,Greek,male,false,3,3,7,0.279876,0.29177,814,2,112,0.005259,0.333333,1,36,0.333333,62
+685,Alexandros,Ἀλέξανδρος,,None,,None,Greek,male,false,1,2,1,1,1,0,11,5,0.000497,0,0,136,0,198
+686,Alexandros,Ἀλέξανδρος,,None,,None,Greek,male,false,3,3,6,0.387911,0.414458,0,2,122,0.048807,1,1,36,1,2
+687,Alexandros,Ἀλέξανδρος,,None,,None,Greek,male,false,4,13,6,0.386806,0.413742,0,2,112,0.049458,1,3,36,1,0
+692,Alexinikos,Ἀλεξίνικος,head policeman (archiphylakites) of Syron Kome,00a Syron Kome,,None,Greek,male,false,2,0,7,0.280165,0.291566,814,2,123,0.002902,0,0,36,0,63
+694,Aleximachos,Ἀλεξίμαχος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,309
+698,Alexis,Ἀλέξιος,,Palestina,,None,Greek,male,false,2,-1,6,0.282105,0.293558,814,2,92,0.003259,0,0,36,0,118
+704,Alkimos,Ἄλκιμος,,None,,None,Greek,male,false,1,5,1,1,1,0,12,6,0.000497,0,0,2,0,282
+705,Alkimos,Ἄλκιμος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,4,11,6,0.386806,0.413333,0,2,220,0.047273,1,1,36,1,0
+711,Amande....,Ἀμανδε...,,None,,None,unknown,,false,1,1,7,0.279301,0.289869,0,2,112,0.002281,0,0,36,0,408
+713,Ameneus,Ἀμενευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,0,7,0.000497,0,0,3,0,64
+716,Amenemesos,Ἀμενεμης,,00a Philadelpheia?,1344,L01 Memphites,Egyptian,male,false,2,6,6,0.386806,0.413333,814,2,25,0.045376,0,0,36,0,65
+717,Ameneus,Ἀμενευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,13,195,0.000497,0,0,95,0,168
+718,Ameneus,Ἀμενευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,14,12,0.000497,0,0,4,0,66
+719,Ameneus,Ἀμενευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,15,175,0.000497,0,0,81,0,157
+721,Ameneus,Ἀμενευς,,None,,None,Egyptian,male,false,1,5,7,0.226012,0.232036,0,2,220,0.000682,0,0,36,0,4
+722,Ameneus,Ἀμενευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,5,0,6,0.387911,0.415276,3249,2,112,0.046532,0,0,36,0,310
+723,Ameneus,Ἀμενευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,2,-2,7,0.283084,0.294654,4.583333,2,8,0.003572,0,0,36,0,311
+724,Ameneus,Ἀμενευς,,None,,None,Egyptian,male,false,3,3,5,0.399902,0.425276,0,2,112,0.057091,1,3,36,1,1
+729,Ammon,Ἄμμων,,Palestina,,None,Greek,male,false,3,3,6,0.387173,0.414151,1627,2,42,0.045927,0,0,36,0,38
+735,Ammonios,Ἀμμώνιος,,U20 Herakleopolites,,None,Greek,male,false,4,-4,7,0.282007,0.295165,4.333333,2,9,0.004831,0.333333,2,36,0.333333,312
+736,Ammonios,Ἀμμώνιος,,00a Syron Kome,,None,Greek,male,false,2,6,6,0.386622,0.413129,0,2,87,0.047038,1,1,36,1,115
+741,Ammonios,Ἀμμώνιος,,L10 Athribis,,None,Greek,male,false,2,4,7,0.280744,0.292486,6.75,2,122,0.003326,0,0,36,0,2
+743,Ammonios,Ἀμμώνιος,,None,,None,Greek,male,false,2,0,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,352
+748,Ammonios,Ἀμμώνιος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,428
+749,Ammonios,Ἀμμώνιος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,313
+750,Ammonios,Ἀμμώνιος,,None,,None,Greek,male,false,1,5,7,0.279684,0.290584,0,2,133,0.002473,0,0,36,0,8
+758,Amoles,Ἀμολης,,00a Philadelpheia,,L01 Akanthopolites,Egyptian,male,false,5,17,6,0.391263,0.418139,458.610606,2,128,0.052255,0.5,3,36,0.5,22
+759,Amoles,Ἀμολης,,00a Philadelpheia?,,None,Egyptian,male,false,6,9,6,0.38828,0.416605,4060,2,112,0.04761,0,0,36,0,0
+760,Amoles,Ἀμολης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,16,10,0.000497,0,0,138,0,200
+765,Amyntas,Ἀμύντας,,None,,None,Greek,male,false,1,5,8,0.21844,0.224106,0,2,11,0.000595,0,0,36,0,60
+769,Amyntas,Ἀμύντας,,L Alexandreia,,None,Greek,male,false,20,81,5,0.406281,0.437342,3577.190611,2,122,0.086116,0.161765,22,36,0.161765,2
+773,Amphias,Ἀμφίας,,U20 Herakleopolites,2414,Thraix,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,353
+775,Amphiomis,Ἀμφιωμις,,00a Philadelpheia?,,None,Egyptian,male,false,1,5,1,1,1,0,14,12,0.000497,0,0,4,0,66
+777,Peteesis,Πετεησις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,17,13,0.000497,0,0,5,0,67
+779,Hamois,Ἁμόις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,18,197,0.000497,0,0,97,0,68
+780,Amos,Ἀμως,,None,,None,Egyptian,male,false,1,5,1,1,1,0,19,14,0.000497,0,0,6,0,69
+786,Hananias,Ἀνανίας,,None,,None,Semitic: Hebrew,male,false,1,5,1,1,1,0,20,15,0.000497,0,0,7,0,284
+793,Andragathos,Ἀνδράγαθος,,L Alexandreia?,,None,Greek,male,false,1,5,1,1,1,0,21,136,0.000497,0,0,68,0,70
+796,Andromachos,Ἀνδρόμαχος,,None,,None,Greek,male,false,1,5,1,1,1,0,22,16,0.000497,0,0,162,0,213
+798,Andromachos,Ἀνδρόμαχος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,1,7,0.279301,0.289971,0,2,112,0.002309,0,0,36,0,29
+800,Andromenes,Ἀνδρομένης,,None,,None,Greek,male,false,2,10,8,0.218909,0.225497,0,2,120,0.001264,1,1,36,1,23
+803,Andronikos,Ἀνδρόνικος,,L Pelousion,,None,Greek,male,false,1,1,7,0.279205,0.289766,0,2,112,0.002209,0,0,36,0,49
+814,Andron,Ἄνδρων,,None,,None,Greek,male,false,2,2,8,0.18464,0.189793,2,2,166,0.001229,0,0,36,0,3
+822,Anth... - Hanth...,Ἀνθ...,,None,,None,Greek?,male,false,1,1,6,0.303764,0.319918,0,2,39,0.009553,0,0,36,0,1
+825,Anosis,Ἀνοσις,,00a Philadelpheia,2072,L05 Saites,Egyptian,male,false,8,14,6,0.389393,0.418548,841.183333,2,166,0.062362,0.214286,6,36,0.214286,3
+834,Antikritos,Ἀντίκριτος,,None,,None,Greek,male,false,2,10,5,0.399706,0.424663,0,2,39,0.054383,1,1,36,1,1
+837,Antilochos,Ἀντίλοχος,,00a Philadelpheia,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+838,Antilochos,Ἀντίλοχος,,None,,None,Greek,male,false,1,1,7,0.27978,0.290687,0,2,59,0.002425,0,0,36,0,11
+840,Antimenes,Ἀντιμένης,,L Alexandreia?,,None,Greek,male,false,5,11,6,0.388095,0.41589,1620.666667,2,63,0.049498,0.6,6,37,0.6,0
+841,Antiochos,Ἀντίοχος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,2,-2,7,0.282496,0.293815,12.25,2,17,0.00332,0,0,36,0,316
+842,Antiochos,Ἀντίοχος,,L Alexandreia,,None,Greek,male,false,1,5,1,1,1,0,23,110,0.000497,0,0,53,0,71
+845,Antiochos,Ἀντίοχος,,L Alexandreia,,None,Greek,male,false,1,5,6,0.303764,0.319918,0,2,39,0.009553,0,0,36,0,1
+851,Antipatros,Ἀντίπατρος,,U15 Hermou Polis,,None,Greek,male,false,3,11,2,0.8,0.875,5,24,79,0.001556,0,0,35,0,24
+852,Antipatros,Ἀντίπατρος,,None,,None,Greek,male,false,1,5,1,1,1,0,25,146,0.000497,0,0,72,0,143
+854,Antipatros,Ἀντίπατρος,,None,,None,Greek,male,false,2,6,6,0.386622,0.413129,0,2,100,0.047038,1,1,36,1,72
+856,Antipatros,Ἀντίπατρος,,L Alexandreia,,None,Greek,male,false,5,9,6,0.288088,0.300798,816.166667,2,39,0.005952,0.3,3,36,0.3,12
+857,Antipatros,Ἀντίπατρος,,None,,None,Greek,male,false,2,2,6,0.390326,0.416401,0,2,220,0.049271,1,1,36,1,4
+859,Antipatros,Ἀντίπατρος,,None,,None,Greek,male,false,4,5,6,0.38828,0.415481,1003.451986,2,112,0.048618,0.166667,1,36,0.166667,0
+871,Antisthenes,Ἀντισθένης,,None,,None,Greek,male,false,1,5,8,0.218616,0.224372,0,2,128,0.000602,0,0,36,0,22
+873,Anchophis,Ἀγχωφις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,26,28,0.000497,0,0,10,0,82
+874,Anchophis,Ἀγχωφις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,27,118,0.000497,0,0,60,0,73
+875,Anchophis,Ἀγχωφις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,28,240,0.000497,0,0,129,0,194
+876,Axapes,Ἀξάπης,,U19 Oxyrynchites,,None,Persian?,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,338
+877,Apatourios,Ἀπατούριος,,None,,None,Greek,male,false,1,1,7,0.279014,0.28946,0,2,112,0.002159,0,0,36,0,74
+881,Apo...,Ἀπο...,,00a Kerkesoucha,,None,Greek?,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+887,Apollodotos,Ἀπολλόδοτος,,Caria (Asia Minor); Palestina,,None,Greek,male,false,11,30,5,0.403266,0.431411,6360.002015,2,39,0.062454,0.177778,8,36,0.177778,12
+891,Apollodotos,Ἀπολλόδοτος,,None,,None,Greek,male,false,1,1,7,0.279876,0.290993,0,2,112,0.002617,0,0,36,0,315
+894,Apollodotos,Ἀπολλόδοτος,,None,,None,Greek,male,false,1,6,1,1,1,0,29,41,0.000497,0,0,17,0,75
+902,Apollodoros,Ἀπολλόδωρος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,1,2,0.666667,0.75,0,30,23,0.000547,0,0,9,0,36
+904,Apollodoros,Ἀπολλόδωρος,,None,,None,Greek,male,false,2,2,7,0.279876,0.290973,0,2,112,0.002953,1,1,36,1,170
+912,Apollophanes,Ἀπολλοφάνης,,Palestina,,None,Greek,male,false,13,14,6,0.311544,0.335481,3864.942638,2,18,0.027245,0.121212,8,36,0.121212,5
+917,Apollonides,Ἀπολλωνίδης,,00a Philadelpheia?,,None,Greek,male,false,1,-1,7,0.280358,0.29132,0,2,19,0.002558,0,0,36,0,317
+920,Apollonides,Ἀπολλωνίδης,,None,,None,Greek,male,false,2,0,6,0.386806,0.413333,814,2,156,0.045376,0,0,36,0,76
+923,Apollonides,Ἀπολλωνίδης,,Kaunos (Asia Minor),1022,from Kaunos (Caria),Greek,male,false,6,14,5,0.400295,0.426503,41.893484,2,39,0.061895,0.7,7,36,0.7,0
+926,Apollonios,Ἀπολλώνιος,,None,281,Arabs,Greek,male,false,5,13,6,0.387726,0.415583,411.416667,2,45,0.052921,0.5,5,36,0.5,37
+928,Apollonios,Ἀπολλώνιος,,None,,None,Greek,male,false,1,5,1,1,1,0,5,20,0.000497,0,0,8,0,61
+930,Apollonios,Ἀπολλώνιος,,None,,None,Greek,male,false,2,10,7,0.279973,0.291402,0,2,112,0.005158,1,1,36,1,0
+931,Apollonios,Ἀπολλώνιος,,None,,None,Greek,male,false,1,5,4,0.363636,0.409722,0,31,53,0.000622,0,0,51,0,9
+932,P...s,...,,None,,None,unknown,male,false,1,5,1,1,1,0,32,94,0.000497,0,0,41,0,77
+933,Apollonios,Ἀπολλώνιος,,None,,None,Greek,male,false,1,5,7,0.279014,0.28946,0,2,21,0.002159,0,0,36,0,78
+935,Apollonios,Ἀπολλώνιος,,None,,None,Greek,male,false,4,16,6,0.388095,0.415276,526.035714,2,112,0.051242,0.666667,4,36,0.666667,0
+936,Apollonios,Ἀπολλώνιος,,None,,None,Greek,male,false,1,5,7,0.279014,0.28946,0,2,22,0.002159,0,0,36,0,79
+937,Apollonios,Ἀπολλώνιος,,L Alexandreia,,None,Greek,male,false,100,347,5,0.436062,0.49,47010.196615,2,39,0.195454,0.02381,83,36,0.02381,1
+941,Apollonios,Ἀπολλώνιος,,None,,None,Greek,male,false,1,5,7,0.279684,0.290584,0,2,133,0.002473,0,0,36,0,8
+943,Apollonios,Ἀπολλώνιος,,L01 Memphites?,,None,Greek,male,false,1,1,7,0.279205,0.289869,0,2,112,0.002365,0,0,36,0,396
+948,Apollonios,Ἀπολλώνιος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+949,Apollonios,Ἀπολλώνιος,,L Alexandreia?,,None,Greek,male,false,2,2,5,0.399706,0.424663,0,2,39,0.054383,1,1,36,1,1
+953,Apollonios,Ἀπολλώνιος,,None,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+959,Apollonios,Ἀπολλώνιος,,None,,None,Greek,male,false,1,1,6,0.28677,0.29681,0,2,39,0.002764,0,0,36,0,1
+962,Apollonios,Ἀπολλώνιος,,U08 Ptolemais Hermeiou,,None,Greek,male,false,2,2,6,0.386806,0.413333,391.189394,2,112,0.045479,0,0,36,0,117
+968,Apollonios,Ἀπολλώνιος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,308
+969,Apollonios,Ἀπολλώνιος,,None,,None,Greek,male,false,2,2,1,1,1,1,30,23,0.001,0,0,9,0,36
+990,Ephonychos,Ἐφωνυχος,,None,,None,Egyptian,male,false,1,5,7,0.279397,0.28993,0,2,24,0.002212,0,0,36,0,31
+992,Har...,...,,None,,None,unknown,male,false,1,5,1,1,1,0,33,173,0.000497,0,0,79,0,80
+993,Har...es - Ar...es,Ἀρ...,,00a Philadelpheia?,,None,Greek?,male,false,2,2,6,0.386806,0.413333,0,2,149,0.047187,1,1,36,1,26
+994,Harapathes,Ἁραπαθης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,34,159,0.000497,0,0,73,0,146
+996,Aratos,Ἄρατος,,None,,None,Greek,male,false,3,4,5,0.389766,0.416299,0,2,112,0.052092,1,3,36,1,2
+997,Harachthis,Ἁραχθης,,None,,None,Egyptian,male,false,1,5,7,0.279014,0.28946,0,2,25,0.002159,0,0,36,0,65
+1004,Harendotes,Ἁρενδωτης,,00a Philadelpheia,,None,Egyptian,male,false,2,6,6,0.386806,0.413333,814,2,26,0.045376,0,0,36,0,81
+1011,Harendotes,Ἁρενδωτης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,35,27,0.000497,0,0,183,0,237
+1015,Hareus,Ἁρευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,36,230,0.000497,0,0,121,0,188
+1016,Hareus,Ἁρευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,26,28,0.000497,0,0,10,0,82
+1017,Hareus,Ἁρευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,37,71,0.000497,0,0,30,0,108
+1018,Hareus,Ἁρευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,38,29,0.000497,0,0,11,0,83
+1027,Aristandros,Ἀρίστανδρος,,00 Arsinoites,,None,Greek,male,false,4,2,6,0.387357,0.414765,814.833333,2,112,0.050169,0.333333,2,36,0.333333,17
+1036,Aristeas,Ἀριστέας,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,2,7,0.280938,0.291545,0,2,55,0.002375,0,0,36,0,10
+1038,Aristeus,Ἀριστεύς,member of Apollonios' household,L Alexandreia,,None,Greek,male,false,17,18,5,0.403465,0.431616,1481.673726,2,112,0.07262,0.311111,14,36,0.311111,2
+1040,Aristion,Ἀριστίων,,None,,None,Greek,male,false,1,5,7,0.279397,0.290278,0,2,166,0.002661,0,0,36,0,3
+1042,Aristoboulos,Ἀριστόβουλος,,L Alexandreia,,None,Greek,male,false,1,5,8,0.189491,0.194287,0,2,39,0.000564,0,0,36,0,20
+1043,Aristoboulos,Ἀριστόβουλος,,None,,None,Greek,male,false,1,-1,7,0.279588,0.290237,0,2,30,0.002262,0,0,36,0,320
+1055,Aristomachos,Ἀριστόμαχος,,None,,None,Greek,male,false,2,2,6,0.28819,0.298405,0,2,112,0.005116,1,1,36,1,4
+1058,Aristomedes,Ἀριστομήδης,,None,,None,Greek,male,false,1,2,7,0.280841,0.292241,0,2,59,0.002894,0,0,36,0,0
+1065,Ariston,Ἀρίστων,,Palestina; Syria,,None,Greek,male,false,4,12,7,0.280069,0.292486,0.666667,2,63,0.006281,0.833333,5,37,0.833333,0
+1067,Ariston,Ἀρίστων,,Egypt; Arabia,,None,Greek,male,false,1,1,7,0.279397,0.290175,0,2,112,0.002483,0,0,36,0,421
+1069,Ariston,Ἀρίστων,,None,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+1077,Harm...,Ἁρμ...,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,39,129,0.000497,0,0,65,0,84
+1079,Harmais,Ἁρμαις,,00a Philadelpheia?,,None,Egyptian,male,false,1,5,1,1,1,0,40,115,0.000497,0,0,57,0,129
+1080,Harmais,Ἁρμαις,,00a Philadelpheia,,None,Egyptian,male,false,1,5,1,1,1,0,41,174,0.000497,0,0,80,0,156
+1085,Harmais,Ἁρμαις,,00a Philadelpheia,,None,Egyptian,male,false,8,8,6,0.3907,0.4191,33.818182,2,166,0.065163,0.285714,8,36,0.285714,3
+1086,Harmais,Ἁρμαις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,381
+1088,Harmais alias Harmachis,Ἁρμαις,,00a Philadelpheia?,,None,Egyptian,male,false,3,3,6,0.386622,0.413129,0,2,112,0.047256,1,1,36,1,59
+1091,Harmenis,Ἁρμηνις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,42,31,0.000497,0,0,12,0,258
+1097,Harmodios,Ἁρμόδιος,,00a Philadelpheia,1022,Kaunios (Caria),Greek,male,false,6,16,6,0.38828,0.416605,2837.9,2,59,0.049658,0.066667,1,36,0.066667,11
+1098,Harmodios,Ἁρμόδιος,,None,,None,Greek,male,false,1,5,7,0.279014,0.28946,0,2,69,0.002159,0,0,36,0,106
+1099,Harnouthis,Ἁρνούθις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+1106,Harpesouchos,Ἁρπεσουχος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,43,32,0.000497,0,0,139,0,201
+1111,Arsinoe,Ἀρσινόη,,None,,None,Greek,female,false,2,6,7,0.279876,0.291402,0.5,2,112,0.004734,0,0,36,0,0
+1112,Art...,Ἀρτ...,,None,,None,unknown,male,false,1,1,7,0.279205,0.289766,0,2,112,0.002209,0,0,36,0,49
+1113,Artapates,Ἀρταπάτης,,L Alexandreia?,,None,Persian,male,false,1,5,1,1,1,0,44,33,0.000497,0,0,13,0,85
+1115,Artem...,Ἀρτεμ...,,None,,None,Greek,male,false,1,5,1,1,1,0,45,47,0.000497,0,0,19,0,86
+1118,Artemidoros,Ἀρτεμίδωρος,,L01 Memphis,,None,Greek,male,false,1,5,1,1,1,0,46,34,0.000497,0,0,14,0,242
+1119,Artemidoros,Ἀρτεμίδωρος,,L Alexandreia?,,None,Greek,male,false,1,1,7,0.280454,0.291464,0,2,122,0.002708,0,0,36,0,2
+1120,Artemidoros,Ἀρτεμίδωρος,,L Alexandreia,,None,Greek,male,false,2,2,6,0.38699,0.413538,0,2,122,0.047538,1,1,36,1,2
+1122,Artemidoros,Ἀρτεμίδωρος,,L01 Memphis,,None,Greek,male,false,10,23,5,0.40128,0.428753,147.640916,2,112,0.070331,0.357143,10,36,0.357143,0
+1124,Artemidoros,Ἀρτεμίδωρος,banker,None,,None,Greek,male,false,7,9,6,0.388465,0.417219,3250,2,112,0.052077,0.142857,3,36,0.142857,13
+1129,Artemidoros,Ἀρτεμίδωρος,,L Alexandreia; 00a Philadelpheia,,None,Greek,male,false,8,29,5,0.406079,0.43274,962.744289,2,112,0.071496,0.321429,9,36,0.321429,0
+1133,Artemidoros,Ἀρτεμίδωρος,,L Alexandreia,,None,Greek,male,false,5,9,5,0.400295,0.426094,0.666667,2,39,0.060856,0.833333,5,36,0.833333,1
+1135,Artemidoros,Ἀρτεμίδωρος,,Palestina,,None,Greek,male,false,1,5,9,0.161322,0.165207,0,2,18,0.00055,0,0,36,0,5
+1137,Artemidoros,Ἀρτεμίδωρος,,None,,None,Greek,male,false,2,2,6,0.282496,0.294172,3.333333,2,18,0.005128,0,0,36,0,5
+1139,Artemidoros,Ἀρτεμίδωρος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,322
+1140,Artemidoros,Ἀρτεμίδωρος,,None,,None,Greek,male,false,1,2,7,0.225076,0.230859,0,2,122,0.00066,0,0,36,0,2
+1160,Artemon,Ἀρτέμων,,L Alexandreia,,None,Greek,male,false,3,5,6,0.387357,0.413947,0,2,112,0.047447,1,1,36,1,0
+1162,Hartephnachtes alias Horos,Ἁρτεφναχθης,royal scribe,L01 Memphites,,None,Egyptian,male,false,1,5,8,0.218557,0.22427,0,2,35,0.000598,0,0,36,0,257
+1165,Haryotes,Ἁρυωτης,,None,,None,Egyptian,male,false,1,5,7,0.279014,0.28946,0,2,112,0.002159,0,0,36,0,0
+1166,Haryotes,Ἁρυωτης,brewer (941),None,,None,Egyptian,male,false,1,3,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+1170,Harpaesis,Ἁρπαησις,,None,,None,Egyptian,male,false,1,1,2,0.666667,0.75,0,30,23,0.000547,0,0,9,0,36
+1171,Archagathos,Ἀρχάγαθος,,00a Philadelpheia,,None,Greek,male,false,1,5,1,1,1,0,47,84,0.000497,0,0,38,0,87
+1173,Archelaos,Ἀρχέλαος,,L Alexandreia?,,None,Greek,male,false,1,3,6,0.290139,0.301207,0,2,122,0.003933,0,0,36,0,2
+1175,Harchebis,Ἁρχηβις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,7,36,0.000497,0,0,15,0,88
+1186,Eudemos,Εὔδημος,,None,,None,Greek,male,false,1,1,7,0.27978,0.290687,0,2,112,0.002361,0,0,36,0,360
+1188,Asklepiades,Ἀσκληπίαδης,,00a Philadelpheia,,None,Greek,male,false,1,5,1,1,1,0,48,98,0.000497,0,0,44,0,89
+1191,Asklepiades,Ἀσκληπίαδης,,L01 Memphites,1268,Lykios (Asia Minor),Greek,male,false,5,9,6,0.387173,0.41456,814.5,2,149,0.049811,0.333333,2,36,0.333333,26
+1194,Asklepiades,Ἀσκληπίαδης,,None,,None,Greek,male,false,2,2,7,0.280454,0.292282,6,2,112,0.004833,0,0,36,0,28
+1195,Asklepiades,Ἀσκληπίαδης,,00a Syron Kome,,None,Greek,male,false,5,4,6,0.38865,0.416503,3249,2,112,0.049826,0.1,1,36,0.1,40
+1206,Asklepias,Ἀσκληπιας,,None,,None,Greek,female,false,4,8,6,0.38699,0.413947,814,2,66,0.04759,0.333333,1,36,0.333333,43
+1213,Haspheus,Ἁσφευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,49,37,0.000497,0,0,178,0,90
+1214,Atibis - Hatibis,Ἀτιβις,,None,474,from L01 Bouto,Egyptian,male,false,1,5,1,1,1,0,50,38,0.000497,0,0,158,0,210
+1215,Atikos,Ἄττικος,,Palestina; Egypt; Transjordania,,None,hybrid: Latin derivation of Greek ethnicon,male,false,3,15,6,0.304559,0.321963,118.94376,2,39,0.011794,0.666667,2,36,0.666667,1
+1217,Attalos,Ἄτταλος,,None,,None,Greek,male,false,2,10,8,0.218909,0.225497,0,2,120,0.001264,1,1,36,1,23
+1225,Audomos - Haudomos,Αὐδομος,,Palestina?; Egypt; Transjordania,,None,Greek?,male,false,3,15,6,0.304559,0.321963,118.94376,2,39,0.011794,0.666667,2,36,0.666667,1
+1230,Oaphres,Ὀαφρης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,51,101,0.000497,0,0,45,0,122
+1231,Achaios,Ἄχαιος,,None,,None,Greek,male,false,1,5,7,0.233324,0.241119,0,2,39,0.000931,0,0,36,0,1
+1232,...sandros,...ανδρος,,None,,None,Greek,male,false,1,5,7,0.279205,0.289766,0,2,153,0.002209,0,0,36,0,144
+1234,Achomneuis,Ἀχομνευις,,None,,None,Egyptian,male,false,2,6,6,0.386806,0.413333,814,2,112,0.045376,0,0,36,0,0
+1237,Achonaibis,Ἀχοναιβις,,00a Philadelpheia,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,324
+1247,Berenike,Βερενίκη,,L Alexandreia,,None,Greek,female,false,1,5,7,0.279014,0.28946,0,2,148,0.002159,0,0,36,0,91
+1252,Bia,Βία,,L01 Memphis,,None,Greek,female,false,1,1,7,0.279397,0.290175,0,2,82,0.002431,0,0,36,0,25
+1256,Bithys,Βίθυς,,L01 Memphites,2414,Thraix,Thracian,male,false,8,45,3,0.666667,0.805556,0,31,53,0.00835,1,28,51,1,9
+1257,Bilistiche,Βιλιστίχη,,L Alexandreia; Olympia (Hellas),301,Argeia (Hellas) - Maketis,Greek,female,false,1,5,1,1,1,0,52,40,0.000497,0,0,16,0,92
+1258,Bion,Βίων,,00a Philadelpheia,,None,Greek,male,false,1,1,8,0.220092,0.226455,0,2,55,0.000808,0,0,36,0,10
+1261,Botes,Βοτῆς,,None,,None,Greek,male,false,1,5,7,0.233324,0.241119,0,2,39,0.000931,0,0,36,0,1
+1263,Botryis,Βότρυς,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,427
+1265,Boubalos,Βούβαλος,,00a Philadelpheia,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+1266,Boubalos,Βούβαλος,,None,,None,Greek,male,false,1,1,6,0.303764,0.319918,0,2,39,0.009553,0,0,36,0,1
+1271,Gibalos,Γίβαλος,,L Alexandreia?,,None,Semitic,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,341
+1273,Glaukias,Γλαυκίας,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,325
+1278,Glaukias,Γλαυκίας,,None,,None,Greek,male,false,2,2,6,0.387173,0.413742,0,2,133,0.047303,1,1,36,1,8
+1286,Glaukon,Γλαύκων,,L Alexandreia; Olympia (Hellas),364,Athenaios (Hellas),Greek,male,false,1,5,1,1,1,0,53,77,0.000497,0,0,34,0,93
+1295,Damis,Δᾶμις,,00 Arsinoites? L Lower Egypt?,754,L Alexandreia: Heleneios,Greek,male,false,16,44,5,0.407908,0.436258,8313.181535,2,166,0.081851,0.186813,17,36,0.186813,3
+1298,Damon,Δάμωνος,,"Egypt, L01 - Pitos (Kharabat Adwit)",,None,Greek,male,false,1,5,4,0.428571,0.486111,0,31,53,0.001079,0,0,51,0,9
+1303,Danaos,Δαναός,,Caria (Asia Minor)?,,None,Greek,male,false,2,10,7,0.233792,0.242612,1.5,2,39,0.00195,0,0,36,0,20
+1306,Deinon,Δείνων,,L01 Pitos,,None,Greek,male,false,1,5,4,0.363636,0.409722,0,31,53,0.000622,0,0,51,0,9
+1307,Deinon,Δείνων,,L Alexandreia,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,135
+1311,Dexilaos,Δεξίλαος,,None,,None,Greek,male,false,2,2,6,0.304901,0.322065,0,2,122,0.013531,1,1,36,1,2
+1313,De...,...,,None,,None,unknown,male,false,1,6,1,1,1,0,29,41,0.000497,0,0,17,0,75
+1314,Demainetos,Δημαίνετος,,Palestina,,None,Greek,male,false,1,1,7,0.279205,0.289766,0,2,42,0.002209,0,0,36,0,38
+1315,Demeas,Δημέας,,00a Philadelpheia,,None,Greek,male,false,6,14,6,0.390513,0.41816,6468,2,55,0.047913,0,0,36,0,10
+1316,Demeas,Δημέας,,None,,None,Greek,male,false,1,5,1,1,1,0,54,43,0.000497,0,0,18,0,94
+1318,Demeas,Δημέας,,None,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047147,1,1,36,1,0
+1322,Demetria,Δημητρία,,L Alexandreia,,None,Greek,female,false,1,5,1,1,1,0,55,54,0.000497,0,0,24,0,95
+1323,Demetrios,Δημήτριος,,00a Philadelpheia?,352,Aspendios tes epigones (Pamphylia),Greek,male,false,6,19,6,0.388465,0.41681,814.666667,2,112,0.054529,0.466667,7,36,0.466667,0
+1324,Demetrios,Δημήτριος,,"Egypt, L01 - Pitos (Kharabat Adwit)?",2414,Thracian,Greek,male,false,9,37,3,0.705882,0.847222,11,31,53,0.008826,0.777778,28,51,0.777778,9
+1325,Demetrios,Δημήτριος,,00a Philadelpheia,,None,Greek,male,false,1,5,1,1,1,0,54,43,0.000497,0,0,18,0,94
+1326,Demetrios Junior,Δημήτριος,,None,,None,Greek,male,false,2,10,7,0.279588,0.290891,0,2,45,0.004764,1,1,36,1,37
+1328,Demetrios,Δημήτριος,,None,,None,Greek,male,false,1,5,1,1,1,0,56,44,0.000497,0,0,168,0,96
+1330,Demetrios,Δημήτριος,,None,,None,Greek,male,false,4,13,6,0.38699,0.413947,403.583333,2,45,0.047981,0.666667,2,36,0.666667,37
+1331,Demetrios,Δημήτριος,,None,,None,Greek,male,false,1,5,1,1,1,0,57,46,0.000497,0,0,161,0,97
+1332,Demetrios,Δημήτριος,,L01 Memphis?,,None,Greek,male,false,1,5,1,1,1,0,45,47,0.000497,0,0,19,0,86
+1334,Demetrios,Δημήτριος,,None,,None,Greek,male,false,2,2,6,0.386806,0.413333,0,2,112,0.047088,1,1,36,1,45
+1335,Demetrios,Δημήτριος,oikonomos of the chora,None,,None,Greek,male,false,1,5,7,0.224024,0.229652,0,2,18,0.000682,0,0,36,0,5
+1338,Demetrios,Δημήτριος,,None,,None,Greek,male,false,8,9,5,0.392204,0.420184,686.460969,2,48,0.05768,0.190476,4,36,0.190476,14
+1340,Demetrios,Δημήτριος,,L04 Prosopites; Herakleia (Phoenicia),,None,Greek,male,false,5,2,5,0.401083,0.42681,814,2,122,0.058924,0.5,3,36,0.5,2
+1347,Demetrios,Δημήτριος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,327
+1353,Demetrios,Δημήτριος,Head of the Alexandrian mint,L Alexandreia,,None,Greek,male,false,5,7,6,0.305587,0.323211,814,2,18,0.011832,0.333333,1,36,0.333333,5
+1356,Demetrios,Δημήτριος,,None,,None,Greek,male,false,1,5,1,1,1,0,58,49,0.000497,0,0,20,0,98
+1358,Demetrios,Δημήτριος,,Cyprus; Tyros (Phoenicia); Berytos (Phoenicia),,None,Greek,male,false,4,9,6,0.387542,0.41456,2.333333,2,112,0.049659,0.666667,2,36,0.666667,0
+1363,Demetrios,Δημήτριος,,None,,None,Greek,male,false,1,5,1,1,1,0,58,49,0.000497,0,0,20,0,98
+1367,Demetrios,Δημήτριος,,None,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047521,1,1,36,1,214
+1368,Demetrios,Δημήτριος,,None,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047152,1,1,36,1,0
+1369,Demetrios,Δημήτριος,,None,,None,Greek,male,false,5,10,6,0.38828,0.415685,817.166667,2,59,0.050493,0.333333,2,36,0.333333,39
+1370,Demetrios,Δημήτριος,,None,,None,Greek,male,false,14,16,6,0.391075,0.422536,7672.230159,2,122,0.055659,0.038462,3,36,0.038462,7
+1375,Demetrios,Δημήτριος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,328
+1376,Demetrios,Δημήτριος,,None,,None,Greek,male,false,1,-1,2,0.666667,0.75,0,59,50,0.000547,0,0,194,0,329
+1383,Demetrios,Δημήτριος,,None,,None,Greek,male,false,1,5,8,0.190421,0.195429,0,2,18,0.000575,0,0,36,0,5
+1399,Demokrates,Δημοκράτης,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,5,8,5,0.389579,0.416503,783.842544,2,122,0.051589,0.333333,2,36,0.333333,2
+1401,Demonike alias Demodike,Δημονίκη,,L Alexandreia,,None,Greek,female,false,1,5,1,1,1,0,60,51,0.000497,0,0,21,0,255
+1402,Demostratos,Δημόστρατος,,Palestina,352,Aspendios (Pamphylia),Greek,male,false,2,10,6,0.303991,0.320736,814,2,39,0.010063,0,0,36,0,1
+1403,Demostratos,Δημόστρατος,,None,,None,Greek,male,false,1,5,1,1,1,0,61,89,0.000497,0,0,40,0,99
+1406,Demophon,Δημοφῶν,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,true,3,3,6,0.386806,0.413333,814,2,112,0.045376,0,0,36,0,239
+1416,Dikaios,Δίκαιος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,413
+1427,Diogenes,Διογένης,,None,,None,Greek,male,false,2,6,7,0.279876,0.291116,0,2,120,0.002925,1,1,36,1,23
+1431,Diognetos,Διόγνητος,,L Alexandreia,,None,Greek,male,false,3,5,6,0.304104,0.320941,0,2,39,0.012882,1,1,36,1,1
+1436,Diodoros,Διόδωρος,,None,1289,Magnes (Caria),Greek,male,false,6,12,6,0.387542,0.415787,814.75,2,166,0.057293,0.266667,4,36,0.266667,3
+1443,Diodoros,Διόδωρος,,L Alexandreia,,None,Greek,male,false,1,1,2,0.666667,0.75,0,62,80,0.000547,0,0,22,0,58
+1444,Diodoros,Διόδωρος,,00a Philadelpheia,,None,Greek,male,false,2,10,6,0.305816,0.322618,577.65,2,166,0.010427,0,0,36,0,3
+1448,Diokles,Διοκλῆς,,00a Arsinoe kat' Ammoniada,,None,Greek,male,false,2,5,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,0
+1456,Diomedes,Διομήδης,,None,,None,Greek,male,false,1,1,1,1,1,0,63,52,0.000497,0,0,23,0,100
+1458,Dionysikles,Διονυσικλῆς,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,344
+1459,Dionysios,Διονύσιος,,L01 Pitos?,697,Gazaios (Palestina) - Hellen,Greek,male,false,3,11,3,0.545455,0.611111,21,31,53,0.00209,0,0,51,0,9
+1460,Dionysios,Διονύσιος,,None,,None,Greek,male,false,3,9,6,0.387173,0.414151,1627,2,99,0.045927,0,0,36,0,46
+1463,Dionysios,Διονύσιος,,None,,None,Greek,male,false,1,7,7,0.279684,0.290687,0,2,133,0.002629,0,0,36,0,8
+1465,Dionysios,Διονύσιος,,None,,None,Greek,male,false,1,5,1,1,1,0,55,54,0.000497,0,0,24,0,95
+1466,Dionysios,Διονύσιος,,None,,None,Greek,male,false,1,5,7,0.23319,0.240812,0,2,39,0.000881,0,0,36,0,1
+1467,Dionysios,Διονύσιος,,None,,None,Greek,male,false,1,5,7,0.27911,0.289664,0,2,57,0.002291,0,0,36,0,102
+1468,Dionysios,Διονύσιος,,None,,None,Greek,male,false,2,10,8,0.220211,0.227273,814,2,55,0.001308,0,0,36,0,10
+1471,Dionysios,Διονύσιος,,L01 Memphis,,None,Greek,male,false,4,5,5,0.400491,0.426299,81.610956,2,112,0.059958,0.666667,4,36,0.666667,0
+1472,Dionysios,Διονύσιος,antigrapheus,None,,None,Greek,male,false,1,5,7,0.224024,0.229652,0,2,18,0.000682,0,0,36,0,5
+1473,Dionysios,Διονύσιος,,L01 Memphites,2414,Thraix,Greek,male,false,8,40,3,0.666667,0.805556,0,31,53,0.00835,1,28,51,1,9
+1476,Dionysios,Διονύσιος,,None,,None,Greek,male,false,1,1,1,1,1,0,64,56,0.000497,0,0,25,0,101
+1478,Dionysios,Διονύσιος,,00a Philadelpheia?,,None,Greek,male,false,1,1,7,0.27911,0.289664,0,2,122,0.002271,0,0,36,0,2
+1480,Dionysios,Διονύσιος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,2,3,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,331
+1481,Dionysios,Διονύσιος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,2,3,6,0.290346,0.302025,814,2,122,0.004436,0,0,36,0,2
+1490,Dionysios,Διονύσιος,,None,,None,Greek,male,false,2,2,7,0.282398,0.294715,0,2,48,0.003828,1,1,36,1,6
+1491,Dionysios,Διονύσιος,,None,,None,Greek,male,false,2,6,6,0.386622,0.413129,0,2,112,0.047469,1,1,36,1,0
+1495,Dionysios,Διονύσιος,,None,,None,Greek,male,false,2,3,6,0.303878,0.320532,0,2,39,0.010446,1,1,36,1,1
+1514,Dionysodoros,Διονυσόδωρος,,None,,None,Greek,male,false,5,9,6,0.38699,0.413947,814,2,57,0.048557,0.333333,1,36,0.333333,102
+1515,Dionysodoros,Διονυσόδωρος,,L Alexandreia?,,None,Greek,male,false,1,-1,7,0.279205,0.289766,0,2,58,0.002209,0,0,36,0,332
+1518,Dionysodoros,Διονυσόδωρος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,303
+1519,Dionysodoros,Διονυσόδωρος,,Palestina; Herakleia (Phoenicia),,None,Greek,male,false,2,6,7,0.237887,0.248542,1626,2,18,0.002316,0,0,36,0,5
+1522,Dionysodoros,Διονυσόδωρος,,None,,None,Greek,male,false,2,3,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,369
+1523,Dionysodoros,Διονυσόδωρος,,None,,None,Greek,male,false,4,4,6,0.387911,0.415276,1217.260606,2,112,0.050477,0.333333,2,36,0.333333,14
+1524,Dionysodoros,Διονυσόδωρος,,None,,None,Greek,male,false,2,6,7,0.279397,0.290441,814,2,85,0.002662,0,0,36,0,41
+1535,Dioskourides,Διοσκουρίδης,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,2,5,6,0.386806,0.413333,814,2,112,0.045376,0,0,36,0,0
+1542,Diotimos,Διότιμος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,12,40,6,0.390326,0.420695,4067.6,2,59,0.059664,0.090909,5,36,0.090909,0
+1544,Diophantos,Διόφαντος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,2,10,8,0.219854,0.226642,0,2,61,0.00124,1,1,36,1,42
+1545,Diotimos,Διότιμος,,None,,None,Greek,male,false,1,1,7,0.27978,0.290441,0,2,59,0.002385,0,0,36,0,39
+1547,Diophantos,Διόφαντος,,Kalynda (Asia Minor); L Alexandreia,,None,Greek,male,false,1,-1,7,0.233457,0.241426,0,2,60,0.00098,0,0,36,0,335
+1548,Diskos,Δίσκος,,L01 Memphis?,,None,Greek,male,false,1,5,7,0.279014,0.28946,0,2,62,0.002159,0,0,36,0,103
+1549,Diphilos,Δίφιλος,,None,,None,Greek,male,false,3,11,7,0.281617,0.294245,1626,2,61,0.004213,0.333333,1,36,0.333333,42
+1553,Dion,Δίων,,None,,None,Greek,male,false,1,5,7,0.279492,0.290482,0,2,166,0.002768,0,0,36,0,3
+1559,Doxaios,Δοξαῖος,,None,,None,Greek,male,false,9,10,5,0.392582,0.421411,2917.936508,2,122,0.056232,0.142857,4,36,0.142857,7
+1560,Drakon,Δράκων,,00 Arsinoites? L Lower Egypt?,281,Arabs,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+1562,Drakon,Δράκων,,L Alexandreia,,None,Greek,male,false,2,3,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,386
+1565,Dromon,Δρόμων,,L Alexandreia?,1344,from L01 Memphis?,Greek,male,false,3,9,6,0.386806,0.413333,814,2,62,0.045376,0,0,36,0,103
+1566,Doris,Δωρίς,,Arsinoe (Cilicia)?,,None,Greek,male,false,5,23,6,0.388095,0.41589,1620.666667,2,63,0.049498,0.6,6,37,0.6,0
+1581,Dorotheos,Δωρόθεος,,Palestina,,None,Greek,male,false,1,1,7,0.279205,0.289766,0,2,42,0.002209,0,0,36,0,38
+1587,Hebryzelmis,Εβρυζελμις,,L01 Memphites,2414,Thraix,Thracian,male,false,8,40,3,0.666667,0.805556,0,31,53,0.00835,1,28,51,1,9
+1588,Egersitheos,Ἐγερσίθεος,,Palestina,,None,Greek,male,false,1,5,1,1,1,0,65,64,0.000497,0,0,26,0,294
+1589,Hedylis,Ἡδύλος,,None,,None,Greek,male,false,1,5,1,1,1,0,66,65,0.000497,0,0,27,0,261
+1592,Eireus - Herieus?,...,,None,,None,unknown,male,false,1,5,7,0.27911,0.289664,0,2,66,0.002258,0,0,36,0,43
+1593,Eirenaios,Εἰρηναῖος,,None,,None,Greek,male,false,2,2,6,0.386806,0.413333,0,2,66,0.047088,1,1,36,1,43
+1594,Isidoros,Ἰσίδωρος,,None,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+1596,Hekatonymos,Ἑκατώνυμος,,None,,None,Greek,male,false,1,1,6,0.287478,0.297935,0,2,39,0.003018,0,0,36,0,12
+1599,Eleioueos - Heleioueos?,Ἐλειουεως,,None,,None,unknown,male,false,1,5,1,1,1,0,67,68,0.000497,0,0,29,0,104
+1600,Helenos,Ἕλενος,,L Alexandreia?,51,Aithiops,Greek,male,false,2,2,6,0.386806,0.413333,0,2,122,0.047253,1,1,36,1,2
+1601,Enation - Enatios,Ἐνάτιον,,None,,None,Greek,male,false,1,1,7,0.281228,0.292936,0,2,122,0.002843,0,0,36,0,7
+1602,Exakon,Ἐξακῶν,,None,,None,Greek,male,false,3,3,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,0
+1603,Ep.....os,...,,None,,None,unknown,male,false,1,5,1,1,1,0,68,67,0.000497,0,0,28,0,105
+1605,Epainetos,Ἐπαίνετος,,Palestina,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+1608,Epigenes,Ἐπιγένης,,None,2223,Eleioueos?,Greek,male,false,1,5,1,1,1,0,67,68,0.000497,0,0,29,0,104
+1610,Epikrates,Ἐπικράτης,,00a Philadelpheia?,2081,Samios (Hellas),Greek,male,false,2,6,6,0.386806,0.413333,814,2,69,0.045376,0,0,36,0,106
+1612,Epikrates,Ἐπικράτης,,Palestina,,None,Greek,male,false,3,4,6,0.387357,0.414254,266.719048,2,112,0.048071,0.333333,1,36,0.333333,0
+1616,Epikydes,Ἐπικύδης,,Halikarnassos (Asia Minor),,None,Greek,male,false,3,3,6,0.303991,0.320736,0,2,39,0.010499,1,1,36,1,20
+1617,Epimonis,Ἐπιμωνις,,None,1674,from L01 Pentaso,Greek,male,false,1,5,1,1,1,0,69,242,0.000497,0,0,131,0,195
+1621,Epichares,Ἐπιχάρης,,None,,None,Greek,male,false,3,3,6,0.303878,0.320532,0,2,39,0.010446,1,1,36,1,1
+1626,Heriamounis,Ἑριαμουνις,,00a Philadelpheia,1333,from L01 Meia,Egyptian,male,false,2,6,6,0.386806,0.413333,814,2,164,0.045376,0,0,36,0,150
+1627,Heriamounis,Ἑριαμουνις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,70,70,0.000497,0,0,140,0,202
+1628,Herianoupis,Ἑριανουπις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,71,103,0.000497,0,0,47,0,107
+1629,Herianoupis,Ἑριανουπις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,336
+1630,Herieus,Ἑριευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,37,71,0.000497,0,0,30,0,108
+1631,Herieus,Ἑριευς,,00a Philadelpheia,,None,Egyptian,male,false,1,5,1,1,1,0,72,73,0.000497,0,0,31,0,109
+1632,Herieus,Ἑριευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,73,97,0.000497,0,0,43,0,120
+1633,Herieus,Ἑριευς,quarryman,00 Arsinoites? L Lower Egypt?,2480,L01 Troites,Egyptian,male,false,6,18,6,0.388095,0.41589,1357.666667,2,91,0.050736,0.3,3,36,0.3,16
+1634,Herieus,Ἑριευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,74,72,0.000497,0,0,157,0,209
+1636,Herieus,Ἑριευς,,None,865,from L01 Hypsele,Egyptian,male,false,1,5,1,1,1,0,72,73,0.000497,0,0,31,0,109
+1638,Herieus,Ἑριευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,75,198,0.000497,0,0,98,0,171
+1639,Herieus,Ἑριευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,76,237,0.000497,0,0,126,0,110
+1640,Herieus,Ἑριευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,77,74,0.000497,0,0,151,0,111
+1645,Herieus,Ἑριευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,3,15,7,0.280069,0.292118,0,2,171,0.00395,1,3,36,1,19
+1652,Hermas,Ἑρμᾶς,,00a Arsinoe kat' Ammoniada,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,246
+1654,Hermaphilos,Ἑρμάφιλος,oikonomos,00d Krokodilon Polis,,None,Greek,male,false,5,8,6,0.38865,0.415787,1407.224714,2,112,0.048669,0.166667,1,36,0.166667,6
+1655,Hermaphilos,Ἑρμάφιλος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,337
+1657,Hermias,Ἑρμίας,,None,,None,Greek,male,false,1,5,1,1,1,0,78,75,0.000497,0,0,32,0,291
+1658,Hermias,Ἑρμίας,,00a Philadelpheia,,None,Greek,male,false,2,2,7,0.279973,0.291402,0,2,112,0.005158,1,1,36,1,0
+1660,Hermias,Ἑρμίας,,None,,None,Greek,male,false,6,10,6,0.386806,0.413742,0,2,112,0.049458,1,3,36,1,0
+1669,Hermogenes,Ἑρμογένης,,None,,None,Greek,male,false,1,1,7,0.280165,0.291075,0,2,112,0.002715,0,0,36,0,345
+1673,Hermodoros,Ἑρμόδωρος,,None,,None,Greek,male,false,2,6,7,0.235141,0.244309,814,2,18,0.00178,0,0,36,0,5
+1675,Hermokles,Ἑρμοκλῆς,,None,,None,Greek,male,false,3,5,6,0.304104,0.320941,0,2,39,0.012882,1,1,36,1,1
+1677,Hermolaos,Ἑρμόλαος,,L01 Memphites; U22 Aphroditopolites,,None,Greek,male,false,6,15,6,0.388465,0.416299,418.5,2,59,0.052925,0.3,3,36,0.3,0
+1680,Hermon,Ἕρμων,,None,,None,Greek,male,false,6,16,6,0.38865,0.416503,14.916667,2,122,0.055704,0.4,4,36,0.4,2
+1682,Harpaesis,Ἁρπαησις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,79,177,0.000497,0,0,82,0,112
+1683,Harpekysis,Ἁρπεκυσις,,00a Philadelpheia?,,None,Egyptian,male,false,2,10,7,0.281617,0.29267,0,2,128,0.004775,1,1,36,1,22
+1685,Harpekysis,Ἁρπεκυσις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,80,178,0.000497,0,0,83,0,158
+1688,Hesperos,Ἕσπερος,,None,,None,Greek,male,false,1,5,1,1,1,0,81,76,0.000497,0,0,33,0,113
+1689,Etearchos,Ἐτέαρχος,,00a Philadelpheia,754,L Alexandreia: Heleneios,Greek,male,false,8,20,6,0.390513,0.418896,625.228139,2,166,0.060466,0.285714,8,36,0.285714,3
+1690,Eteokles,Ἐτεοκλῆς,,None,,None,Greek,male,false,1,5,1,1,1,0,53,77,0.000497,0,0,34,0,93
+1691,Hetpeus,Ἑτπευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,5,25,2,0.857143,0.916667,0,82,281,0.003823,1,10,198,1,18
+1694,Hetpeus,Ἑτπευς,,00a Philadelpheia,,None,Egyptian,male,false,3,11,6,0.386806,0.413742,0,2,78,0.049458,1,3,36,1,44
+1696,Euarchos,Εὔαρχος,,None,,None,Greek,male,false,1,1,7,0.279397,0.290073,0,2,112,0.002315,0,0,36,0,21
+1701,Eudemos,Εὔδημος,,None,1432,L Alexandreia: Neileus,Greek,male,false,2,6,2,0.666667,0.75,3,24,79,0.001098,0,0,35,0,24
+1702,Eudemos,Εὔδημος,,None,,None,Greek,male,false,3,11,6,0.288598,0.300041,818.25,2,18,0.004174,0,0,36,0,5
+1704,Eudemos,Εὔδημος,,None,,None,Greek,male,false,4,5,6,0.387542,0.414969,815.5,2,112,0.049912,0.333333,2,36,0.333333,21
+1708,Euempolos,Εὐέμπολος,,00a Philadelpheia?,,None,Greek,male,false,9,10,6,0.389393,0.418037,2845.833333,2,59,0.052791,0.095238,2,36,0.095238,11
+1709,Euthygenes,Εὐθυγένης,,None,,None,Greek,male,false,1,5,3,0.444444,0.541667,0,24,79,0.000552,0,0,35,0,24
+1711,Eukles,Εὐκλῆς,,None,,None,Greek,male,false,5,10,7,0.282105,0.295431,4061,2,55,0.006174,0,0,36,0,10
+1712,Eukles,Εὐκλῆς,,00a Philadelpheia,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,339
+1714,Eunikos,Εὔνικος,,None,,None,Greek,male,false,3,5,5,0.399902,0.425276,30.128205,2,39,0.056603,0.666667,2,36,0.666667,1
+1718,Eutychides,Εὐτυχίδης,,00a Philadelpheia,,None,Greek,male,false,4,9,6,0.387911,0.414867,3.166667,2,59,0.049936,0.666667,2,36,0.666667,0
+1719,Eutychos,Εὔτυχος,,None,,None,Greek,male,false,2,10,6,0.386806,0.413333,402.833333,2,112,0.045489,0,0,36,0,0
+1730,Euphragoras,Εὐφραγόρας,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,340
+1734,Epharmostos,Ἐφάρμοστος,,00 Arsinoites? L Lower Egypt?,1022,from Kaunos (Caria),Greek,male,false,11,32,6,0.391075,0.421411,3048.295238,2,112,0.066257,0.2,11,36,0.2,0
+1745,Zaidelos,Ζαιδῆλος,,Palestina,,None,Semitic: Arabic,male,false,4,8,6,0.38699,0.413947,265.019048,2,18,0.048091,0.666667,2,36,0.666667,5
+1748,Zenis,Ζῆνις,,None,,None,Greek,male,false,1,1,2,0.666667,0.75,0,62,80,0.000547,0,0,22,0,58
+1751,Zenodoros,Ζηνόδωρος,,Palestina,,None,Greek,male,false,4,9,6,0.387357,0.414765,814.833333,2,81,0.049968,0.333333,2,36,0.333333,33
+1752,Zenodoros,Ζηνόδωρος,,L01 Memphis,,None,Greek,male,false,2,5,7,0.279492,0.290789,0,2,82,0.004702,1,1,36,1,25
+1754,Zenodoros,Ζηνόδωρος,important?,None,,None,Greek,male,false,6,7,6,0.285764,0.301166,98.433333,2,48,0.011737,0.133333,2,36,0.133333,6
+1755,Zenodoros,Ζηνόδωρος,,00a Philadelpheia,,None,Greek,male,false,5,5,6,0.387542,0.414969,1627,2,112,0.048297,0.166667,1,36,0.166667,21
+1757,Zenon,Ζήνων,,Syria; L Alexandreia; 00a Philadelpheia,1022,Kaunios (Caria) - Hellen?,Greek,male,false,545,1218,5,0.629344,0.744928,312379.257609,2,112,1,0.003141,287,36,0.003141,0
+1758,Zenon,Ζήνων,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,4,16,7,0.280069,0.292486,814,2,63,0.006073,0.5,3,37,0.5,0
+1759,Zenon,Ζήνων,,None,,None,Greek,male,false,3,7,6,0.390513,0.417014,10,2,220,0.051849,0.666667,2,36,0.666667,4
+1760,Zenon,Ζήνων,,Palestina,1142,Kolophonios (Asia Minor),Greek,male,false,2,10,6,0.303991,0.320736,814,2,39,0.010063,0,0,36,0,1
+1763,Zenon,Ζήνων,,None,1022,from Kaunos (Caria),Greek,male,false,3,6,6,0.386806,0.413742,0,2,112,0.050466,1,3,36,1,0
+1772,Zipyros,Ζίπυρος,,L01 Memphites,2414,Thraix,Thracian,male,false,8,45,3,0.666667,0.805556,0,31,53,0.00835,1,28,51,1,9
+1775,Zoilos,Ζώιλος,,None,,None,Greek,male,false,9,20,5,0.404667,0.430593,1400.665873,2,220,0.061335,0.4,6,36,0.4,4
+1781,Zoilos,Ζώιλος,,None,352,Aspendios (Pamphylia),Greek,male,false,1,7,6,0.303764,0.319918,0,2,39,0.009553,0,0,36,0,1
+1782,Zoilos,Ζώιλος,,Ptolemais Akko (Phoenicia),,None,Greek,male,false,4,8,5,0.400098,0.425481,60.25641,2,83,0.056653,0.666667,2,36,0.666667,35
+1785,Zoilos,Ζώιλος,,None,,None,Greek,male,false,3,5,6,0.38699,0.413947,1,2,112,0.049524,0.666667,2,36,0.666667,0
+1795,Zopyrion,Ζωπυρίων,,None,,None,Greek,male,false,2,2,6,0.387357,0.413947,0,2,112,0.047447,1,1,36,1,0
+1799,Zopyros,Ζώπυρος,,None,,None,Greek,male,false,4,14,5,0.401083,0.42681,814,2,39,0.058924,0.5,3,36,0.5,1
+1800,Zopyros,Ζώπυρος,,None,,None,Greek,male,false,1,5,7,0.279397,0.290278,0,2,166,0.002661,0,0,36,0,3
+1802,Zopyros,Ζώπυρος,,None,,None,Greek,male,false,1,5,6,0.28677,0.29681,0,2,39,0.002764,0,0,36,0,1
+1803,Zopyros,Ζώπυρος,,None,,None,Greek,male,false,2,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,343
+1808,Hegemon,Ἡγήμων,,L Alexandreia,,None,Greek,male,false,6,8,6,0.389579,0.417178,3551.533333,2,112,0.049514,0.1,1,36,0.1,5
+1817,Hegesion,Ἡγησίων,,None,,None,Greek,male,false,1,5,1,1,1,0,47,84,0.000497,0,0,38,0,87
+1820,Hedylos,Ἡδύλος,,None,2491,Tyrios (Phoenicia),Greek,male,false,7,9,6,0.387726,0.416401,816.75,2,166,0.059722,0.238095,5,36,0.238095,3
+1821,Hedylos,Ἡδύλος,,Halikarnassos (Asia Minor); L Alexandreia,,None,Greek,male,false,2,6,7,0.233725,0.242407,814,2,39,0.001504,0,0,36,0,20
+1830,Heliodoros,Ἡλιόδωρος,,Kydisos (Palestina),,None,Greek,male,false,2,3,5,0.399706,0.424663,0,2,112,0.054383,1,1,36,1,0
+1833,Epiodoros,Ἠπιόδωρος,,None,,None,Greek,male,false,2,6,6,0.387173,0.41364,1626,2,85,0.045425,0,0,36,0,41
+1839,Herakleides? - Herakleitos?,Ἡρακλ...,,L Alexandreia,,None,Greek,male,false,1,5,7,0.226138,0.232495,0,2,122,0.000823,0,0,36,0,2
+1840,Herakleides,Ἡρακλείδης,,00 Arsinoites,,None,Greek,male,false,1,4,7,0.279205,0.289766,0,2,112,0.002272,0,0,36,0,17
+1842,Herakleides,Ἡρακλείδης,,None,,None,Greek,male,false,1,5,8,0.218851,0.224944,0,2,63,0.000772,0,0,37,0,0
+1843,Herakleides,Ἡρακλείδης,,None,,None,Greek,male,false,1,5,1,1,1,0,83,86,0.000497,0,0,163,0,114
+1845,Herakleides,Ἡρακλείδης,,None,,None,Greek,male,false,4,1,6,0.38699,0.413947,0,2,112,0.049655,1,3,36,1,302
+1846,Herakleides,Ἡρακλείδης,,None,,None,Greek,male,false,2,6,6,0.386622,0.413129,0,2,87,0.047038,1,1,36,1,115
+1847,Herakleides,Ἡρακλείδης,,None,,None,Greek,male,false,3,11,6,0.288598,0.300041,818.25,2,18,0.004174,0,0,36,0,5
+1848,Herakleides,Ἡρακλείδης,,None,,None,Greek,male,false,8,12,6,0.389021,0.416912,827.733333,2,59,0.052651,0.3,3,36,0.3,11
+1851,Herakleides,Ἡρακλείδης,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,8,17,6,0.307084,0.326687,2141.265789,2,18,0.016996,0.285714,6,36,0.133333,5
+1857,Herakleides,Ἡρακλείδης,,None,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047469,1,1,36,1,0
+1861,Herakleides,Ἡρακλείδης,,None,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,116
+1863,Herakleides,Ἡρακλείδης,,None,,None,Greek,male,false,3,1,6,0.386806,0.413333,0,2,236,0.047401,1,1,36,1,17
+1864,Herakleides,Ἡρακλείδης,,None,,None,Greek,male,false,2,3,7,0.281228,0.292936,0,2,122,0.002843,0,0,36,0,7
+1879,Herakleitos,Ἡράκλειτος,,Birta (Palestina),364,Athenaios (Hellas),Greek,male,false,6,14,5,0.401874,0.427894,2226.419913,2,39,0.057278,0.2,2,36,0.2,1
+1882,Herakleitos,Ἡράκλειτος,,None,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+1884,Herakleodoros,Ἡρακλεόδωρος,,None,,None,Greek,male,false,2,2,7,0.279397,0.290584,0.5,2,112,0.004459,0,0,36,0,117
+1887,Heriome... - Eriome...,Ἠριομη...,,None,,None,unknown,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,348
+1892,Herodotos,Ἡρόδοτος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,365
+1905,Herodes,Ἡρωδης,,Gaza (Palestina),,None,Greek,male,false,2,3,6,0.289932,0.3009,0,2,18,0.004224,1,1,36,1,5
+1910,Tha..is,...,,None,,None,unknown,male,false,1,5,7,0.279397,0.289971,0,2,171,0.002219,0,0,36,0,19
+1918,Themistokles,Θεμιστοκλῆς,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,349
+1925,Theogenes,Θεογένης,,L Alexandreia,,None,Greek,male,false,1,1,6,0.287275,0.297423,0,2,122,0.003071,0,0,36,0,2
+1929,Theodosios,Θεοδόσιος,,None,,None,Greek,male,false,1,5,3,0.5,0.583333,0,24,79,0.000598,0,0,35,0,24
+1936,Theodora,Θεοδώρα,,None,,None,Greek,female,false,2,2,6,0.386806,0.413333,0,2,112,0.047192,1,1,36,1,21
+1940,Theodoros,Θεόδωρος,,None,,None,Greek,male,false,1,5,8,0.219499,0.225207,0,2,55,0.000606,0,0,36,0,10
+1941,Theodoros,Θεόδωρος,,L10 Athribis?,,None,Greek,male,false,9,26,6,0.389579,0.418344,1629.609524,2,122,0.057673,0.190476,4,36,0.190476,2
+1942,Theodoros,Θεόδωρος,,00d Krokodilon Polis,,None,Greek,male,false,1,5,1,1,1,0,84,88,0.000497,0,0,39,0,300
+1943,Theodoros,Θεόδωρος,,None,,None,Greek,male,false,2,2,6,0.38699,0.413538,0,2,133,0.047459,1,1,36,1,8
+1945,Theodoros,Θεόδωρος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,1,7,0.281228,0.292936,0,2,122,0.002843,0,0,36,0,7
+1947,Theodoros,Θεόδωρος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,330
+1948,Theodoros,Θεόδωρος,,None,,None,Greek,male,false,3,6,6,0.304332,0.321759,814,2,220,0.012923,0.333333,1,36,0.333333,4
+1949,Theodoros,Θεόδωρος,,None,,None,Greek,male,false,1,5,1,1,1,0,61,89,0.000497,0,0,40,0,99
+1954,Theodoros,Θεόδωρος,,None,,None,Greek,male,false,1,1,7,0.279876,0.290891,0,2,48,0.002581,0,0,36,0,14
+1955,Theodoros,Θεόδωρος,,None,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+1962,Theokles,Θεοκλῆς,,None,,None,Greek,male,false,2,6,7,0.281131,0.292363,814,2,55,0.002876,0,0,36,0,10
+1963,Theokles,Θεοκλῆς,,None,,None,Greek,male,false,1,-2,8,0.219322,0.225313,0,2,90,0.00066,0,0,36,0,351
+1965,Theokles,Θεοκλῆς,,None,,None,Greek,male,false,3,3,6,0.38699,0.413947,814,2,112,0.04759,0.333333,1,36,0.333333,45
+1967,Theopompos,Θεόπομπος,,00a Philadelpheia?,2393,Thessalos (Hellas),Greek,male,false,6,12,6,0.387542,0.415787,814.75,2,166,0.057293,0.266667,4,36,0.266667,3
+1970,Theopompos,Θεόπομπος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,3,8,6,0.38699,0.413947,1,2,112,0.049406,0.666667,2,36,0.666667,0
+1971,Theopompos,Θεόπομπος,,None,,None,Greek,male,false,2,6,6,0.387173,0.41364,538.666667,2,91,0.045636,0,0,36,0,16
+1972,Theopompos,Θεόπομπος,,None,,None,Greek,male,false,2,2,7,0.279588,0.290748,814,2,112,0.002717,0,0,36,0,28
+1973,Theopompos,Θεόπομπος,,None,,None,Greek,male,false,1,1,7,0.279301,0.289971,0,2,112,0.002309,0,0,36,0,29
+1975,Theopompos,Θεόπομπος,,None,,None,Greek,male,false,1,1,6,0.284269,0.295337,0,2,112,0.003279,0,0,36,0,431
+1983,Theopropos,Θεόπροπος,,Kalynda (Asia Minor); L Alexandreia,,None,Greek,male,false,4,1,6,0.304445,0.322372,2439,2,39,0.011096,0,0,36,0,1
+1984,Theoteles,Θεοτέλης,,00a Philadelpheia,,None,Greek,male,false,3,7,6,0.387173,0.41364,1626,2,11,0.045425,0,0,36,0,60
+1985,Theoteles,Θεοτέλης,,00a Philadelpheia,,None,Greek,male,false,2,4,6,0.386806,0.413333,0,2,59,0.047215,1,1,36,1,39
+1986,...teles,...τελης,,None,,None,Greek,male,false,1,1,7,0.281228,0.292936,0,2,122,0.002843,0,0,36,0,7
+1992,Theophilos,Θεόφιλος,,L Alexandreia?; 00a Philadelpheia,,None,Greek,male,false,3,9,6,0.387726,0.414254,0,2,59,0.047724,1,1,36,1,0
+1993,Theophilos,Θεόφιλος,,None,,None,Greek,male,false,1,1,7,0.280454,0.29128,0,2,112,0.002602,0,0,36,0,326
+1994,Theophilos,Θεόφιλος,,None,,None,Greek,male,false,1,5,8,0.218909,0.225047,0,2,91,0.000805,0,0,36,0,16
+2011,Theon,Θέων,,00a Philadelpheia,1000,00b Kanopites? L03 Kanopites?,Greek,male,false,7,30,6,0.390887,0.417832,824,2,220,0.052043,0.333333,2,36,0.333333,0
+2012,Theon,Θέων,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,5,1,1,1,0,85,116,0.000497,0,0,58,0,130
+2016,Theon,Θέων,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,354
+2017,Theon,Θέων,,None,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2019,Theon,Θέων,,None,,None,Greek,male,false,2,3,6,0.387542,0.413845,0,2,112,0.04793,1,1,36,1,0
+2024,Therarchos,Θήραρχος,,Kalynda (Asia Minor),,None,Greek,male,false,1,5,8,0.219854,0.226233,0,2,144,0.000834,0,0,36,0,51
+2027,Theron,Θήρων,,None,,None,Greek,male,false,1,1,7,0.220092,0.225872,0,2,92,0.000619,0,0,36,0,118
+2028,Theron,Θήρων,,Kalynda (Asia Minor),,None,Greek,male,false,1,1,7,0.233457,0.241426,0,2,39,0.00098,0,0,36,0,1
+2031,Thot...,Θοτ...,,None,,None,Egyptian,male,false,1,5,1,1,1,0,86,93,0.000497,0,0,181,0,232
+2032,Thoteus,Θοτευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,1,7,0.279397,0.290073,0,2,112,0.00226,0,0,36,0,402
+2033,Thoteus,Θοτευς,,None,865,from L01 Hypsele,Egyptian,male,false,1,5,1,1,1,0,32,94,0.000497,0,0,41,0,77
+2034,Thoteus,Θοτευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,87,95,0.000497,0,0,174,0,119
+2036,Thoteus,Θοτευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,3,1,6,0.38699,0.413947,0,2,112,0.049655,1,3,36,1,302
+2038,Thotmenis,Θοτμηνις,,None,1992,from L01 Psoaphres,Egyptian,male,false,1,5,1,1,1,0,88,96,0.000497,0,0,42,0,263
+2040,Thotmouis,Θοτμουις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,73,97,0.000497,0,0,43,0,120
+2042,Thotortaios,Θοτορταιος,,None,1409,Mytilenaios (Lesbos),Egyptian,male,false,1,1,7,0.279205,0.289766,0,2,223,0.002209,0,0,36,0,54
+2046,Thotorchois,Θοτορχοις,,None,,None,Egyptian,male,false,1,5,7,0.280358,0.291464,0,2,166,0.002887,0,0,36,0,3
+2050,Thrasydoulos,Θρασύδουλος,,None,,None,Greek,male,false,1,5,1,1,1,0,48,98,0.000497,0,0,44,0,89
+2051,Thrasymedes,Θρασυμήδης,,None,,None,Greek,male,false,5,5,6,0.387726,0.415174,5.666667,2,112,0.052842,0.5,3,36,0.5,0
+2052,Thrason,Θράσων,,L01 Memphites,,None,Greek,male,false,6,15,5,0.404467,0.42998,508.582967,2,112,0.061777,0.5,5,36,0.5,4
+2053,Thrason,Θράσων,,L01 Memphis,,None,Greek,male,false,2,2,6,0.38699,0.413538,0,2,112,0.047157,1,1,36,1,0
+2054,Thrason,Θράσων,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,1,1,1,1,0,89,126,0.000497,0,0,63,0,121
+2061,Iason,Ἰάσων,,00a Philadelpheia,991,Kalyndeus (Caria),Greek,male,false,13,24,5,0.39698,0.42683,2366.997141,2,112,0.070221,0.136364,9,36,0.136364,0
+2062,Iason,Ἰάσων,,None,,None,Greek,male,false,2,10,7,0.283478,0.295472,0,2,48,0.005638,1,1,36,1,6
+2064,Iason,Ἰάσων,,Halikarnassos (Asia Minor)?,,None,Greek,male,false,1,1,6,0.303764,0.319918,0,2,39,0.009553,0,0,36,0,1
+2067,Iatrokles,Ἰατροκλῆς,,L Alexandreia?,,None,Greek,male,false,5,9,6,0.305129,0.323395,817.583333,2,39,0.014248,0.333333,2,36,0.333333,12
+2069,Idaios,Ἰδαῖος,,None,,None,Greek,male,false,1,5,7,0.279205,0.289766,0,2,99,0.002209,0,0,36,0,46
+2070,Ieddous,Ἰεδδοῦς,,Palestina,,None,Semitic: Hebrew,male,false,4,4,6,0.387357,0.414254,806.345455,2,112,0.048018,0.666667,2,36,0.666667,0
+2071,Hierokles,Ἱεροκλῆς,,L Alexandreia,,None,Greek,male,false,8,30,6,0.389021,0.417526,827.402381,2,112,0.058101,0.333333,7,36,0.333333,0
+2072,Hierokles,Ἱεροκλῆς,,None,,None,Greek,male,false,2,7,6,0.386622,0.413129,0,2,100,0.047038,1,1,36,1,72
+2077,Hikesios,Ἱκέσιος,,Palestina; Halikarnassos (Caria),,None,Greek,male,false,2,8,6,0.304332,0.321145,0,2,39,0.010696,1,1,36,1,12
+2078,Imouthes,Ἰμουθης,,00a Philadelpheia?,2480,L01 Troites,Egyptian,male,false,1,5,1,1,1,0,51,101,0.000497,0,0,45,0,122
+2079,Imouthes,Ἰμουθης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,90,102,0.000497,0,0,46,0,280
+2080,Imouthes,Ἰμουθης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,71,103,0.000497,0,0,47,0,107
+2081,Imouthes,Ἰμουθης,,None,,None,Egyptian,male,false,1,5,7,0.279014,0.28946,0,2,162,0.002159,0,0,36,0,123
+2082,Imouthes,Ἰμουθης,,None,,None,Egyptian,male,false,1,5,8,0.218557,0.22427,0,2,104,0.000598,0,0,36,0,27
+2084,Imouthes,Ἰμουθης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,91,105,0.000497,0,0,48,0,124
+2089,Inaroys,Ἰναρωυς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,92,199,0.000497,0,0,99,0,125
+2090,Inaroys,Ἰναρωυς,,00a Philadelpheia,1386,L01 Moithymites,Egyptian,male,false,2,6,7,0.226012,0.232992,814,2,166,0.001374,0,0,36,0,3
+2091,Inaroys,Ἰναρωυς,,L Alexandreia?,,None,Egyptian,male,false,1,5,1,1,1,0,93,106,0.000497,0,0,49,0,251
+2092,Inaroys,Ἰναρωυς,,None,,None,Egyptian,male,false,1,5,8,0.21844,0.224106,0,2,158,0.000595,0,0,36,0,145
+2098,Inaroys,Ἰναρωυς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,356
+2100,Iollas,Ἰόλλας,,L01 Memphis,,None,Greek,male,false,3,7,6,0.387173,0.414151,395.489394,2,82,0.047919,0.666667,2,36,0.666667,25
+2104,Hippokrates,Ἱπποκράτης,,00a Herakleidou Meris,,None,Greek,male,false,3,1,7,0.279973,0.291361,406.227273,2,112,0.002937,0,0,36,0,14
+2111,Irobastis,Ιροβαστις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,94,200,0.000497,0,0,100,0,172
+2112,Isingos,Ἴσιγγος,,L01 Memphites,,None,unknown,male,false,3,3,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,116
+2113,Isidora,Ἰσιδώρα,,None,,None,Greek,female,false,1,5,1,1,1,0,1,107,0.000497,0,0,50,0,126
+2117,Isidoros,Ἰσίδωρος,,L01 Memphites,2414,Thraix,Greek,male,false,9,37,2,0.8,0.875,27,31,53,0.00892,0.777778,28,51,0.777778,9
+2120,Ismaelos,Ἰσμαῆλος,,00a Philadelpheia,,None,Semitic: Hebrew,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,357
+2124,Istros,Ἴστρος,,None,,None,Greek,male,false,1,1,7,0.27911,0.289664,0,2,112,0.002258,0,0,36,0,45
+2125,Iphimedon,Ἰφιμέδων,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,2,3,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2132,Kales,Κιαλης,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,358
+2134,Kallianax,Καλλίαναξ,,L Alexandreia,,None,Greek,male,false,1,1,6,0.287579,0.298037,0,2,112,0.003329,0,0,36,0,2
+2135,Kallias,Καλλίας,,None,,None,Greek,male,false,1,5,7,0.280938,0.291545,0,2,55,0.002375,0,0,36,0,10
+2139,Kallikrates,Καλλικράτης,,None,,None,Greek,male,false,2,10,8,0.192308,0.198701,814,2,18,0.001096,0,0,36,0,5
+2143,Kallikon,Καλλικῶν,,L Alexandreia,,None,Greek,male,false,2,2,7,0.279492,0.290789,0,2,112,0.004763,1,1,36,1,0
+2146,Kallimedes,Καλλιμήδης,,None,,None,Greek,male,false,1,5,1,1,1,0,95,125,0.000497,0,0,61,0,133
+2148,Kallippos,Κάλλιππος,,00a Philadelpheia,,None,Greek,male,false,4,4,6,0.387542,0.414458,2028.333333,2,112,0.046093,0,0,36,0,28
+2151,Kallisthenes,Καλλισθένης,,Palestina,,None,Greek,male,false,1,5,1,1,1,0,96,108,0.000497,0,0,165,0,216
+2153,Kallistratos,Καλλίστρατος,,None,,None,Greek,male,false,2,2,7,0.279014,0.28946,0,2,112,0.002159,0,0,36,0,127
+2154,Kallon,Κάλλων,,00a Philadelpheia?,,None,Greek,male,false,1,1,7,0.279014,0.28946,0,2,112,0.002159,0,0,36,0,359
+2155,Kanaipheus,Καναιφευς,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,5,1,1,1,0,97,109,0.000497,0,0,52,0,244
+2162,Kassandros,Κάσσανδρος,soldier,L Alexandreia?,,None,Greek,male,false,2,6,5,0.399706,0.424663,0,2,39,0.054383,1,1,36,1,1
+2165,Kebbas,Κέββας,,L Alexandreia,,None,Greek,male,false,1,5,1,1,1,0,23,110,0.000497,0,0,53,0,71
+2166,Keleesis,Κελεησις,,00a Philadelpheia,1704,Perses - from L01 Pentaso,Egyptian,male,false,1,5,1,1,1,0,98,111,0.000497,0,0,54,0,128
+2173,Kelek...,Κελεκ...,,00a Philadelpheia,,None,unknown,male,false,8,8,6,0.3907,0.4191,33.818182,2,166,0.065163,0.285714,8,36,0.285714,3
+2175,Kerkion,Κερκίων,,None,,None,Greek,male,false,1,5,6,0.284269,0.295337,0,2,112,0.003279,0,0,36,0,0
+2185,Kleanax,Κλεάναξ,,L Alexandreia?,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2191,Kleitarchos,Κλείταρχος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,7,19,6,0.291696,0.305399,6481.833333,2,166,0.006948,0,0,36,0,3
+2193,Kleitorios,Κλειτόριος,,None,,None,Greek,male,false,1,1,6,0.288905,0.298875,0,2,112,0.003238,0,0,36,0,321
+2196,Kleitorios,Κλειτόριος,,None,,None,Greek,male,false,1,1,7,0.281228,0.292936,0,2,122,0.002843,0,0,36,0,7
+2205,Kleon,Κλέων,,None,,None,Greek,male,false,1,6,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2206,Kleon,Κλέων,,None,,None,Greek,male,false,11,22,6,0.394101,0.423047,4610.658009,2,48,0.05795,0.155556,7,36,0.155556,6
+2207,Kleon,Κλέων,,None,,None,Greek,male,false,3,15,6,0.29076,0.302434,0,2,166,0.009521,1,3,36,1,3
+2208,Kleon,Κλέων,,00 Arsinoites,,None,Greek,male,false,2,10,1,1,1,1,99,113,0.001,0,0,55,0,47
+2212,Kleon,Κλέων,,None,,None,Greek,male,false,1,1,7,0.279397,0.28993,0,2,91,0.002267,0,0,36,0,16
+2221,Kollouthes,Κολλουθης,,None,1674,from L01 Pentaso,Egyptian,male,false,1,5,1,1,1,0,100,114,0.000497,0,0,56,0,272
+2222,Kollouthes,Κολλουθης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,40,115,0.000497,0,0,57,0,129
+2223,Kollouthes,Κολλουθης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,85,116,0.000497,0,0,58,0,130
+2225,Kollouthes,Κολλουθης,,None,1674,from L01 Pentaso,Egyptian,male,false,1,5,1,1,1,0,101,117,0.000497,0,0,59,0,264
+2226,Kollouthes,Κολλουθης,,None,,None,Egyptian,male,false,2,2,6,0.386806,0.413333,0,2,133,0.047412,1,1,36,1,8
+2229,Kollochoutos,Κολλοχουτος,,Palestina,,None,Egyptian,male,false,4,8,6,0.280744,0.292434,0.833333,2,18,0.007052,0.333333,1,36,0.333333,5
+2230,Kelolis,Κελῶλις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,27,118,0.000497,0,0,60,0,73
+2233,Komoapis,Κομοαπις,,None,,None,Egyptian,male,false,2,4,7,0.27978,0.291055,814,2,119,0.002763,0,0,36,0,260
+2234,Komoapis,Κομοαπις,,None,,None,Egyptian,male,false,2,2,6,0.29201,0.304335,0,2,220,0.007296,1,1,36,1,4
+2235,Komoapis,Κομοαπις,,00a Philadelpheia,,None,Egyptian,male,false,1,5,1,1,1,0,102,233,0.000497,0,0,124,0,131
+2241,Komon,Κόμων,,None,,None,Greek,male,false,2,10,8,0.219854,0.226642,0,2,61,0.00124,1,1,36,1,42
+2244,Konnos,Κοννως,,None,,None,unknown,male,false,1,5,1,1,1,0,103,180,0.000497,0,0,85,0,160
+2248,Koroibides,Κοροιβίδης,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,5,1,1,1,0,104,192,0.000497,0,0,93,0,132
+2249,Korragos,Κόρραγος,,None,,None,Greek,male,false,4,16,7,0.280069,0.292343,1626,2,120,0.003943,0.333333,2,36,0.333333,23
+2250,Korragos,Κόρραγος,,None,,None,Greek,male,false,2,6,7,0.280454,0.291934,1.5,2,59,0.004708,0,0,36,0,0
+2251,Korragos,Κόρραγος,,None,,None,Greek,male,false,2,8,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2252,Korragos,Κόρραγος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,361
+2255,Kotes,Κοτης,,L Alexandreia?,,None,Greek,male,false,1,5,6,0.289007,0.300184,0,2,122,0.003977,0,0,36,0,2
+2259,Krataimenes,Κραταιμένης,,L01 Memphites,,None,Greek,male,false,1,2,6,0.303764,0.319918,0,2,39,0.009553,0,0,36,0,1
+2263,Kratinos,Κράτινος,,Halikarnassos (Asia Minor),,None,Greek,male,false,4,10,6,0.304673,0.322679,2032.7,2,39,0.011742,0.166667,1,36,0.166667,20
+2265,Kraton,Κράτων,,00a Philadelpheia,,None,Greek,male,false,3,3,6,0.387357,0.414254,2.666667,2,112,0.049787,0.666667,2,36,0.666667,14
+2268,Kraton,Κράτων,,None,,None,Greek,male,false,1,-1,7,0.279301,0.289971,0,2,121,0.002371,0,0,36,0,362
+2269,Kraton,Κράτων,,None,,None,Greek,male,false,2,2,6,0.29201,0.304335,0,2,220,0.007296,1,1,36,1,4
+2276,Kritias,Κριτίας,,None,,None,Greek,male,false,3,9,6,0.386806,0.413742,0,2,112,0.049458,1,3,36,1,0
+2279,Kriton,Κρίτων,commander of several ships,None,,None,Greek,male,false,19,35,5,0.408521,0.439346,6542.285857,2,122,0.084142,0.125,17,36,0.125,2
+2285,Kriton,Κρίτων,,None,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2293,Krotos,Κρότος,,None,,None,Greek,male,false,2,10,6,0.282007,0.293354,0,2,18,0.003381,1,1,36,1,5
+2294,Krotos,Κρότος,,None,,None,Greek,male,false,2,10,6,0.282007,0.293354,0,2,18,0.003381,1,1,36,1,5
+2295,Krotos,Κρότος,"Representative of Apollonios in Ptolemais. (Orrieux, 46)",00a Philadelpheia,,None,Greek,male,false,11,20,5,0.392393,0.421125,4305.255195,2,18,0.056888,0.138889,5,36,0.138889,5
+2301,Ktesias,Κτησίας,,L Alexandreia,,None,Greek,male,false,4,12,6,0.38828,0.415481,336.566667,2,112,0.051362,0.5,3,36,0.5,0
+2308,Ktesikles,Κτησικλῆς,,00a Syron Kome,,None,Greek,male,false,1,1,8,0.218909,0.22472,0,2,123,0.000605,0,0,36,0,63
+2323,Laagos,Λάγος,,Palestina,,None,Greek,male,false,1,1,6,0.303764,0.319918,0,2,39,0.009553,0,0,36,0,1
+2324,Labois,Λαβωις,,None,,None,Egyptian,male,false,4,9,6,0.38699,0.413947,814,2,124,0.04759,0.333333,1,36,0.333333,48
+2335,Leontiskos,Λεοντίσκος,,L Alexandreia,,None,Greek,male,false,1,5,1,1,1,0,95,125,0.000497,0,0,61,0,133
+2337,Leontiskos,Λεοντίσκος,,L01 Psophthis,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,134
+2339,Leontiskos,Λεοντίσκος,μαθηματικός,None,,None,Greek,male,false,3,3,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,135
+2342,Leptines,Λεπτίνης,,00a Pharbaithos,1837,Pisides (Asia Minor),Greek,male,false,8,40,7,0.281034,0.29586,817.333333,2,147,0.00945,0.392857,11,62,0.392857,15
+2343,Leptines,Λεπτίνης,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,363
+2345,Leukippos,Λεύκιππος,,None,,None,Greek,male,false,1,1,1,1,1,0,89,126,0.000497,0,0,63,0,121
+2349,Leon,Λέων,,L01 Memphites,,None,Greek,male,false,3,7,6,0.387173,0.414151,1.666667,2,59,0.049687,0.666667,2,36,0.666667,0
+2354,Leonides,Λεωνίδης,,None,,None,Greek,male,false,1,5,1,1,1,0,10,127,0.000497,0,0,64,0,136
+2357,Libanos,Λίβανος,,00 Arsinoites? L Lower Egypt?,,None,Semitic,male,false,1,1,7,0.279492,0.290175,0,2,112,0.002394,0,0,36,0,375
+2359,Limnaios,Λιμναῖος,,00a Philadelpheia?,1121,Knidios (Caria),Greek,male,false,2,6,7,0.279684,0.290952,814,2,128,0.002825,0,0,36,0,22
+2360,Limnaios,Λιμναῖος,,00a Philadelpheia?,352,Aspendios (Pamphylia),Greek,male,false,6,18,6,0.388465,0.41681,814.666667,2,112,0.054529,0.466667,7,36,0.466667,0
+2362,Limnaios,Λιμναῖος,,None,,None,Greek,male,false,2,2,7,0.279301,0.290482,0,2,112,0.004632,1,1,36,1,138
+2365,Logos,Λόγος,,None,,None,Greek,male,false,1,1,6,0.290139,0.301207,0,2,122,0.003933,0,0,36,0,2
+2370,Lykourgos,Λυκοῦργος,,None,,None,Greek,male,false,5,10,6,0.386806,0.413742,0,2,112,0.049458,1,3,36,1,0
+2371,Lykophron,Λυκόφρων,,L01 Memphites,,None,Greek,male,false,8,36,3,0.666667,0.805556,0,31,53,0.00835,1,28,51,1,9
+2377,Lysi....,Λυσι...,,00 Arsinoites? L Lower Egypt?,1750,from 00a Pharbaitos,Greek,male,false,1,5,1,1,1,0,39,129,0.000497,0,0,65,0,84
+2381,Lysimachos,Λυσίμαχος,,None,,None,Greek,male,false,2,3,6,0.303878,0.320532,0,2,39,0.010446,1,1,36,1,1
+2382,Lysimachos,Λυσίμαχος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,3,15,7,0.280069,0.292118,0,2,171,0.00395,1,3,36,1,19
+2384,Lysimachos,Λυσίμαχος,,None,,None,Greek,male,false,1,-1,6,0.286367,0.296237,0,2,130,0.002706,0,0,36,0,364
+2389,Lyson,Λύσων,,00a Kerkesoucha,,None,Greek,male,false,2,2,6,0.285965,0.297935,1.5,2,48,0.005993,0,0,36,0,14
+2391,Moirimos? - Morimos?,Μοίριμος,,None,,None,Greek,male,false,1,5,1,1,1,0,9,131,0.000497,0,0,66,0,137
+2394,Maiandria,Μαιανδρία,,00 Arsinoites? L Lower Egypt?,,None,Greek,female,false,3,8,6,0.38699,0.413436,0,2,132,0.047091,1,1,36,1,32
+2395,Maieus,Μαιευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,3,1,6,0.38699,0.413947,406,2,112,0.047849,0.666667,2,36,0.666667,138
+2396,Maimachos,Μαίμαχος,,00 Arsinoites,,None,Greek,male,false,6,10,6,0.38828,0.416605,824.5,2,133,0.054906,0.266667,4,36,0.266667,8
+2402,Marios,Μάριος,,None,,None,Latin,male,false,1,1,7,0.27978,0.290687,0,2,112,0.002361,0,0,36,0,366
+2403,Marres,Μαρρης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,105,232,0.000497,0,0,123,0,189
+2405,Maron,Μάρων,,00a Philadelpheia,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.048007,1,1,36,1,0
+2406,Maron,Μάρων,,None,,None,Greek,male,false,1,1,6,0.303764,0.319918,0,2,39,0.009553,0,0,36,0,1
+2414,Maieus,Μαιευς,,U22 Aphroditopolites?,,None,Egyptian,male,false,3,1,6,0.386806,0.413333,814,2,112,0.045376,0,0,36,0,355
+2417,Melanippos,Μελάνιππος,,None,,None,Greek,male,false,2,5,6,0.386622,0.413129,0,2,112,0.047521,1,1,36,1,0
+2419,Melas,Μέλας,,Palestina,100,from L00 Alexandreia,Greek,male,false,2,2,6,0.290242,0.301411,15.666667,2,18,0.003979,0,0,36,0,5
+2425,Men...,Μεν...,,None,,None,unknown,male,false,1,5,1,1,1,0,106,201,0.000497,0,0,101,0,173
+2429,Menandros,Μένανδρος,,None,,None,Greek,male,false,2,2,6,0.304901,0.322065,0,2,122,0.013531,1,1,36,1,2
+2433,Menekles,Μενεκλῆς,Hyperetes,Tyros (Phoenicia),,None,Greek,male,false,1,1,7,0.237609,0.247417,0,2,18,0.001766,0,0,36,0,5
+2434,Menekrates,Μενεκράτης,,00a Philadelpheia,,None,Greek,male,false,2,2,6,0.304332,0.321247,0,2,39,0.012317,1,1,36,1,1
+2437,Menelaos,Μενέλαος,,None,,None,Greek,male,false,1,-1,7,0.27978,0.290359,0,2,134,0.002327,0,0,36,0,367
+2438,Menemachos,Μενέμαχος,,None,,None,Greek,male,false,1,5,1,1,1,0,107,135,0.000497,0,0,67,0,139
+2440,Menemachos,Μενέμαχος,,None,,None,Greek,male,false,2,2,6,0.304218,0.321043,0,2,39,0.012697,1,1,36,1,1
+2450,Menes,Μένης,,L Alexandreia,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,323
+2453,Menippos,Μένιππος,,None,,None,Greek,male,false,1,5,9,0.179951,0.183727,0,2,48,0.00055,0,0,36,0,6
+2454,Menippos,Μένιππος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2468,Menon,Μένων,,L Alexandreia?,,None,Greek,male,false,1,5,1,1,1,0,21,136,0.000497,0,0,68,0,70
+2471,Menon,Μένων,,None,,None,Greek,male,false,2,3,5,0.399706,0.424663,0,2,112,0.054383,1,1,36,1,0
+2477,Metchopsis,Μετχωψις,,00 Arsinoites? L Lower Egypt?,462,L18 Boubastites?,Egyptian,male,false,2,6,6,0.303991,0.320736,814,2,39,0.010063,0,0,36,0,254
+2478,Medeios,Μήδειος,,L Alexandreia,1498,Olynthios (Macedonia),Greek,male,false,1,1,7,0.223594,0.229337,0,2,39,0.0007,0,0,36,0,12
+2479,Mestris,Μηστρίς,,None,,None,Greek,female,false,2,6,7,0.280744,0.291852,1626,2,48,0.002837,0,0,36,0,6
+2482,Menodoros,Μηνόδωρος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,368
+2485,Menodoros,Μηνόδωρος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,305
+2486,Menodoros,Μηνόδωρος,,None,,None,Greek,male,false,2,3,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2489,Metrodoros,Μητρόδωρος,,00a Philadelpheia,,None,Greek,male,false,2,2,6,0.386806,0.413333,0,2,59,0.047322,1,1,36,1,0
+2490,Metrodoros,Μητρόδωρος,,L Alexandreia,,None,Greek,male,false,7,17,5,0.401874,0.428344,1995.736569,2,39,0.058859,0.2,3,36,0.2,1
+2503,Minchis,Μεγχης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,108,202,0.000497,0,0,102,0,174
+2505,Midas,Μίδας,,None,,None,Greek,male,false,1,1,8,0.218499,0.224208,0,2,132,0.000599,0,0,36,0,32
+2511,Mikion,Μικίων,,None,,None,Greek,male,false,1,1,7,0.281228,0.292936,0,2,122,0.002843,0,0,36,0,7
+2519,Molossos,Μολοσσός,,None,,None,Greek,male,false,7,12,5,0.402867,0.429775,888.613553,2,122,0.067443,0.380952,8,36,0.380952,2
+2521,Mnesitheos,Μνησίθεος,,00a Philadelpheia,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,370
+2522,Mnesistratos,Μνησίστρατος,,None,,None,Greek,male,false,1,2,7,0.233391,0.241221,0,2,220,0.001003,0,0,36,0,4
+2529,Moschos,Μόσχος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,371
+2530,Moschos,Μόσχος,,L Alexandreia,,None,Greek,male,false,3,4,6,0.387173,0.414151,1627,2,112,0.045927,0,0,36,0,49
+2533,Motes,Μοτης,,Caria (Asia Minor),,None,unknown,male,false,1,1,6,0.303764,0.319918,0,2,39,0.009553,0,0,36,0,1
+2539,Mousaios,Μουσαῖος,,None,,None,Greek,male,false,1,1,6,0.282007,0.292945,0,2,122,0.002707,0,0,36,0,7
+2541,Myrikon,Μυρικῶν,,None,,None,Greek,male,false,8,36,6,0.389207,0.418344,2827.833333,2,147,0.052195,0.428571,12,62,0.428571,15
+2544,Mys,Μῦς,,L01 Memphites,,None,Greek,male,false,6,19,6,0.387542,0.414969,1627,2,112,0.048329,0.166667,1,36,0.166667,0
+2546,Mys,Μῦς,,None,,None,Greek,male,false,1,1,7,0.279397,0.290073,0,2,112,0.002362,0,0,36,0,21
+2553,Naktouris,Νακτουρις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,109,137,0.000497,0,0,69,0,279
+2554,Natinas,Νατινας,,None,,None,Semitic?,male,false,1,1,7,0.279973,0.290748,0,2,112,0.002401,0,0,36,0,40
+2556,Nebonychos,Νεβωνυχος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,110,138,0.000497,0,0,137,0,140
+2557,Naomsesis,Ναομσησις,,None,1049,L01 Kerkites,Egyptian,male,false,2,10,1,1,1,0,111,143,0.001103,1,1,171,1,50
+2558,Neesis,Νεησις,,00a Philadelpheia; U20 Herakleous Polis,,None,Egyptian,male,false,3,4,6,0.388465,0.415174,0,2,112,0.047674,1,1,36,1,7
+2559,Naomsesis,Ναομσησις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,112,179,0.000497,0,0,84,0,159
+2562,Nestos,Νέστος,,00a Philadelpheia,,None,Greek,male,false,2,2,6,0.387357,0.413947,0,2,122,0.047537,1,1,36,1,7
+2563,Nechtpheroys,Νεχτφερωυς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,113,139,0.000497,0,0,148,0,141
+2564,Nephor...,Νεφορ...,,None,,None,Egyptian,male,false,1,5,1,1,1,0,114,140,0.000497,0,0,70,0,142
+2565,Nephorites,Νεφοριτης,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,4,16,7,0.280261,0.292936,5,2,171,0.006072,0.5,3,36,0.5,19
+2568,Nechtenibis?,Νεχθενιβις,,None,1842,from L01 Pitos,Egyptian,male,false,1,5,1,1,1,0,115,141,0.000497,0,0,71,0,285
+2570,Nechtembes,Νεχθεμβης,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,-1,7,0.279014,0.28946,0,2,142,0.002159,0,0,36,0,372
+2571,Nechtminis,Νεχτμινις,,00a Philadelpheia?,281,Arabs,Egyptian,male,false,2,7,6,0.386806,0.413333,814,2,203,0.045376,0,0,36,0,175
+2575,Nechtenibis,Νεχθενιβις,,None,,None,Egyptian,male,false,2,10,1,1,1,0,111,143,0.001103,1,1,171,1,50
+2576,Nechtenibis,Νεχθενιβις,,00a Philadelpheia,2103,00a Sebennytes,Egyptian,male,false,3,11,6,0.386806,0.413742,0,2,78,0.049458,1,3,36,1,44
+2582,Nechtosiris,Νεχτοσιρις,,00a Philadelpheia?,236,from U22 Aphroditopolites,Egyptian,male,false,3,7,6,0.387542,0.41456,1216.033333,2,171,0.046151,0,0,36,0,19
+2583,Nechtosiris,Νεχτοσιρις,,00a Philadelpheia?,,None,Egyptian,male,false,2,3,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2585,Nechtoys,Νεχθωυς,,00a Philadelpheia,,None,Egyptian,male,false,1,5,1,1,1,0,116,213,0.000497,0,0,111,0,180
+2590,Neon,Νέων,,Kalynda (Asia Minor),,None,Greek,male,false,4,10,7,0.281714,0.294858,816.5,2,144,0.00819,0.166667,1,36,0.166667,51
+2594,Neon,Νέων,,L Alexandreia,,None,Greek,male,false,2,6,6,0.386806,0.413333,814,2,145,0.045376,0,0,36,0,301
+2595,Neon,Νέων,,None,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2603,Nikades,Νικάδης,,00a Philadelpheia,,None,Greek,male,false,1,5,1,1,1,0,25,146,0.000497,0,0,72,0,143
+2605,Nikades,Νικάδης,,Palestina,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047154,1,1,36,1,0
+2610,Nikaios,Νίκαιος,,None,,None,Greek,male,false,3,4,6,0.386622,0.413129,0,2,112,0.047469,1,1,36,1,0
+2615,Nikandros,Νίκανδρος,,00a Pharbaithos,,None,Greek,male,false,8,36,6,0.389207,0.418344,2827.833333,2,147,0.052195,0.428571,12,62,0.428571,15
+2618,Nikandros,Νίκανδρος,,L Alexandreia?,,None,Greek,male,false,2,7,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2625,Nikandros,Νίκανδρος,,None,,None,Greek,male,false,1,1,7,0.27978,0.290687,0,2,112,0.002361,0,0,36,0,377
+2627,Nikanor,Νικάνωρ,,Palestina,1121,Knidios (Caria),Greek,male,false,4,17,6,0.389393,0.416564,1828.027916,2,39,0.048978,0.166667,1,36,0.166667,1
+2628,Nikanor,Νικάνωρ,,None,,None,Greek,male,false,1,5,7,0.27911,0.289664,0,2,83,0.00227,0,0,36,0,35
+2629,Nikanor,Νικάνωρ,,L Alexandreia,,None,Greek,male,false,2,6,6,0.386806,0.413333,814,2,148,0.045376,0,0,36,0,91
+2634,Nikanor,Νικάνωρ,,None,,None,Greek,male,false,2,2,7,0.280454,0.29128,0,2,112,0.002602,0,0,36,0,432
+2636,Nikanor,Νικάνωρ,,None,,None,Greek,male,false,1,5,7,0.279205,0.289869,0,2,149,0.002357,0,0,36,0,26
+2637,Nikanor,Νικάνωρ,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,-1,7,0.279205,0.289766,0,2,150,0.002209,0,0,36,0,373
+2640,Nikanor,Νικάνωρ,,Palestina,,None,Greek,male,false,2,0,6,0.28677,0.296687,0,2,151,0.00269,0,0,36,0,374
+2641,Nikanor,Νικάνωρ,,L02 Letopolites,,None,Greek,male,false,1,1,6,0.303764,0.319918,0,2,39,0.009553,0,0,36,0,1
+2643,Nikanor,Νικάνωρ,,L01 Memphites,,None,Greek,male,false,5,5,6,0.387726,0.415174,816.5,2,112,0.050844,0.333333,2,36,0.333333,0
+2644,Nikanor,Νικάνωρ,,None,,None,Greek,male,false,3,-1,8,0.21944,0.226171,2,2,152,0.00121,0,0,36,0,376
+2655,Nikarchos,Νίκαρχος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,2,3,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,303
+2659,Nikeratos,Νικήρατος,,00a Philadelpheia,,None,Greek,male,false,3,11,6,0.291905,0.304233,814,2,220,0.004944,0,0,36,0,4
+2665,Nikias,Νικίας,,00 Arsinoites? L Lower Egypt?,483,from Caria (Asia Minor)?,Greek,male,false,3,6,6,0.387173,0.414151,1627,2,153,0.045927,0,0,36,0,144
+2668,Nikias,Νικίας,,00a Philadelpheia,,None,Greek,male,false,1,1,6,0.291696,0.303415,0,2,220,0.004441,0,0,36,0,4
+2669,Nikias,Νικίας,,00a Philadelpheia,,None,Greek,male,false,2,2,6,0.283084,0.295603,0,2,122,0.00555,1,1,36,1,7
+2670,Nikias,Νικίας,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,2,3,6,0.303878,0.320532,0,2,39,0.010446,1,1,36,1,1
+2672,Nikias,Νικίας,,00a Philadelpheia,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,411
+2674,Nikias,Νικίας,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,414
+2684,Nikolaos,Νικόλαος,,None,,None,Greek,male,false,2,3,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2686,Nikolaos,Νικόλαος,,None,,None,Greek,male,false,2,3,1,1,1,0,117,154,0.001103,1,1,160,1,56
+2687,Nikolaos,Νικόλαος,,None,,None,Greek,male,false,2,6,7,0.279973,0.291505,0,2,155,0.003147,1,1,36,1,13
+2689,Nikomachos,Νικόμαχος,,Palestina,,None,Greek,male,false,2,2,5,0.399706,0.424663,0,2,39,0.054383,1,1,36,1,1
+2692,Nikon,Νίκων,,L01 Memphites,,None,Greek,male,false,10,27,5,0.401083,0.428548,395.064664,2,112,0.069203,0.392857,11,36,0.392857,0
+2699,Nikon,Νίκων,,00a Philadelpheia,,None,Greek,male,false,1,1,7,0.279014,0.28946,0,2,156,0.002159,0,0,36,0,76
+2704,Nothippos,Νόθιππος,,None,,None,Greek,male,false,1,-1,7,0.279876,0.290993,0,2,157,0.002617,0,0,36,0,378
+2707,Noumenios,Νουμήνιος,,L01 Simyra,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,379
+2708,Noumenios,Νουμήνιος,,00a Philadelpheia,,None,Greek,male,false,1,1,7,0.27978,0.290687,0,2,112,0.002361,0,0,36,0,314
+2710,Noumenios,Νουμήνιος,,L01 Akanthon Polis,,None,Greek,male,false,2,2,6,0.386806,0.413333,0,2,112,0.047194,1,1,36,1,253
+2712,Noumenios,Νουμήνιος,,None,,None,Greek,male,false,3,3,5,0.399706,0.424663,0,2,39,0.054383,1,1,36,1,1
+2715,Xanthippos,Ξάνθιππος,,L Alexandreia,,None,Greek,male,false,6,20,6,0.305358,0.324213,266.2,2,39,0.014982,0.4,4,36,0.4,12
+2718,Xenophon,Ξενοφῶν,,None,,None,Greek,male,false,1,1,7,0.281617,0.29312,0,2,48,0.002807,0,0,36,0,6
+2721,Xenon,Ξένων,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,1,7,0.279876,0.290891,0,2,112,0.002532,0,0,36,0,13
+2723,Xenon,Ξένων,,None,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047469,1,1,36,1,0
+2793,Oaphrous,Ὀαφρης,,None,,None,Egyptian,female,false,2,4,7,0.279397,0.290441,814,2,158,0.002662,0,0,36,0,145
+2795,Okaimos - Hokaimos,Ὀκαιμος,,Palestina?,,None,unknown,male,false,3,15,6,0.304559,0.321963,118.94376,2,39,0.011794,0.666667,2,36,0.666667,1
+2798,Onesimos,Ὀνήσιμος,enslaved,L Alexandreia?,,None,Greek,male,false,3,4,6,0.38699,0.413947,403.157143,2,112,0.04798,0.666667,2,36,0.666667,0
+2800,Onnophris,Ὀννωφρις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,34,159,0.000497,0,0,73,0,146
+2802,Onnophris,Ὀννωφρις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,2,10,1,1,1,0,118,169,0.001103,1,1,77,1,52
+2803,Onnophris,Ὀννωφρις,,00a Philadelpheia,,None,Egyptian,male,false,1,5,1,1,1,0,119,190,0.000497,0,0,92,0,147
+2805,Onnophris,Ὀννωφρις,,00a Philadelpheia?,2272,L01 Sykroites,Egyptian,male,false,1,5,1,1,1,0,120,160,0.000497,0,0,74,0,148
+2806,Onnophris,Ὀννωφρις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,121,204,0.000497,0,0,103,0,176
+2807,Onnophris,Ὀννωφρις,,00a Philadelpheia?,,None,Egyptian,male,false,4,10,6,0.387357,0.414765,1627,2,112,0.048147,0.166667,1,36,0.166667,29
+2813,Onnophris,Ὀννωφρις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,3,8,6,0.386622,0.413129,0,2,59,0.047165,1,1,36,1,0
+2821,Orilaos,Ὀρίλαος,,None,,None,Greek,male,false,1,1,1,1,1,0,122,161,0.000497,0,0,75,0,240
+2828,Oryas,Ὀρύας,,Palestina?,,None,Greek,male,false,1,1,8,0.218733,0.224679,0,2,112,0.000709,0,0,36,0,62
+2829,Orpheus,Ὀρφεύς,,None,,None,Greek,male,false,2,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,380
+2831,Otenaibis,Ὀτεναιβις,,00a Philadelpheia,,None,Egyptian,male,false,2,6,6,0.386806,0.413333,814,2,162,0.045376,0,0,36,0,123
+2832,Ot.....t.. - Hot.....t..,Ὀτ...,,None,,None,Egyptian?,male,false,1,5,1,1,1,0,123,163,0.000497,0,0,76,0,149
+2834,Otehyris,Ὀτευρις,,None,,None,Egyptian,male,false,1,5,7,0.279014,0.28946,0,2,164,0.002159,0,0,36,0,150
+2835,Otehyris,Ὀτευρις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,124,165,0.000497,0,0,152,0,151
+2836,Otehyris,Ὀτευρις,,00a Philadelpheia?,,None,Egyptian,male,false,1,5,8,0.184473,0.188668,0,2,166,0.000614,0,0,36,0,3
+2840,P...osos,Π...ωσος,,00a Philadelpheia?,1344,L01 Memphites,unknown,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,382
+2841,Pa...,Πα...,,None,,None,Egyptian,male,false,1,5,1,1,1,0,125,205,0.000497,0,0,104,0,152
+2842,Pa.....,...,,00a Philadelpheia,,None,unknown,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,424
+2847,Paapis,Πααπις,,00a Philadelpheia,474,from L01 Bouto,Egyptian,male,false,1,5,1,1,1,0,126,167,0.000497,0,0,155,0,207
+2848,Paapis,Πααπις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,127,168,0.000497,0,0,175,0,153
+2849,Paapis,Πααπις,,None,,None,Egyptian,male,false,2,10,1,1,1,0,118,169,0.001103,1,1,77,1,52
+2854,Paapis,Πααπις,,None,,None,Egyptian,male,false,2,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,383
+2857,Pagates,Παγατης,,None,,None,Egyptian,male,false,1,5,7,0.279014,0.28946,0,2,170,0.002159,0,0,36,0,154
+2859,Pankris,Πάνκρις,,Halikarnassos (Asia Minor),,None,Greek,male,false,3,4,6,0.304104,0.32135,404.3,2,39,0.011028,0.333333,1,36,0.333333,20
+2861,Paesis,Παησις,,00a Hiera Nesos?,,None,Egyptian,male,false,6,19,6,0.388095,0.416401,2028.966667,2,171,0.05206,0.333333,5,36,0.333333,19
+2862,Pathes,Παθης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,128,172,0.000497,0,0,78,0,155
+2865,Patiophis,Πατιωφις,,None,,None,Egyptian,male,false,2,3,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2866,Patymis,Πατυμις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,33,173,0.000497,0,0,79,0,80
+2867,Patos,Πατως,,None,,None,Egyptian,male,false,1,5,7,0.226012,0.232036,0,2,220,0.000682,0,0,36,0,4
+2868,Pathoys,Πατως,,00a Philadelpheia,,None,Egyptian,male,false,3,7,6,0.291905,0.304233,814,2,220,0.004944,0,0,36,0,4
+2869,Patos,Πατως,,None,,None,Egyptian,male,false,1,5,1,1,1,0,41,174,0.000497,0,0,80,0,156
+2872,Paies,Παιης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,129,206,0.000497,0,0,105,0,177
+2875,Pais,Παις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,15,175,0.000497,0,0,81,0,157
+2877,Pais,Παις,,"00a Philadelpheia, near",2480,L01 Troites,Egyptian,male,false,2,10,1,1,1,0,130,176,0.001103,1,1,108,1,53
+2878,Pais,Παις,,None,1049,L01 Kerkites,Egyptian,male,false,1,5,1,1,1,0,79,177,0.000497,0,0,82,0,112
+2879,Pais,Παις,,00a Philadelpheia?,,L01 Akanthopolites,Egyptian,male,false,1,5,1,1,1,0,80,178,0.000497,0,0,83,0,158
+2880,Pais,Παις,,00a Philadelpheia?,,None,Egyptian,male,false,1,5,1,1,1,0,112,179,0.000497,0,0,84,0,159
+2881,Pais,Παις,,None,,L01 Akanthopolites,Egyptian,male,false,1,5,1,1,1,0,131,214,0.000497,0,0,112,0,181
+2882,Pais,Παις,,None,,None,Egyptian,male,false,1,5,8,0.184389,0.188361,0,2,166,0.000562,0,0,36,0,3
+2883,Pais,Παις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,103,180,0.000497,0,0,85,0,160
+2885,Pais,Παις,,None,,None,Egyptian,male,false,1,5,7,0.279205,0.289766,0,2,223,0.002209,0,0,36,0,54
+2886,Pais,Παις,,None,,None,Egyptian,male,false,1,5,8,0.218557,0.22427,0,2,24,0.000598,0,0,36,0,31
+2887,Pais,Παις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,132,181,0.000497,0,0,86,0,161
+2888,Pais,Παις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,133,182,0.000497,0,0,182,0,236
+2889,Pais,Παις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,134,183,0.000497,0,0,87,0,162
+2890,Pais,Παις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,135,184,0.000497,0,0,88,0,163
+2892,Pais,Παις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,136,185,0.000497,0,0,89,0,286
+2895,Pais,Παις,,00a Philadelpheia?,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,384
+2897,Pais,Παις,carpet-weaver,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,2,0,6,0.386806,0.413333,814,2,112,0.045376,0,0,36,0,385
+2900,Pais,Παις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,3,4,6,0.386806,0.413333,814,2,112,0.045376,0,0,36,0,199
+2907,Pakebkis,Πακηβκις,,00 Arsinoites? L Lower Egypt?,1344,L01 Memphites,Egyptian,male,false,1,5,1,1,1,0,137,186,0.000497,0,0,176,0,164
+2908,Pakon,Πακων,,None,,None,Greek,male,false,1,5,7,0.279588,0.29038,0,2,112,0.002503,0,0,36,0,0
+2909,Palamounis,Παλαμουνις,,None,,None,Egyptian,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,184
+2911,Palous,Παλους,,None,,None,Egyptian,male,false,2,2,6,0.386806,0.413333,0,2,112,0.047088,1,1,36,1,0
+2913,Pameus,Παμευς,,None,,None,Egyptian,male,false,1,5,2,0.666667,0.75,0,138,187,0.000547,0,0,90,0,57
+2914,Pamenis,Παμηνις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,139,188,0.000497,0,0,91,0,248
+2917,Pames,Παμης,,L01 Memphites; U20 Herakleopolites,,None,Egyptian,male,false,3,-4,7,0.283577,0.296085,4.583333,2,189,0.006379,0.666667,2,36,0.666667,387
+2919,Pammenes,Παμμένης,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,1,2,0.666667,0.75,0,138,187,0.000547,0,0,90,0,57
+2921,Pamounis,Παμουνις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,119,190,0.000497,0,0,92,0,147
+2922,Pamounis,Παμουνις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,140,193,0.000497,0,0,94,0,166
+2927,Panakestor,Πανακέστωρ,,00a Philadelpheia; L01 Memphites,991,Kalyndeus (Caria),Greek,male,false,38,126,5,0.411616,0.445317,15358.36141,2,220,0.0927,0.06,18,36,0.06,4
+2928,Panakestor,Πανακέστωρ,,Caria (Asia Minor),,None,Greek,male,false,2,2,6,0.386806,0.413333,814,2,112,0.045376,0,0,36,0,217
+2932,Phanesis,Φανησις,,None,327,00d Krokodilopolites,Egyptian,male,false,4,7,6,0.387173,0.414151,1627,2,191,0.045927,0,0,36,0,225
+2933,Phanesis,Φανησις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,141,227,0.000497,0,0,118,0,165
+2935,Phanesis,Φανησις,,00a Philadelpheia,,None,Egyptian,male,false,3,7,6,0.387542,0.414458,2025.333333,2,112,0.046086,0,0,36,0,0
+2936,Phanesis,Φανησις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,388
+2940,Panenteris,Πανεντηρις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,104,192,0.000497,0,0,93,0,132
+2941,Panoupis,Πανουπις,,00a Philadelpheia,,L01 Akanthopolites,Egyptian,male,false,1,5,1,1,1,0,140,193,0.000497,0,0,94,0,166
+2942,Panoupis,Πανουπις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,142,207,0.000497,0,0,106,0,178
+2945,Panos,Πανως,,None,,None,unknown,male,false,1,5,1,1,1,0,143,194,0.000497,0,0,149,0,167
+2947,Paous,Παους,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,13,195,0.000497,0,0,95,0,168
+2948,Paous,Παους,,None,,None,Egyptian,male,false,1,5,7,0.226012,0.232036,0,2,220,0.000682,0,0,36,0,4
+2949,Paous,Παους,,None,,None,Egyptian,male,false,1,5,1,1,1,0,144,196,0.000497,0,0,96,0,265
+2950,Papois,Παπωις,,None,474,from L01 Bouto,Egyptian,male,false,1,5,1,1,1,0,145,226,0.000497,0,0,117,0,169
+2954,Paramonos,Παράμονος,,L Lower Egypt,,None,Greek,male,false,5,10,6,0.38828,0.415481,1626,2,112,0.049143,0.333333,2,36,0.333333,0
+2955,Paramonos,Παράμονος,,L01 Memphites,,None,Greek,male,false,4,11,5,0.403865,0.428548,0,2,39,0.058824,1,3,36,1,1
+2957,Parates,Παρατης,,None,474,from L01 Bouto,Egyptian,male,false,1,5,1,1,1,0,146,239,0.000497,0,0,128,0,193
+2960,Paris,Παρις,,00 Arsinoites? L Lower Egypt?,2722,from U19 Oxyrynchites - Aigyptios,Egyptian,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,0
+2961,Paris,Παρις,,None,,None,Egyptian,male,false,1,3,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+2968,Parytes,Παρυτης,,None,,None,Egyptian,male,false,1,5,7,0.279684,0.290441,0,2,91,0.002423,0,0,36,0,16
+2970,Pasikles,Πασικλῆς,,Palestina,,None,Greek,male,false,8,8,5,0.389579,0.416912,293.404329,2,18,0.053105,0.4,4,36,0.4,5
+2972,Pasis,Πασις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,18,197,0.000497,0,0,97,0,68
+2973,Pasis,Πασις,,None,1049,L01 Kerkites,Egyptian,male,false,1,5,1,1,1,0,75,198,0.000497,0,0,98,0,171
+2974,Pasis,Πασις,,00a Philadelpheia,474,from L01 Bouto,Egyptian,male,false,1,5,1,1,1,0,92,199,0.000497,0,0,99,0,125
+2975,Pasis,Πασις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,94,200,0.000497,0,0,100,0,172
+2976,Pasis,Πασις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,106,201,0.000497,0,0,101,0,173
+2977,Pasis,Πασις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,108,202,0.000497,0,0,102,0,174
+2978,Pasis,Πασις,,None,,None,Egyptian,male,false,1,5,7,0.279014,0.28946,0,2,203,0.002159,0,0,36,0,175
+2979,Pasis,Πασις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,121,204,0.000497,0,0,103,0,176
+2980,Pasis,Πασις,,None,1992,from L01 Psoaphres,Egyptian,male,false,1,5,1,1,1,0,125,205,0.000497,0,0,104,0,152
+2981,Pasis,Πασις,,00a Philadelpheia?,,None,Egyptian,male,false,1,5,1,1,1,0,129,206,0.000497,0,0,105,0,177
+2983,Pasis,Πασις,,00a Philadelpheia,,None,Egyptian,male,false,1,5,1,1,1,0,142,207,0.000497,0,0,106,0,178
+2984,Pasis,Πασις,,00a Philadelpheia,1674,from L01 Pentaso,Egyptian,male,false,3,17,6,0.291905,0.304233,814,2,220,0.004944,0,0,36,0,4
+2986,Pasis,Πασις,,None,,None,Egyptian,male,false,2,10,2,0.75,0.833333,0,147,215,0.001155,1,1,190,1,30
+2987,Pasis,Πασις,,00a Philadelpheia,,None,Egyptian,male,false,1,5,1,1,1,0,148,216,0.000497,0,0,113,0,182
+2989,Pasis,Πασις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,149,229,0.000497,0,0,120,0,187
+2993,Pasis,Πασις,,00a Philadelpheia,,None,Egyptian,male,false,1,5,1,1,1,0,150,208,0.000497,0,0,172,0,222
+2994,Pasis,Πασις,,00a Philadelpheia,1245,L02 Letopolites,Egyptian,male,false,2,6,6,0.386806,0.413333,814,2,209,0.045376,0,0,36,0,223
+2995,Pasis,Πασις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,151,210,0.000497,0,0,107,0,249
+2996,Pasis,Πασις,,00a Philadelpheia?,2480,L01 Troites,Egyptian,male,false,2,10,1,1,1,0,130,176,0.001103,1,1,108,1,53
+2997,Pasis,Πασις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,152,211,0.000497,0,0,109,0,179
+2998,Pasis,Πασις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,153,212,0.000497,0,0,110,0,273
+3002,Pasis,Πασις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,116,213,0.000497,0,0,111,0,180
+3003,Pasis,Πασις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,131,214,0.000497,0,0,112,0,181
+3004,Pasis,Πασις,,None,,None,Egyptian,male,false,2,10,2,0.75,0.833333,0,147,215,0.001155,1,1,190,1,30
+3005,Pasis,Πασις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,148,216,0.000497,0,0,113,0,182
+3008,Pasis,Πασις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,154,217,0.000497,0,0,114,0,235
+3009,Pasis,Πασις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,155,218,0.000497,0,0,115,0,183
+3012,Pasis,Πασις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,156,219,0.000497,0,0,116,0,266
+3016,Pasis,Πασις,,00a Philadelpheia,,None,Egyptian,male,false,8,8,6,0.3907,0.4191,33.818182,2,166,0.065163,0.285714,8,36,0.285714,3
+3017,Pasis,Πασις,,00a Philadelpheia,936,Ioudaios,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,389
+3022,Pasis,Πασις,,None,,None,Egyptian,male,false,3,3,6,0.387357,0.414356,3,2,133,0.05004,0.666667,2,36,0.666667,8
+3024,Pasis,Πασις,,None,,None,Egyptian,male,false,2,3,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,184
+3034,Paschinis,Πασχινις,,None,,None,Egyptian,male,false,1,5,7,0.226012,0.232036,0,2,220,0.000682,0,0,36,0,4
+3038,Pasos,Πασως,,None,,None,Egyptian,male,false,1,5,8,0.184473,0.188668,0,2,166,0.000614,0,0,36,0,3
+3041,Pat....,Πατ...,,None,,None,unknown,male,false,1,5,1,1,1,0,157,221,0.000497,0,0,153,0,205
+3044,Pates,Πατης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,158,222,0.000497,0,0,134,0,185
+3045,Pates,Πατης,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,399
+3047,Pates,Πατης,,00a Philadelpheia,865,L01 Hypselokomites,Egyptian,male,false,3,7,6,0.387173,0.414151,1627,2,223,0.045927,0,0,36,0,54
+3049,Pates,Πατης,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,2,4,7,0.279205,0.290278,0.5,2,224,0.004325,0,0,36,0,228
+3053,Pates,Πατης,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,1,7,0.279205,0.289766,0,2,112,0.002264,0,0,36,0,390
+3055,Pates,Πατης,,None,,None,Egyptian,male,false,1,1,7,0.279876,0.290891,0,2,48,0.002581,0,0,36,0,14
+3056,Pates,Πατης,,None,,None,Egyptian,male,false,1,1,7,0.281617,0.29312,0,2,48,0.002807,0,0,36,0,6
+3059,Patrokles,Πατροκλῆς,,None,,None,Greek,male,false,1,5,1,1,1,0,159,225,0.000497,0,0,164,0,215
+3062,Patrokles,Πατροκλῆς,,None,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,122,0.047408,1,1,36,1,2
+3063,Patroklos,Πάτροκλος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,398
+3064,Patron,Πάτρων,,None,,None,Greek,male,false,4,3,6,0.306737,0.325358,26.016667,2,39,0.016379,0.5,3,36,0.5,1
+3066,Patymis,Πατυμις,,00a Philadelpheia,474,from L01 Bouto,Egyptian,male,false,1,5,1,1,1,0,145,226,0.000497,0,0,117,0,169
+3067,Patymis,Πατυμις,,None,,None,Egyptian,male,false,2,1,6,0.386806,0.413333,406.5,2,112,0.045474,0,0,36,0,0
+3068,Paues,Παυης,,00d Krokodilon Polis?,,None,Egyptian,male,false,1,5,1,1,1,0,141,227,0.000497,0,0,118,0,165
+3073,Pahyris,Παυρις,,00a Philadelpheia,1674,from L01 Pentaso,Egyptian,male,false,1,5,1,1,1,0,160,243,0.000497,0,0,132,0,186
+3074,Pahyris,Παυρις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,161,228,0.000497,0,0,119,0,233
+3077,Pausanias,Παυσανίας,,None,,None,Greek,male,false,1,2,7,0.280938,0.291545,0,2,55,0.002375,0,0,36,0,10
+3080,Pausis,Ἐπιγένης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,149,229,0.000497,0,0,120,0,187
+3081,Paphounis,Παφουνις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,36,230,0.000497,0,0,121,0,188
+3084,Paches,Παχης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,162,231,0.000497,0,0,122,0,267
+3087,Pachoiris,Παχοιρις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,105,232,0.000497,0,0,123,0,189
+3090,Pachoumis,Παχουμις,,00a Philadelpheia?,,None,Egyptian,male,false,1,5,1,1,1,0,102,233,0.000497,0,0,124,0,131
+3093,Paos,Παως,,None,,None,Egyptian,male,false,1,5,1,1,1,0,163,238,0.000497,0,0,127,0,190
+3094,Paos,Παως,,None,,None,Egyptian,male,false,1,5,7,0.226012,0.232036,0,2,220,0.000682,0,0,36,0,4
+3096,Paos,Παως,,None,1049,L01 Kerkites,Egyptian,male,false,1,5,1,1,1,0,164,234,0.000497,0,0,125,0,191
+3098,Paosis,Παωσις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,5,6,6,0.387173,0.414151,310.430159,2,39,0.048248,0.333333,1,36,0.333333,192
+3099,Pbekis,Πβηκις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,165,235,0.000497,0,0,170,0,220
+3101,Peisikles,Πεισικλῆς,,00a Philadelpheia?,,None,Greek,male,false,2,7,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+3102,Peisikles,Πεισικλῆς,,L Alexandreia,,None,Greek,male,false,5,6,6,0.387542,0.414969,383.683333,2,112,0.050133,0.333333,2,36,0.333333,0
+3106,Peisistratos,Πεισίστρατος,,Palestina,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,391
+3109,Pekysis,Πεκυσις,,None,,None,Egyptian,male,false,2,4,6,0.386806,0.413333,0,2,112,0.047201,1,1,36,1,0
+3111,Pelois,Πελωις,,00a Philadelpheia,1674,from L01 Pentaso,Egyptian,male,false,1,5,1,1,1,0,76,237,0.000497,0,0,126,0,110
+3112,Pelois,Πελωις,,00a Philadelpheia,1674,from L01 Pentaso,Egyptian,male,false,1,5,1,1,1,0,163,238,0.000497,0,0,127,0,190
+3113,Pelois,Πελωις,,00a Philadelpheia,1992,from L01 Psoaphres,Egyptian,male,false,3,11,6,0.291905,0.304233,814,2,220,0.004944,0,0,36,0,4
+3115,Pemenas,Πεμενας,,None,,None,Egyptian,male,false,6,8,6,0.387911,0.415787,817.666667,2,112,0.05331,0.4,4,36,0.4,0
+3116,Pemenas,Πεμενας,,None,,None,Egyptian,male,false,1,5,1,1,1,0,146,239,0.000497,0,0,128,0,193
+3120,Pemsais,Πεμσαις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,28,240,0.000497,0,0,129,0,194
+3126,Perdikkas,Περδίκκας,,None,,None,Greek,male,false,4,4,6,0.38699,0.413947,344.545238,2,112,0.048333,0.666667,2,36,0.666667,4
+3127,Perigenes,Περιγένης,,Halikarnassos (Asia Minor),,None,Greek,male,false,2,2,6,0.287681,0.298753,0,2,39,0.003826,1,1,36,1,12
+3138,Petehar...,Πετεαρ...,,None,,None,Egyptian,male,false,1,5,1,1,1,0,166,241,0.000497,0,0,130,0,292
+3140,Peteharmotnis,Πετεαρμωτνις,,None,2303,from L01 Temnaubis,Egyptian,male,false,2,6,7,0.279588,0.290748,814,2,24,0.002713,0,0,36,0,31
+3142,Peteharmotnis,Πετεαρμωτνις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,69,242,0.000497,0,0,131,0,195
+3144,Peteharmotnis,Πετεαρμωτνις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,160,243,0.000497,0,0,132,0,186
+3146,Peteharmotnis,Πετεαρμωτνις,grain-sifter,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,3,4,6,0.386806,0.413333,0,2,112,0.047088,1,1,36,1,48
+3149,Peteharmotnis,Πετεαρμωτνις,,00a Philadelpheia,,None,Egyptian,male,false,2,2,5,0.399706,0.424663,0,2,39,0.054383,1,1,36,1,1
+3154,Petemenophris,Πετεμενωφρις,,None,,None,Egyptian,male,false,1,5,7,0.279397,0.28993,0,2,104,0.002212,0,0,36,0,27
+3155,Peteminis,Πετεμινις,,None,,None,Egyptian,male,false,1,5,7,0.226012,0.232036,0,2,220,0.000682,0,0,36,0,4
+3156,Peteminis,Πετεμινις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,167,244,0.000497,0,0,133,0,196
+3160,Peteamounis,Πετεαμουνις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,1,7,0.279397,0.290073,0,2,112,0.00226,0,0,36,0,393
+3161,Peteanoupis,Πετανουβις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,158,222,0.000497,0,0,134,0,185
+3164,Petenouris,Πετενουρις,,00a Philadelpheia,2103,00a Sebennytes,Egyptian,male,false,3,11,6,0.386806,0.413742,0,2,78,0.049458,1,3,36,1,44
+3165,Petenouris,Πετενουρις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,2,3,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+3167,Petesachmis,Πετεσαχμις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,168,283,0.000497,0,0,135,0,197
+3173,Petesouchos,Πετεσουχος,,None,,None,Egyptian,male,false,1,2,1,1,1,0,11,5,0.000497,0,0,136,0,198
+3176,Petechonsis,Πετεχωνσις,,00a Philadelpheia?,,None,Egyptian,male,false,1,5,1,1,1,0,110,138,0.000497,0,0,137,0,140
+3181,Petechonsis,Πετεχωνσις,,None,,None,Egyptian,male,false,1,1,7,0.279014,0.28946,0,2,112,0.002159,0,0,36,0,199
+3183,Peteesis,Πετεησις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,16,10,0.000497,0,0,138,0,200
+3184,Peteesis,Πετεησις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,43,32,0.000497,0,0,139,0,201
+3185,Peteesis,Πετεησις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,70,70,0.000497,0,0,140,0,202
+3187,Peteesis,Πετεησις,,00a Philadelpheia,,None,Egyptian,male,false,1,5,1,1,1,0,169,270,0.000497,0,0,141,0,203
+3188,Peteesis,Πετεησις,,None,,None,Egyptian,male,false,2,10,1,1,1,0,170,271,0.001103,1,1,147,1,55
+3189,Peteesis,Πετεησις,,None,,None,Egyptian,male,false,2,10,1,1,1,0,8,3,0.001103,1,1,1,1,34
+3191,Peteesis,Πετεησις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,171,245,0.000497,0,0,145,0,204
+3192,Peteesis,Πετεησις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,172,262,0.000497,0,0,142,0,262
+3193,Peteesis,Πετεησις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,173,265,0.000497,0,0,143,0,268
+3194,Peteesis,Πετεησις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,174,277,0.000497,0,0,144,0,278
+3196,Peteesis,Πετεησις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,394
+3207,Petobastis,Πετοβαστις,,00a Syron kome,,None,Egyptian,male,false,2,5,6,0.387173,0.41364,0,2,112,0.047159,1,1,36,1,0
+3208,Petobastis,Πετοβαστις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+3218,Petosiris,Πετοσιρις,,00a Philadelpheia,,L01 Akanthopolites,Egyptian,male,false,1,5,1,1,1,0,171,245,0.000497,0,0,145,0,204
+3219,Petosiris,Πετοσιρις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,175,247,0.000497,0,0,180,0,227
+3220,Petosiris,Πετοσιρις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,176,256,0.000497,0,0,146,0,250
+3221,Petosiris,Πετοσιρις,,None,,None,Egyptian,male,false,2,10,1,1,1,0,170,271,0.001103,1,1,147,1,55
+3222,Petosiris,Πετοσιρις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,113,139,0.000497,0,0,148,0,141
+3223,Petosiris,Πετοσιρις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,143,194,0.000497,0,0,149,0,167
+3224,Petosiris,Πετοσιρις,,00d Krokodilon Polis,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,395
+3225,Petosiris,Πετοσιρις,,U22 Aphroditopolites,,None,Egyptian,male,false,3,1,6,0.388465,0.415378,1601.166667,2,59,0.048384,0.333333,1,36,0.333333,0
+3227,Petosiris,Πετοσιρις,,00a Philadelpheia,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,397
+3231,Petosiris,Πετοσιρις,,00a Philadelpheia,,None,Egyptian,male,false,4,10,6,0.387542,0.414458,814,2,91,0.047803,0.333333,1,36,0.333333,16
+3232,Petosiris,Πετοσιρις,,L01 Memphites,,None,Egyptian,male,false,5,6,6,0.387173,0.41456,814.5,2,112,0.05002,0.333333,2,36,0.333333,0
+3236,Petosiris,Πετοσιρις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,177,284,0.000497,0,0,150,0,287
+3237,Petosiris,Πετοσιρις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,319
+3239,Petosiris,Πετοσιρις,,None,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,342
+3247,Pettykamis,Πεττυκαμις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,2,3,6,0.387173,0.413742,0,2,112,0.047333,1,1,36,1,19
+3248,Peton,Πέτων,,00a Philadelpheia?,,None,Greek,male,false,4,5,5,0.400098,0.42589,21.196742,2,112,0.059368,0.666667,4,36,0.666667,1
+3249,Petoys,Πετωυς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,77,74,0.000497,0,0,151,0,111
+3250,Petoys,Πετωυς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,124,165,0.000497,0,0,152,0,151
+3251,Petoys,Πετωυς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,157,221,0.000497,0,0,153,0,205
+3252,Petoys,Πεθευς,,00a Philadelpheia?,,None,Egyptian,male,false,1,5,1,1,1,0,178,250,0.000497,0,0,154,0,206
+3255,Petoys,Πετωυς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,3,3,6,0.38699,0.413947,814,2,122,0.047958,0.333333,1,36,0.333333,2
+3258,Petoys,Πετωυς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,126,167,0.000497,0,0,155,0,207
+3263,Pim...,...,,None,,None,unknown,male,false,1,5,1,1,1,0,179,266,0.000497,0,0,156,0,208
+3268,Platon,Πλάτων,,L Alexandreia,,None,Greek,male,false,3,9,6,0.387357,0.414356,2,2,112,0.049623,0.666667,2,36,0.666667,0
+3270,Pleistarchos,Πλείσταρχος,,None,,None,Greek,male,false,1,1,7,0.281228,0.292936,0,2,122,0.002843,0,0,36,0,7
+3274,Po...,...,,None,,None,unknown,male,false,1,5,1,1,1,0,74,72,0.000497,0,0,157,0,209
+3276,Pok...,...,,None,,None,unknown,male,false,1,5,1,1,1,0,50,38,0.000497,0,0,158,0,210
+3278,Pokas,Ποκας,,None,,None,Greek,male,false,1,5,7,0.226012,0.232036,0,2,220,0.000682,0,0,36,0,4
+3280,Poklelis,Ποκληλις,,None,,None,Egyptian,male,false,1,5,7,0.27911,0.289664,0,2,124,0.002258,0,0,36,0,48
+3281,Poklelis,Ποκληλις,,None,,None,Egyptian,male,false,1,5,7,0.279014,0.28946,0,2,261,0.002159,0,0,36,0,211
+3282,Poklelis,Ποκληλις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,180,289,0.000497,0,0,159,0,212
+3291,Polemon,Πολέμων,,None,,None,Greek,male,false,2,2,1,1,1,0,117,154,0.001103,1,1,160,1,56
+3292,Polemon,Πολέμων,,L Alexandreia,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+3308,Poseidonios,Ποσειδώνιος,,L01 Memphis,,None,Greek,male,false,3,3,6,0.386622,0.413129,0,2,112,0.047151,1,1,36,1,13
+3309,Poseidonios,Ποσειδώνιος,,L01 Memphites,2414,Thraix,Greek,male,false,8,40,3,0.666667,0.805556,0,31,53,0.00835,1,28,51,1,9
+3311,Poseidonios,Ποσειδώνιος,,L Alexandreia,,None,Greek,male,false,7,15,5,0.400688,0.426503,872.697368,2,39,0.057653,0.333333,2,36,0.333333,1
+3314,Poseidonios,Ποσειδώνιος,,None,,None,Greek,male,false,1,5,7,0.279876,0.290891,0,2,48,0.002581,0,0,36,0,14
+3324,Prepousa,Πρέπουσα,,L Alexandreia,,None,Greek,female,false,1,5,1,1,1,0,57,46,0.000497,0,0,161,0,97
+3330,Promethion,Προμηθίων,,L16 Mendes,,None,Greek,male,false,4,8,6,0.38699,0.413947,1,2,112,0.050113,0.666667,2,36,0.666667,0
+3334,Proxenos,Πρόξενος,,None,,None,Greek,male,false,3,3,6,0.387911,0.414765,3244,2,120,0.046143,0.333333,1,36,0.333333,23
+3337,Protarchos,Πρώταρχος,,None,,None,Greek,male,false,1,5,7,0.281131,0.291586,0,2,220,0.002442,0,0,36,0,0
+3338,Protarchos,Πρώταρχος,,None,,None,Greek,male,false,1,5,7,0.226012,0.232036,0,2,220,0.000682,0,0,36,0,4
+3340,Protarchos,Πρώταρχος,,None,,None,Greek,male,false,2,3,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+3344,Protogenes,Πρωτογένης,,None,1022,from Kaunos (Asia Minor),Greek,male,false,3,6,6,0.386806,0.413742,0,2,112,0.050466,1,3,36,1,0
+3345,Protomachos,Πρωτόμαχος,,None,,None,Greek,male,false,1,1,7,0.279876,0.290891,0,2,112,0.002532,0,0,36,0,13
+3348,Ptolemaios,Πτολεμαῖος,,L Alexandreia,,None,Greek,male,false,1,5,1,1,1,0,22,16,0.000497,0,0,162,0,213
+3350,Ptolemaios,Πτολεμαῖος,,None,,None,Greek,male,false,1,5,1,1,1,0,83,86,0.000497,0,0,163,0,114
+3352,Ptolemaios,Πτολεμαῖος,,None,,None,Greek,male,false,1,5,7,0.279014,0.28946,0,2,248,0.002159,0,0,36,0,234
+3356,Ptolemaios,Πτολεμαῖος,,00b Themistou Meris,,None,Greek,male,false,4,4,5,0.400098,0.42589,60.75641,2,112,0.05883,0.5,3,36,0.5,214
+3358,Ptolemaios,Πτολεμαῖος,,00a Philadelpheia?,,None,Greek,male,false,1,1,7,0.279205,0.289766,0,2,99,0.002209,0,0,36,0,46
+3360,Ptolemaios,Πτολεμαῖος,,00 Arsinoites? L Lower Egypt?,326,from 00a Arsinoe,Greek,male,false,1,4,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+3362,Ptolemaios,Πτολεμαῖος,,00a Philadelpheia?,,None,Greek,male,false,3,7,6,0.387173,0.414151,421.810606,2,112,0.048717,0.333333,1,36,0.333333,0
+3363,Ptolemaios,Πτολεμαῖος,,00 Arsinoites? L Lower Egypt?,281,Arabs,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,400
+3364,Ptolemaios,Πτολεμαῖος,,L Alexandreia,,None,Greek,male,false,5,5,6,0.387542,0.415378,411.342857,2,112,0.052952,0.5,5,36,0.5,0
+3367,Ptolemaios,Πτολεμαῖος,,None,,None,Greek,male,false,3,3,6,0.386622,0.413129,0,2,39,0.047421,1,1,36,1,1
+3369,Ptolemaios,Πτολεμαῖος,,None,,None,Greek,male,false,2,3,1,1,1,0,117,154,0.001103,1,1,160,1,56
+3371,Ptolemaios,Πτολεμαῖος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,304
+3384,Pu...,...,,None,,None,unknown,male,false,1,5,1,1,1,0,159,225,0.000497,0,0,164,0,215
+3385,Pythangelos,Πυθάγγελος,,None,,None,Greek,male,false,2,6,6,0.386806,0.413333,814,2,22,0.045376,0,0,36,0,79
+3391,Python,Πύθων,banker,L10 Athribis; 00d Krokodilon Polis,,None,Greek,male,false,7,9,6,0.392771,0.420389,918.154762,2,112,0.058074,0.266667,4,36,0.266667,0
+3392,Python,Πύθων,,00 Arsinoites?,,None,Greek,male,false,1,1,7,0.280358,0.29132,0,2,59,0.002558,0,0,36,0,11
+3393,Python,Πύθων,,None,,None,Greek,male,false,1,5,1,1,1,0,96,108,0.000497,0,0,165,0,216
+3394,Python,Πύθων,,None,,None,Greek,male,false,1,1,7,0.279014,0.28946,0,2,112,0.002159,0,0,36,0,217
+3404,Pyrrias,Πυρρίας,,Palestina; L Lower Egypt,,None,Greek,male,false,5,10,5,0.400295,0.426503,41.893484,2,39,0.061895,0.7,7,36,0.7,0
+3406,Pyrros,Πύρρος,,None,,None,Greek,male,false,1,5,7,0.279397,0.290278,0,2,166,0.002661,0,0,36,0,3
+3407,Pyrros,Πύρρος,,None,,None,Greek,male,false,1,1,6,0.282007,0.292945,0,2,122,0.002707,0,0,36,0,7
+3408,Pyrros,Πύρρος,,None,,None,Greek,male,false,8,7,6,0.389579,0.41773,1643.795238,2,112,0.055161,0.2,3,36,0.2,0
+3410,Pyrros,Πύρρος,,00a Philadelpheia?,,None,Greek,male,false,1,5,1,1,1,0,4,1,0.000497,0,0,166,0,218
+3411,Pyrros,Πύρρος,,None,,None,Greek,male,false,1,1,1,1,1,0,181,252,0.000497,0,0,167,0,241
+3412,Pyrros,Πύρρος,,L Alexandreia,,None,Greek,male,false,5,12,6,0.387911,0.415378,6.7,2,112,0.053315,0.666667,4,36,0.666667,0
+3416,Pyron,Πύρων,,L Alexandreia?; 00a Philadelpheia,,None,Greek,male,false,4,8,6,0.387542,0.41456,2.5,2,112,0.049574,0.666667,2,36,0.666667,13
+3420,Rodippos,Ῥόδιππος,,None,,None,Greek,male,false,1,1,6,0.282007,0.292945,0,2,122,0.002707,0,0,36,0,7
+3421,Rodokles,Ῥοδοκλῆς,,None,,None,Greek,male,false,1,5,1,1,1,0,56,44,0.000497,0,0,168,0,96
+3422,Rodon,Ῥόδων,,U20 Bousiris,,None,Greek,male,false,2,0,7,0.281812,0.293938,0,2,48,0.003547,1,1,36,1,6
+3425,Rodon,Ῥόδων,,None,,None,Greek,male,false,1,1,7,0.279876,0.290993,0,2,112,0.002617,0,0,36,0,401
+3426,Rodon,Ῥόδων,,None,,None,Greek,male,false,2,3,7,0.279876,0.290973,0,2,112,0.002953,1,1,36,1,170
+3431,Sa...,...,,None,,None,unknown,male,false,1,5,1,1,1,0,182,253,0.000497,0,0,169,0,219
+3434,Sakaon,Σακαων,,None,,None,unknown,male,false,1,5,1,1,1,0,165,235,0.000497,0,0,170,0,220
+3438,Samoelis,Σαμουηλ,,None,,None,Semitic: Hebrew,male,false,3,4,6,0.386806,0.413333,0,2,112,0.047404,1,1,36,1,13
+3440,Samoys,Σαμωυς,,00a Philadelpheia,865,from L01 Hypsele - from L01 Peme,Egyptian,male,false,3,7,6,0.387542,0.414458,2438,2,104,0.045976,0,0,36,0,27
+3441,Samoys,Σαμωυς,bee-keeper,U20 Bousiris,,None,Egyptian,male,false,1,1,6,0.303764,0.319918,0,2,39,0.009553,0,0,36,0,1
+3442,Samoys,Σαμωυς,,00a Philadelpheia,,None,Egyptian,male,false,3,7,6,0.291905,0.304233,814,2,220,0.004944,0,0,36,0,4
+3443,Samoys,Σαμωυς,,None,1049,L01 Kerkites,Egyptian,male,false,2,10,1,1,1,0,111,143,0.001103,1,1,171,1,50
+3444,Samoys,Σαμωυς,,00a Philadelpheia?,1344,L01 Memphites,Egyptian,male,false,2,6,6,0.386806,0.413333,814,2,272,0.045376,0,0,36,0,221
+3445,Samoys,Σαμωυς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,150,208,0.000497,0,0,172,0,222
+3446,Samoys,Σαμωυς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,183,267,0.000497,0,0,173,0,269
+3448,Samoys,Σαμωυς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,5,5,6,0.387542,0.414969,2439,2,112,0.046483,0,0,36,0,0
+3457,Sarapion,Σαραπίων,,None,,None,Greek,male,false,2,2,6,0.387173,0.413742,0,2,48,0.047411,1,1,36,1,14
+3460,Saron,Σάρων,,None,,None,unknown,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,403
+3461,Satyra,Σατύρα,,L Alexandreia,,None,Greek,male,false,6,11,5,0.400098,0.425481,0,2,39,0.057712,1,3,36,1,1
+3463,Satyros,Σατύρος,,None,,None,Greek,male,false,2,6,7,0.279973,0.291505,0,2,155,0.003147,1,1,36,1,13
+3467,Se...,...,,None,,None,unknown,male,false,1,5,1,1,1,0,87,95,0.000497,0,0,174,0,119
+3468,Se....s,...,,None,,None,unknown,male,false,1,-1,7,0.279588,0.290237,0,2,246,0.002262,0,0,36,0,404
+3473,Seleukos alias (?) Glaukos,Σέλευκος,,L01 Memphites,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,405
+3474,Semtheus,Σεμθευς,carpenter,00a Philadelpheia,,None,Egyptian,male,false,1,1,7,0.280841,0.292241,0,2,59,0.002894,0,0,36,0,334
+3478,Semnephthes,Σεμνεφθης,,None,,None,Egyptian,male,false,1,5,7,0.279014,0.28946,0,2,209,0.002159,0,0,36,0,223
+3484,Senamounis,Σεναμουνις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,127,168,0.000497,0,0,175,0,153
+3485,Sinomounis,Σεναμουνις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,137,186,0.000497,0,0,176,0,164
+3486,Semtheus,Σεμθευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,6,2,0.000497,0,0,177,0,224
+3487,Semtheus,Σεμθευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,49,37,0.000497,0,0,178,0,90
+3488,Semtheus,Σεμθευς,,None,,None,Egyptian,male,false,1,5,7,0.279205,0.289766,0,2,191,0.002209,0,0,36,0,225
+3490,Senouchis,Σενουχις,,00a Philadelpheia,2303,from L01 Temnaubis,Egyptian,male,false,3,7,6,0.387542,0.414458,2438,2,24,0.045976,0,0,36,0,31
+3493,Serasis,Σερασις,,None,,None,unknown,male,false,1,5,1,1,1,0,184,268,0.000497,0,0,179,0,226
+3495,Sesoosis,Σεσοωσις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,175,247,0.000497,0,0,180,0,227
+3496,Sesongosis,Σεσογγωσις,,00a Karanis,2103,from 00a Sebennytos,Egyptian,male,false,2,6,6,0.386806,0.413333,406.5,2,224,0.045474,0,0,36,0,228
+3497,Sesoosis,Σεσοωσις,,None,865,from L01 Peme,Egyptian,male,false,2,6,7,0.279588,0.290748,814,2,104,0.002713,0,0,36,0,27
+3499,Sesoosis,Σεσοωσις,,None,,None,Egyptian,male,false,2,3,6,0.386806,0.413333,814,2,280,0.045376,0,0,36,0,229
+3501,Seuthes,Σεύθης,,U20 Onnes,2414,Thraix,Thracian,male,false,2,6,6,0.386806,0.413333,814,2,254,0.045376,0,0,36,0,230
+3502,Teos,Τεως,,00a Philadelpheia?,1344,L01 Memphites,Egyptian,male,false,2,6,6,0.386806,0.413333,814,2,291,0.045376,0,0,36,0,231
+3509,Esthoytes,Ἐσθωτης,,None,2303,from L01 Temnaubis,Egyptian,male,false,1,5,1,1,1,0,86,93,0.000497,0,0,181,0,232
+3521,Simon,Σίμων,,None,,None,Greek,male,false,2,3,5,0.399706,0.424663,0,2,112,0.054383,1,1,36,1,0
+3522,Simon,Σίμων,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,406
+3523,Sisouchos,Σισουχος,,00a Philadelpheia,,None,Egyptian,male,false,8,8,6,0.3907,0.4191,33.818182,2,166,0.065163,0.285714,8,36,0.285714,3
+3528,Sisois,Σισοις,,None,865,from L01 Peme,Egyptian,male,false,1,5,1,1,1,0,132,181,0.000497,0,0,86,0,161
+3529,Sisois,Σισοις,,00a Philadelpheia,,None,Egyptian,male,false,1,5,1,1,1,0,161,228,0.000497,0,0,119,0,233
+3530,Sisois,Σισοις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,185,273,0.000497,0,0,191,0,274
+3532,Sisouchos,Σισουχος,,None,,None,Egyptian,male,false,2,7,6,0.386806,0.413333,814,2,248,0.045376,0,0,36,0,234
+3533,Sisouchos,Σισουχος,,None,,None,Egyptian,male,false,3,9,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,0
+3539,Sokonos,Σοκονος,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,2,0.545455,0.583333,0,82,281,0.000802,0,0,198,0,18
+3541,Sokeus,Σοκευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,5,25,2,0.857143,0.916667,0,82,281,0.003823,1,10,198,1,18
+3543,Sokeus,Σοκευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,5,25,2,0.857143,0.916667,0,82,281,0.003823,1,10,198,1,18
+3544,Sokometis,Σοκμητις,,None,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,407
+3546,Samoelis,Σαμουηλ,phylax from Philadelphia,00a Philadelpheia?,,None,Semitic: Hebrew,male,false,3,3,6,0.387357,0.414356,814,2,112,0.048208,0.333333,1,36,0.333333,0
+3547,Semtheus,Σεμθευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,154,217,0.000497,0,0,114,0,235
+3548,Semtheus,Σεμθευς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,186,274,0.000497,0,0,192,0,275
+3553,Spinther,Σπίνθηρ,,00a Philadelpheia,,None,Greek,male,false,3,3,6,0.386806,0.413333,0,2,149,0.047187,1,1,36,1,26
+3557,Spandates,Σπονδάτης,,L01 Memphis,,None,Persian,male,false,4,10,6,0.38699,0.413947,814,2,112,0.04759,0.333333,1,36,0.333333,0
+3561,Stachys,Στάχυς,,None,,None,Greek,male,false,2,4,6,0.386806,0.413333,0,2,81,0.047194,1,1,36,1,33
+3563,Stachys,Στάχυς,,None,,None,Greek,male,false,1,-1,7,0.279014,0.28946,0,2,249,0.002159,0,0,36,0,409
+3571,Stotoetis,Στοτοητις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,133,182,0.000497,0,0,182,0,236
+3573,Stotoetis,Στοτοητις,,00a Philadelpheia,,None,Egyptian,male,false,1,5,1,1,1,0,35,27,0.000497,0,0,183,0,237
+3574,Stotoetis,Στοτοητις,,00a Philadelpheia,,None,Egyptian,male,false,4,8,7,0.226138,0.23381,1219.5,2,166,0.001934,0,0,36,0,3
+3582,Stotoetis,Στοτοητις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,187,285,0.000497,0,0,199,0,238
+3585,Stratios,Στράτιος,,None,,None,Greek,male,false,1,1,7,0.27978,0.290687,0,2,112,0.002361,0,0,36,0,410
+3586,Stratokles,Στρατοκλῆς,,L17 Dios Polis Kato,,None,Greek,male,false,1,1,7,0.233859,0.241957,0,2,39,0.001083,0,0,36,0,12
+3587,Straton,Στράτων,,None,,None,Greek,male,false,1,5,8,0.189844,0.194962,0,2,39,0.00058,0,0,36,0,1
+3591,Straton,Στράτων,,Halikarnassos (Asia Minor); Samos (Hellas),,None,Greek,male,false,1,1,7,0.223717,0.229746,0,2,39,0.000808,0,0,36,0,12
+3592,Straton,Στράτων,,Palestina,,None,Greek,male,false,7,10,6,0.387911,0.415685,819.387879,2,112,0.052589,0.4,4,36,0.4,0
+3598,Stroisos,Στρωισος,,None,,None,unknown,male,false,1,5,1,1,1,0,178,250,0.000497,0,0,154,0,206
+3599,Styrax,Στύραξ,,None,301,Argeios (Hellas),Greek,male,false,2,6,6,0.386806,0.413333,814,2,21,0.045376,0,0,36,0,78
+3612,Symbotes,Συμβώτης,,00a Philadelpheia?,,None,Greek,male,false,1,5,7,0.279397,0.290073,0,2,112,0.002316,0,0,36,0,0
+3615,Sphex,Σφήξ,,None,,None,Greek,male,false,1,1,8,0.21844,0.224106,0,2,85,0.000595,0,0,36,0,41
+3616,Sphragis,Σφραγίς,,L01 Memphis,,None,Greek,male,false,2,2,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,134
+3617,Sphragis,Σφραγίς,,Palestina,390,Babylonios (Mesopotamia)? - Sidonios (Phoenicia)?,Greek,male,false,2,10,6,0.387542,0.413804,0,2,39,0.047171,1,1,36,1,1
+3619,Sokles,Σωκλῆς,"gofer, agent",None,,None,Greek,male,true,1,1,7,0.279014,0.28946,0,2,112,0.002159,0,0,36,0,239
+3622,Sopatros,Σώπατρος,,None,,None,Greek,male,false,3,3,6,0.388836,0.41501,3.116667,2,112,0.051285,0.666667,2,36,0.666667,3
+3623,Sopatros,Σώπατρος,,None,,None,Greek,male,false,1,1,1,1,1,0,122,161,0.000497,0,0,75,0,240
+3626,Sopolis,Σώπολις,,Halikarnassos (Asia Minor),,None,Greek,male,false,2,2,6,0.287681,0.298753,0,2,39,0.003826,1,1,36,1,12
+3630,Sosibios,Σωσίβιος,,L Alexandreia; Athenai (Hellas); Isthmia (Hellas); Nemea (Hellas),1121,Knidios (Caria),Greek,male,false,6,19,7,0.284865,0.299521,2442.904762,2,48,0.008202,0.133333,2,36,0.133333,6
+3632,Sosibios,Σωσίβιος,,None,,None,Greek,male,false,2,4,7,0.279492,0.290646,814,2,132,0.002762,0,0,36,0,32
+3633,Sosigenes,Σωσιγένης,,None,1022,Kaunios (Caria),Greek,male,false,1,5,6,0.286367,0.296237,0,2,39,0.002706,0,0,36,0,1
+3635,Sositheos,Σωσίθεος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,318
+3643,Sosistratos,Σωσίστρατος,,L01 Memphis,,None,Greek,male,false,2,1,6,0.286166,0.296074,0,2,251,0.00266,0,0,36,0,412
+3644,Sosistratos? - Sosipatros?,Σωσίστρατος,,None,,None,Greek,male,false,3,3,6,0.38865,0.414397,0,2,166,0.048577,1,1,36,1,3
+3647,Sosos,Σῶσος,"Agent of Apollonios and Zenon, employed in various kinds of business, chiefly buying and selling.",00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,8,16,6,0.388465,0.417219,2441.566667,2,48,0.053777,0.142857,3,36,0.142857,14
+3649,Sosos,Σῶσος,,None,,None,Greek,male,false,1,1,7,0.279973,0.290748,0,2,112,0.002401,0,0,36,0,40
+3651,Sostratos,Σώστρατος,,None,,None,Greek,male,false,12,15,6,0.391827,0.422638,6866.941597,2,48,0.054926,0.136364,9,36,0.136364,6
+3652,Sostratos,Σώστρατος,,00a Philadelpheia,,None,Greek,male,false,8,22,6,0.389952,0.418282,232.082756,2,166,0.064153,0.464286,13,36,0.464286,3
+3653,Sostratos,Σώστρατος,,00a Philadelpheia; L01 Moithymis,,None,Greek,male,false,8,13,6,0.38828,0.416605,823,2,112,0.054694,0.266667,4,36,0.266667,13
+3654,Sostratos,Σώστρατος,,None,,None,Greek,male,false,1,5,7,0.28279,0.293631,0,2,48,0.002831,0,0,36,0,6
+3663,Sostratos,Σώστρατος,,None,,None,Greek,male,false,1,1,1,1,1,0,181,252,0.000497,0,0,167,0,241
+3666,Sostratos,Σώστρατος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,415
+3667,Sostratos,Σώστρατος,,None,,None,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,425
+3669,Sostratos,Σώστρατος,,None,,None,Greek,male,false,2,3,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+3670,Sostratos,Σώστρατος,,None,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+3671,Sostratos,Σώστρατος,,None,,None,Greek,male,false,3,3,6,0.386806,0.413333,814,2,112,0.045376,0,0,36,0,127
+3693,Sochares,Σωχάρης,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,5,1,1,1,0,46,34,0.000497,0,0,14,0,242
+3700,Tamaus,Ταμαυς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,188,263,0.000497,0,0,188,0,243
+3714,Telestes,Τελέστης,,None,,None,Greek,male,false,1,1,7,0.280454,0.291116,0,2,112,0.002391,0,0,36,0,5
+3717,Terbonis,Τερβωνις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,2,6,1,1,1,1,138,187,0.001,0,0,90,0,57
+3725,Teos,Τεως,,00a Philadelpheia,,L01 Akanthopolites,Egyptian,male,false,4,12,6,0.387726,0.415072,2008.389394,2,128,0.048544,0.333333,2,36,0.333333,22
+3728,Teos,Τεως,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,2,10,1,1,1,0,118,169,0.001103,1,1,77,1,52
+3729,Teos,Τεως,,00a Boubastos,,None,Egyptian,male,false,1,5,1,1,1,0,128,172,0.000497,0,0,78,0,155
+3731,Teos,Τεως,,None,1049,L01 Kerkites,Egyptian,male,false,1,5,1,1,1,0,182,253,0.000497,0,0,169,0,219
+3733,Teos,Τεως,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,189,257,0.000497,0,0,185,0,252
+3734,Teos,Τεως,,00a Philadelpheia,,L01 Akanthopolites,Egyptian,male,false,1,5,1,1,1,0,190,260,0.000497,0,0,187,0,259
+3737,Teos,Τεως,,None,,None,Egyptian,male,false,1,5,1,1,1,0,97,109,0.000497,0,0,52,0,244
+3741,Teos,Τεως,,None,,None,Egyptian,male,false,1,5,1,1,1,0,191,282,0.000497,0,0,197,0,245
+3745,Teos,Τεως,,00 Arsinoites? L Lower Egypt?,471,from U20 Bousiris,Egyptian,male,false,3,4,6,0.386622,0.413129,0,2,112,0.047143,1,1,36,1,0
+3746,Teos,Τεως,,None,576,U04b Thebaios,Egyptian,male,false,3,3,6,0.386622,0.413129,0,2,112,0.047256,1,1,36,1,59
+3752,Teos,Τεως,,None,,None,Egyptian,male,false,2,3,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,246
+3755,Telemon,Τηλέμων,,00a Philadelpheia,,None,Greek,male,false,1,5,1,1,1,0,192,255,0.000497,0,0,184,0,247
+3756,Terepes,Τηρήπης,,L01 Memphites,2414,Thraix,Thracian,male,false,8,40,3,0.666667,0.805556,0,31,53,0.00835,1,28,51,1,9
+3757,Teres,Τήρης,,None,,None,Thracian,male,false,1,5,7,0.279014,0.28946,0,2,254,0.002159,0,0,36,0,230
+3767,Timarchos,Τίμαρχος,,None,,None,Greek,male,false,1,5,7,0.23319,0.240812,0,2,39,0.000881,0,0,36,0,1
+3768,Timarchos,Τίμαρχος,,None,,None,Greek,male,false,1,5,1,1,1,0,192,255,0.000497,0,0,184,0,247
+3769,Timarchos,Τίμαρχος,,00 Arsinoites? L Lower Egypt?,100,from L00 Alexandreia,Greek,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,416
+3771,Timotheos,Τιμόθεος,,00 Arsinoites,,None,Greek,male,false,8,16,6,0.388095,0.41681,1631.5,2,133,0.055444,0.190476,4,36,0.190476,8
+3775,Timokles,Τιμοκλῆς,,00a Philadelpheia?,,None,Greek,male,false,2,3,7,0.27978,0.290687,0,2,112,0.002574,0,0,36,0,13
+3782,Timopolis,Τιμόπολις,,Palestina,1375,Milesios (Asia Minor),Greek,male,false,3,15,6,0.304218,0.321554,1627,2,39,0.010577,0,0,36,0,1
+3784,Tlepolemos,Τληπόλεμος,,L Alexandreia,,None,Greek,male,false,1,5,1,1,1,0,44,33,0.000497,0,0,13,0,85
+3787,Tongois,Τογγους,,00a Philadelpheia,,None,Greek,male,false,1,5,1,1,1,0,139,188,0.000497,0,0,91,0,248
+3788,Tongous,Τογγους,,None,,None,Greek,male,false,1,5,1,1,1,0,151,210,0.000497,0,0,107,0,249
+3793,Totoes,Τοτοης,,None,,None,Egyptian,male,false,1,1,7,0.27911,0.289664,0,2,112,0.002258,0,0,36,0,417
+3794,Toubias,Κτησίας,,Palestina,,None,,male,false,11,46,6,0.305587,0.326258,1903.647867,2,39,0.018293,0.277778,10,36,0.277778,1
+3795,Trakoundas,Τρακούνδας,,None,,None,Pamphylian,male,false,1,1,7,0.279014,0.28946,0,2,112,0.002159,0,0,36,0,333
+3797,Tryphera,Τρυφέρα,,None,,None,Greek,female,false,1,1,6,0.303764,0.319918,0,2,39,0.009553,0,0,36,0,1
+3800,Tychon,Τύχων,,None,,None,Greek,male,false,1,1,7,0.281228,0.292936,0,2,122,0.002843,0,0,36,0,7
+3803,Ph.ien...s,...,,None,,None,unknown,male,false,2,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,418
+3804,Pabis,Παβις,,00c Mouchis,,None,Egyptian,male,false,1,5,1,1,1,0,193,269,0.000497,0,0,189,0,270
+3808,Phais,Παις,,None,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,419
+3809,Pamounis,Παμουνις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,134,183,0.000497,0,0,87,0,162
+3810,Pamounis,Παμουνις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,176,256,0.000497,0,0,146,0,250
+3812,Pamounis,Παμουνις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,93,106,0.000497,0,0,49,0,251
+3814,Phan...,Φαν...,,None,,None,Egyptian,male,false,1,5,1,1,1,0,189,257,0.000497,0,0,185,0,252
+3818,Paneuis,Πανευις,,None,,None,Egyptian,male,false,1,5,7,0.279014,0.28946,0,2,26,0.002159,0,0,36,0,81
+3819,Paneuis,Πανευις,,None,,None,Egyptian,male,false,2,10,1,1,1,0,130,176,0.001103,1,1,108,1,53
+3821,Phanias,Φανίας,"secretary of the horsemen (Rostovtzeff, p. 184)",None,100,L Alexandreus,Greek,male,false,7,17,6,0.388095,0.416401,2440,2,133,0.051307,0.133333,2,36,0.133333,8
+3823,Phanias,Φανίας,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,1,1,8,0.218557,0.22427,0,2,112,0.000598,0,0,36,0,28
+3824,Paneithes,Πανειθης,,00a Philadelpheia?,,None,Egyptian,male,false,1,5,1,1,1,0,194,279,0.000497,0,0,196,0,281
+3828,Parates,Παρατης,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,123,163,0.000497,0,0,76,0,149
+3829,Parates,Παρατης,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,5,4,6,0.387173,0.41456,407.5,2,112,0.049967,0.5,3,36,0.5,253
+3832,Parempis,Παρεμπις,,None,,None,Egyptian,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+3837,Parytes,Παρυτης,,None,,None,Egyptian,male,false,1,5,1,1,1,0,155,218,0.000497,0,0,115,0,183
+3840,Parytes,Παρυτης,,00a Philadelpheia?,2480,L01 Troites - Hellenomemphites,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,346
+3842,Phatres,Φατρῆς,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,392
+3850,Pherenoutis,Φερενουθις,,00a Philadelpheia,,None,Egyptian,male,false,3,13,6,0.291905,0.304233,814,2,220,0.004944,0,0,36,0,4
+3851,Pherenoutis,Φερενουθις,,None,,None,Egyptian,male,false,1,5,7,0.23319,0.240812,0,2,39,0.000881,0,0,36,0,254
+3855,Phila,Φίλα,,None,,None,Greek,female,false,2,0,7,0.280358,0.291648,407.772727,2,112,0.002883,0,0,36,0,6
+3858,Philaretos,Φιλάρετος,,None,,None,Greek,male,false,1,-1,7,0.234128,0.242019,0,2,258,0.000977,0,0,36,0,420
+3860,Phileas,Φιλέας,,00a Philadelpheia,,None,Greek,male,false,2,3,6,0.38699,0.413538,0,2,112,0.047459,1,1,36,1,8
+3861,Phileas,Φιλέας,,None,,None,Greek,male,false,1,2,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+3864,Philemon,Φιλήμων,,00 Arsinoites,,None,Greek,male,false,3,7,6,0.387173,0.414151,814,2,112,0.047951,0.333333,1,36,0.333333,17
+3871,Philinos,Φίλινος,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,7,21,6,0.387542,0.415787,7,2,112,0.056961,0.333333,5,36,0.333333,0
+3875,Philippos,Φίλιππος,,None,,None,Greek,male,false,1,5,1,1,1,0,68,67,0.000497,0,0,28,0,105
+3876,Philippos,Φίλιππος,,None,364,Athenaios (Hellas),Greek,male,false,1,5,6,0.28677,0.296687,0,2,39,0.00269,0,0,36,0,1
+3881,Philippos,Φίλιππος,,None,,None,Greek,male,false,1,5,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,0
+3883,Philiskos,Φίλισκος,,None,,None,Greek,male,false,6,14,6,0.387542,0.415378,816.5,2,112,0.052743,0.3,3,36,0.3,0
+3888,Philistos,Φίλιστος,,None,,None,Greek,male,false,2,6,6,0.294012,0.306483,13.488889,2,166,0.007269,0,0,36,0,3
+3891,Philokles,Φιλοκλῆς,,None,,None,Greek,male,false,2,4,6,0.280647,0.291718,0.833333,2,122,0.003087,0,0,36,0,2
+3893,Philokrates,Φιλοκράτης,,Palestina; Egypt,,None,Greek,male,false,3,6,6,0.387173,0.414151,814,2,112,0.04775,0.333333,1,36,0.333333,0
+3898,Philoxenos,Φιλόξενος,,None,,None,Greek,male,false,2,4,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,0
+3900,Philon,Φίλων,,00a Onniton Koitai,,None,Greek,male,false,2,2,6,0.38865,0.414581,2409,2,55,0.045638,0,0,36,0,10
+3901,Philon,Φίλων,,None,,None,Greek,male,false,1,5,1,1,1,0,52,40,0.000497,0,0,16,0,92
+3902,Philon,Φίλων,,None,,None,Greek,male,false,1,5,1,1,1,0,60,51,0.000497,0,0,21,0,255
+3905,Philon,Φίλων,,Palestina; L Alexandreia,,None,Greek,male,false,4,14,6,0.387357,0.414254,1626,2,132,0.047639,0.333333,1,36,0.333333,32
+3915,Philotas,Φιλώτας,,Gaza (Palestina),,None,Greek,male,false,7,10,5,0.392393,0.419182,2202.143723,2,18,0.051286,0.4,4,36,0.4,5
+3923,Phokion,Φωκίων,,None,1022,from Kaunos (Asia Minor),Greek,male,false,1,5,7,0.27978,0.290687,0,2,59,0.002425,0,0,36,0,11
+3927,Chairigenes,Χαιριγένης,,None,,None,Greek,male,false,2,2,7,0.281131,0.293059,6,2,59,0.004982,0,0,36,0,11
+3928,Chairon,Χαίρων,,None,,None,Greek,male,false,1,1,7,0.279684,0.290584,0,2,133,0.002473,0,0,36,0,8
+3930,Chaiophis,Χαιωφις,,00 Arsinoites? L Lower Egypt?,1067,from 00a Kerkesoucha,Egyptian,male,false,1,5,1,1,1,0,195,259,0.000497,0,0,186,0,256
+3931,Chaiophis,Χαιωφις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,195,259,0.000497,0,0,186,0,256
+3933,Chaiophis,Χαιωφις,,None,,None,Egyptian,male,false,2,6,7,0.279588,0.290748,814,2,35,0.002717,0,0,36,0,257
+3934,Chales,Χαλής,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,1,7,0.279397,0.290073,0,2,112,0.002316,0,0,36,0,422
+3942,Charidemos,Χαρίδημος,,00a Philadelpheia,,None,Greek,male,false,3,9,6,0.386806,0.413742,0,2,112,0.049458,1,3,36,1,0
+3945,Charmides,Χαρμίδης,,L Alexandreia?,,None,Greek,male,false,2,2,6,0.291175,0.302924,4.5,2,122,0.006348,0,0,36,0,2
+3946,Charmides,Χαρμίδης,,L Alexandreia?,,None,Greek,male,false,4,11,6,0.287884,0.299571,814,2,39,0.004666,0.333333,1,36,0.333333,12
+3947,Charminos,Χαρμῖνος,,None,,None,Greek,male,false,3,7,6,0.292115,0.305399,814,2,122,0.008419,0.333333,1,36,0.333333,2
+3948,Charmos,Χάρμος,,Palestina; L Alexandreia; 00 Arsinoites,,None,Greek,male,false,8,16,6,0.388465,0.417628,2846.166667,2,112,0.053963,0.107143,3,36,0.107143,0
+3956,Chesertaios,Χεσερταιος,,00a Philadelpheia,,None,Egyptian,male,false,3,7,7,0.226138,0.23381,1219.5,2,166,0.001934,0,0,36,0,3
+3959,Chesthoytes,Χεσθωτης,,None,,None,Egyptian,male,false,2,1,6,0.387173,0.41364,1626,2,112,0.045425,0,0,36,0,0
+3960,Chesminis,Χεσμινις,,00a Philadelpheia?,,None,Egyptian,male,false,1,5,1,1,1,0,42,31,0.000497,0,0,12,0,258
+3964,Chesseus,Χονσευς,,None,1992,from L01 Psoaphres,Egyptian,male,false,1,5,1,1,1,0,91,105,0.000497,0,0,48,0,124
+3966,Choiachis,Χοιαχις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,114,140,0.000497,0,0,70,0,142
+3968,Chomeus,Χομευς,,None,,None,Egyptian,male,false,1,5,1,1,1,0,190,260,0.000497,0,0,187,0,259
+3972,Chrysermos,Χρύσερμος,,L Alexandreia,,None,Greek,male,false,2,2,1,1,1,1,62,80,0.001,0,0,22,0,58
+3975,Psammetichos,Ψαμμητιχος,,00a Philadelpheia,2303,from L01 Temnaubis,Egyptian,male,false,1,5,1,1,1,0,196,275,0.000497,0,0,193,0,276
+3976,Psasys,Ψασυς,,None,,None,Egyptian,male,false,1,1,2,0.666667,0.75,0,59,276,0.000547,0,0,194,0,277
+3977,Horos alias Psausis,Ὡρος,,None,,None,Egyptian,male,false,3,15,1,1,1,2,147,215,0.001611,0.333333,1,190,0.333333,30
+3978,Semtheus,Σεμθευς,,00 Arsinoites?,,None,Egyptian,male,false,1,1,7,0.279684,0.290687,0,2,133,0.002629,0,0,36,0,8
+3983,Psenobastis,Ψενοβαστις,,00a Philadelpheia,1049,L01 Kerkites,Egyptian,male,false,2,7,6,0.386806,0.413333,814,2,261,0.045376,0,0,36,0,211
+3990,Psenpesos,Ψενπεσως,,None,,None,Egyptian,male,false,1,5,8,0.218675,0.224433,0,2,119,0.0006,0,0,36,0,260
+3991,Psansnos alias Pasos,Ψανσνως,,None,,None,Egyptian,male,false,1,5,1,1,1,0,66,65,0.000497,0,0,27,0,261
+3992,Psansnos,Ψανσνως,,None,,None,Egyptian,male,false,1,5,1,1,1,0,172,262,0.000497,0,0,142,0,262
+3994,Psenomis,Ψενωμις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,88,96,0.000497,0,0,42,0,263
+3996,Psenanoupis,Ψενανουπις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,188,263,0.000497,0,0,188,0,243
+3997,Psentaes,Ψενταης,,None,,None,Egyptian,female,false,2,7,6,0.386806,0.413333,814,2,170,0.045376,0,0,36,0,154
+4001,Psansnos,Ψανσνως,,None,,None,Egyptian,male,false,1,-1,7,0.279397,0.290073,0,2,264,0.00226,0,0,36,0,423
+4004,Horos alias A.uch...sis,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,17,13,0.000497,0,0,5,0,67
+4005,Horos,Ὡρος,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,19,14,0.000497,0,0,6,0,69
+4006,Horos,Ὡρος,,00a Philadelpheia?,2103,00a Sebennytes,Egyptian,male,false,3,12,6,0.386806,0.413333,814,2,112,0.045376,0,0,36,0,0
+4010,Horos,Ὡρος,,00a Philadelpheia,1674,from L01 Pentaso,Egyptian,male,false,1,5,1,1,1,0,101,117,0.000497,0,0,59,0,264
+4013,Horos,Ὡρος,,00a Philadelpheia,,None,Egyptian,male,false,2,8,6,0.38699,0.413538,0,2,112,0.047139,1,1,36,1,29
+4014,Horos,Ὡρος,,00a Philadelpheia?,,None,Egyptian,male,false,1,5,1,1,1,0,135,184,0.000497,0,0,88,0,163
+4017,Horos,Ὡρος,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,144,196,0.000497,0,0,96,0,265
+4018,Horos,Ὡρος,,00a Philadelpheia?,,None,Egyptian,male,false,1,5,1,1,1,0,156,219,0.000497,0,0,116,0,266
+4019,Horos,Ὡρος,,00a Philadelpheia,474,from L01 Bouto,Egyptian,male,false,3,11,6,0.291905,0.304233,814,2,220,0.004944,0,0,36,0,4
+4020,Horos,Ὡρος,,00a Philadelpheia,1049,L01 Kerkites,Egyptian,male,false,1,5,1,1,1,0,162,231,0.000497,0,0,122,0,267
+4021,Horos,Ὡρος,,U22 Aphrodites Polis,,None,Egyptian,male,false,3,11,6,0.304218,0.321043,29.794872,2,39,0.011834,0,0,36,0,192
+4025,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,167,244,0.000497,0,0,133,0,196
+4026,Horos alias Pkamis,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,173,265,0.000497,0,0,143,0,268
+4027,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,179,266,0.000497,0,0,156,0,208
+4028,Horos,Ὡρος,,00a Philadelpheia,,None,Egyptian,male,false,2,6,6,0.291905,0.304233,814,2,220,0.004944,0,0,36,0,4
+4029,Horos,Ὡρος,,00a Philadelpheia,1049,L01 Kerkites,Egyptian,male,false,1,5,1,1,1,0,183,267,0.000497,0,0,173,0,269
+4030,Horos,Ὡρος,,00a Philadelpheia,,None,Egyptian,male,false,1,5,1,1,1,0,184,268,0.000497,0,0,179,0,226
+4032,Horos,Ὡρος,tavern-keeper (941),00a Philadelpheia?,1396,from 00c Mouchis,Egyptian,male,false,1,5,1,1,1,0,193,269,0.000497,0,0,189,0,270
+4035,Horos alias Matanis,Ὡρος,,None,,None,Egyptian,male,false,1,5,2,0.6,0.666667,0,147,215,0.000601,0,0,190,0,30
+4036,Horos,Ὡρος,,00d Krokodilon Polis,,None,Egyptian,male,false,1,5,1,1,1,0,197,278,0.000497,0,0,195,0,271
+4038,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,98,111,0.000497,0,0,54,0,128
+4039,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,100,114,0.000497,0,0,56,0,272
+4041,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,120,160,0.000497,0,0,74,0,148
+4043,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,152,211,0.000497,0,0,109,0,179
+4044,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,153,212,0.000497,0,0,110,0,273
+4046,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,169,270,0.000497,0,0,141,0,203
+4047,Horos alias Peteesis,Ὡρος,,None,,None,Egyptian,male,false,2,10,1,1,1,0,170,271,0.001103,1,1,147,1,55
+4048,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,5,7,0.279014,0.28946,0,2,272,0.002159,0,0,36,0,221
+4049,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,185,273,0.000497,0,0,191,0,274
+4050,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,186,274,0.000497,0,0,192,0,275
+4051,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,196,275,0.000497,0,0,193,0,276
+4052,Horos,Ὡρος,,None,,None,Egyptian,male,false,3,4,6,0.387542,0.414458,538.666667,2,112,0.048059,0.666667,2,36,0.666667,16
+4053,Horos,Ὡρος,kommogramateus,None,,None,Egyptian,male,false,1,1,7,0.279014,0.28946,0,2,112,0.002159,0,0,36,0,350
+4060,Horos,Ὡρος,,00a Philadelpheia,,None,Egyptian,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,426
+4064,Horos,Ὡρος,,U20 Herakleopolites,,None,Egyptian,male,false,2,2,7,0.283478,0.295472,0,2,48,0.005638,1,1,36,1,6
+4065,Horos,Ὡρος,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,4,16,7,0.280165,0.292691,815.5,2,91,0.007378,0.166667,1,36,0.166667,16
+4067,Horos,Ὡρος,,00a Philadelpheia,,None,Egyptian,male,false,5,4,6,0.387173,0.41456,2.5,2,112,0.052029,0.5,3,36,0.5,59
+4068,Horos,Ὡρος,,00 Arsinoites? L Lower Egypt?,1424,L05 Naukratites,Egyptian,male,false,2,7,8,0.220211,0.227273,814,2,55,0.001308,0,0,36,0,10
+4073,Horos,Ὡρος,,None,,None,Egyptian,male,false,2,6,6,0.386806,0.413333,0,2,122,0.047901,1,1,36,1,2
+4077,Horos,Ὡρος,steward of a large vineyard,None,,None,Egyptian,male,false,3,6,6,0.386806,0.413333,814,2,112,0.045376,0,0,36,0,0
+4078,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,1,7,0.279397,0.290073,0,2,112,0.002315,0,0,36,0,21
+4082,Horos,Ὡρος,,None,,None,Egyptian,male,false,2,0,1,1,1,1,59,276,0.001,0,0,194,0,277
+4098,...ysia,...,,None,,None,unknown,male,false,1,5,1,1,1,0,198,288,0.000497,0,0,202,0,290
+4101,....n,...,,None,,None,unknown,male,false,1,5,1,1,1,0,174,277,0.000497,0,0,144,0,278
+4102,...on,...,,00a Philadelpheia,,None,unknown,male,false,1,5,1,1,1,0,81,76,0.000497,0,0,33,0,113
+4119,...ton,...,,None,,None,unknown,male,false,1,5,1,1,1,0,197,278,0.000497,0,0,195,0,271
+4133,...nisas,...νισας,,None,936,Ioudaios,unknown,male,false,1,5,1,1,1,0,109,137,0.000497,0,0,69,0,279
+4137,....es,...,,None,,None,unknown,male,false,2,2,6,0.386806,0.413333,0,2,112,0.047545,1,1,36,1,0
+4138,...bes,...,,None,,None,unknown,male,false,1,5,1,1,1,0,199,286,0.000497,0,0,200,0,288
+4149,...rokles,...κλης,,None,,None,Greek,male,false,1,5,7,0.225887,0.232174,0,2,166,0.000874,0,0,36,0,3
+4155,...tos,...,,None,,None,unknown,male,false,1,5,1,1,1,0,90,102,0.000497,0,0,46,0,280
+4167,...is,...,,00 Arsinoites? L Lower Egypt?,,None,unknown,female,false,6,30,1,1,1,5,82,281,0.004288,0.666667,10,198,0.666667,18
+4170,....noubis,...νουβις,,None,,None,Egyptian,male,false,1,5,1,1,1,0,194,279,0.000497,0,0,196,0,281
+4177,...nis,...,,00 Arsinoites? L Lower Egypt?,,None,unknown,male,false,1,2,7,0.279014,0.28946,0,2,280,0.002159,0,0,36,0,229
+4179,...ois,...,,00 Arsinoites? L Lower Egypt?,,None,unknown,female,false,5,25,2,0.857143,0.916667,0,82,281,0.003823,1,10,198,1,18
+4182,....nyris,....νυρις,,00 Arsinoites? L Lower Egypt?,,None,Egyptian,male,false,1,5,1,1,1,0,191,282,0.000497,0,0,197,0,245
+4189,...psis,...ψις,,None,,None,unknown,male,false,1,5,1,1,1,0,200,287,0.000497,0,0,201,0,289
+4190,...otoi.os,...,,00d Krokodilon Polis,,None,unknown,female,false,5,25,2,0.857143,0.916667,0,82,281,0.003823,1,10,198,1,18
+4191,....os,...,,None,,None,unknown,male,false,1,5,1,1,1,0,12,6,0.000497,0,0,2,0,282
+4192,....os,...,,Palestina,1704,Perses,unknown,male,false,1,5,1,1,1,0,3,0,0.000497,0,0,0,0,283
+4193,...os,...,,Palestina,1704,Perses,unknown,male,false,1,5,1,1,1,0,20,15,0.000497,0,0,7,0,284
+4240,...mous,...μους,,None,,None,unknown,male,false,1,5,1,1,1,0,115,141,0.000497,0,0,71,0,285
+4242,...,...,,None,,None,unknown,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,347
+4273,...tag... - ...dike?,...,,L Alexandreia,,None,unknown,female,false,1,5,1,1,1,0,107,135,0.000497,0,0,67,0,139
+4275,...,...,,00 Arsinoites? L Lower Egypt?,1344,L01 Memphites,unknown,male,false,1,5,1,1,1,0,136,185,0.000497,0,0,89,0,286
+4276,...,...,,None,,None,unknown,male,false,1,5,1,1,1,0,168,283,0.000497,0,0,135,0,197
+4277,...,...,,00 Arsinoites? L Lower Egypt?,,None,unknown,male,false,1,5,1,1,1,0,177,284,0.000497,0,0,150,0,287
+4278,...,...,,00a Philadelpheia,,None,unknown,male,false,1,5,1,1,1,0,187,285,0.000497,0,0,199,0,238
+4280,...,...,,00 Arsinoites? L Lower Egypt?,,None,unknown,male,false,1,5,1,1,1,0,199,286,0.000497,0,0,200,0,288
+4284,...,...,,00 Arsinoites? L Lower Egypt?,,None,unknown,male,false,1,5,1,1,1,0,200,287,0.000497,0,0,201,0,289
+4285,...,...,,00a Philadelpheia,,None,unknown,male,false,1,5,1,1,1,0,198,288,0.000497,0,0,202,0,290
+4287,...,...,,None,1407,Mysos (Asia Minor),unknown,male,false,1,5,1,1,1,0,78,75,0.000497,0,0,32,0,291
+4288,...,...,,None,1049,L01 Kerkites,unknown,male,false,1,5,1,1,1,0,164,234,0.000497,0,0,125,0,191
+4289,...,...,,None,,L01 Akanthopolites,unknown,male,false,1,5,1,1,1,0,166,241,0.000497,0,0,130,0,292
+4290,...,...,,None,,L01 Akanthopolites,unknown,male,false,1,5,1,1,1,0,180,289,0.000497,0,0,159,0,212
+4292,Demonikos,Δημόνικος,,None,1022,from Kaunos (Asia Minor)?,Greek,male,false,2,4,6,0.387173,0.41364,521.085714,2,144,0.045664,0,0,36,0,51
+4342,...,...,,00a Philadelpheia,,None,unknown,male,false,1,5,1,1,1,0,38,29,0.000497,0,0,11,0,83
+4355,...,...,,00a Philadelpheia,,None,unknown,male,false,1,5,1,1,1,0,201,290,0.000497,0,0,203,0,293
+4356,...retos (gen.),...,,None,,None,unknown,male,false,1,5,1,1,1,0,201,290,0.000497,0,0,203,0,293
+4364,G...,...,,Palestina,,None,unknown,male,false,1,5,1,1,1,0,65,64,0.000497,0,0,26,0,294
+9669,Keleesis,Κελεησις,,00a Philadelpheia,,None,Egyptian,male,false,1,1,1,1,1,0,64,56,0.000497,0,0,25,0,101
+10489,Moschion,Μοσχίων,,00 Arsinoites? L Lower Egypt?,,None,Greek,male,false,2,7,6,0.290346,0.302025,34.157456,2,122,0.004543,0,0,36,0,2
+12907,Ptolemaios II Philadelphos,,king,,,,,male,false,5,8,6,0.305015,0.323088,130.84376,2,39,0.012798,0.5,3,36,0.5,1
+12908,Ptolemaios the son,Πτολεμαῖος,,None,,None,Greek,male,false,1,5,7,0.279205,0.289766,0,2,112,0.002272,0,0,36,0,17
+12909,Ptolemaios III Euergetes Euphrates? Tryphon,,king,100,,,Greek,male,false,3,8,6,0.387173,0.414151,814,2,112,0.047951,0.333333,1,36,0.333333,17
+16369,Glaukias,Γλαυκίας,,00 Arsinoites,,None,Greek,male,false,2,2,6,0.38699,0.413538,0,2,48,0.047544,1,1,36,1,14
+18335,...,...,,None,,None,unknown,male,false,1,5,9,0.180509,0.184596,0,2,55,0.000559,0,0,36,0,10
+35760,Polemon,Πολέμων,,Birta (Palestina),1279,Makedon,Greek,male,false,2,10,7,0.234263,0.243696,814,2,39,0.001882,0,0,36,0,1
+35771,Stratippos,Στράτιππος,,00a Philadelpheia,1279,Makedon,Greek,male,false,3,1,7,0.280841,0.292854,815,2,59,0.003589,0,0,36,0,11
+35786,Ergeus,Ἑριευς,,00 Arsinoites,1279,Makedon,Egyptian,male,false,3,11,7,0.279397,0.290441,814,2,11,0.002662,0,0,36,0,60
+35788,Neoptolemos,Νεοπτόλεμος,,00a Philadelpheia,1279,Makedon,Greek,male,false,4,15,7,0.282594,0.296535,844,2,59,0.006621,0,0,36,0,11
+71411,Xenokles,Ξενοκλῆς,,None,,None,Greek,male,false,1,5,7,0.280358,0.290911,0,2,39,0.002341,0,0,36,0,1
+389780,Exakon,Ἐξακῶν,,None,,None,Greek,male,false,1,1,7,0.281228,0.292936,0,2,122,0.002843,0,0,36,0,7
+392061,Lysagoras,Λυσαγόρας,,None,,None,Greek,male,false,1,1,1,1,1,0,63,52,0.000497,0,0,23,0,100
+392081,Kallikrates,Καλλικράτης,,None,,None,Greek,male,false,3,3,6,0.386806,0.413333,814,2,112,0.045376,0,0,36,0,74
+392100,Zenon,Ζήνων,,None,,None,Greek,male,false,1,5,7,0.280841,0.292241,0,2,59,0.002894,0,0,36,0,0
+392103,...,...,,None,,None,unknown,male,false,1,5,7,0.279014,0.28946,0,2,291,0.002159,0,0,36,0,231
+397413,...,...,,None,,None,unknown,male,false,1,1,6,0.386439,0.412515,0,2,112,0.04483,0,0,36,0,429
+407175,Flavius Hermauos,Ἑρμαυῶς,,None,,None,unknown,male,false,1,5,1,1,1,0,202,292,0.000497,0,0,204,0,295
+407176,Abramos,Ἄβραμος,,None,,None,Semitic: Hebrew,male,false,1,5,1,1,1,0,202,292,0.000497,0,0,204,0,295
+407177,Anoubis,Ἀνουβις,,None,,None,Egyptian,,false,1,5,1,1,1,0,203,293,0.000497,0,0,205,0,296
+407178,Horos,Ὡρος,,None,,None,Egyptian,male,false,1,5,1,1,1,0,203,293,0.000497,0,0,205,0,296
+428274,Aigyptos,Αἴγυπτος,,None,,None,Greek,male,false,1,1,6,0.289007,0.300184,0,2,122,0.003977,0,0,36,0,2
+457952,Haimos,Αἷμος,,None,,None,Greek?,male,false,3,15,6,0.304559,0.321963,118.94376,2,39,0.011794,0.666667,2,36,0.666667,1
+3639,,,,,,,,,,3,13,7,0.279876,0.291668,0,2,63,0.005565,1,3,37,1,0
+3061,,,,,,,,,,1,5,1,1,1,0,204,294,0.000497,0,0,206,0,297
+3470,,,,,,,,,,1,5,1,1,1,0,204,294,0.000497,0,0,206,0,297
+1242,,,,,,,,,,1,5,1,1,1,0,205,295,0.000497,0,0,207,0,298
+1765,,,,,,,,,,1,5,1,1,1,0,205,295,0.000497,0,0,207,0,298
+3325,,,,,,,,,,1,5,1,1,1,0,206,296,0.000497,0,0,208,0,299
+2274,,,,,,,,,,1,5,1,1,1,0,206,296,0.000497,0,0,208,0,299
+3349,,,,,,,,,,1,5,6,0.279684,0.290061,0,2,18,0.002213,0,0,36,0,5
+3515,,,,,,,,,,1,5,3,0.5,0.583333,0,24,79,0.000598,0,0,35,0,24
+2912,,,,,,,,,,1,5,7,0.27978,0.290687,0,2,59,0.002425,0,0,36,0,11
+348049,,,,,,,,,,1,5,6,0.289829,0.300082,0,2,166,0.003747,0,0,36,0,3
+1364,,,,,,,,,,1,5,9,0.180509,0.184596,0,2,55,0.000559,0,0,36,0,10
+432794,,,,,,,,,,1,5,1,1,1,0,84,88,0.000497,0,0,39,0,300
+294386,,,,,,,,,,1,5,2,0.666667,0.75,0,99,113,0.000547,0,0,55,0,47
+299143,,,,,,,,,,1,5,2,0.666667,0.75,0,99,113,0.000547,0,0,55,0,47
+391060,,,,,,,,,,1,5,8,0.21944,0.226253,0,2,147,0.001021,0,0,62,0,15
+391061,,,,,,,,,,3,15,7,0.280551,0.292793,0,2,147,0.006194,1,3,62,1,15
+391062,,,,,,,,,,3,15,7,0.280551,0.292793,0,2,147,0.006194,1,3,62,1,15
+391063,,,,,,,,,,3,15,7,0.280551,0.292793,0,2,147,0.006194,1,3,62,1,15
+391064,,,,,,,,,,3,15,7,0.280551,0.292793,0,2,147,0.006194,1,3,62,1,15
+391065,,,,,,,,,,3,15,7,0.280551,0.292793,0,2,147,0.006194,1,3,62,1,15
+1327,,,,,,,,,,1,5,7,0.27978,0.290687,0,2,133,0.002582,0,0,36,0,8
+4378,,,,,,,,,,1,5,7,0.279014,0.28946,0,2,145,0.002159,0,0,36,0,301
+778,,,,,,,,,,2,10,1,1,1,0,8,3,0.001103,1,1,1,1,34
+6127,,,,,,,,,,1,5,8,0.221769,0.228567,0,2,48,0.000917,0,0,36,0,6
+12929,,,,,,,,,,1,5,8,0.221769,0.228567,0,2,48,0.000917,0,0,36,0,6
+13798,,,,,,,,,,1,5,8,0.221769,0.228567,0,2,48,0.000917,0,0,36,0,6
+238708,,,,,,,,,,1,5,8,0.220389,0.227092,0,2,59,0.000794,0,0,36,0,11
+397406,,,,,,,,,,1,1,7,0.280841,0.292241,0,2,59,0.002894,0,0,36,0,430
+5926401,,,,,,,,,,2,2,6,0.386622,0.413129,0,2,112,0.047038,1,1,36,1,0

@@ -1,0 +1,29 @@
+\begin{figure}[H]
+	\centering
+	\begin{tikzpicture}[
+		n/.style={circle, draw, fill=gray!10, minimum size=7mm, inner sep=0pt},
+		lab/.style={font=\sffamily\small},
+		>=stealth, -> % directed edges
+		]
+		% --- Nodes ---
+		\node[n] (A) { };
+		\node[n, right=3.0cm of A] (B) { };
+		\node[n, below right=3.5cm of A] (C) { };
+		\node[n, below right=2.0cm of B] (D) { };
+		% --- Labels next to nodes ---
+		\node[lab, left=4pt of A] {Demetrios};
+		\node[lab, right=4pt of B] {Zenon};
+		\node[lab, right=4pt of C] {Nikadas};
+		\node[lab, right=4pt of D] {Charmos};
+		% --- Edges, one per row of the edge list ---
+		\draw[bend right=10] (A) to (B); % EdgesID 237: Demetrios to Zenon
+		\draw[bend left=10] (A) to (B); % EdgesID 593: Demetrios to Zenon
+		\draw[bend left=12] (A) to (C); % EdgesID 559: Demetrios to Nikadas
+		\draw (A) to (D); % EdgesID 2182: Demetrios to Charmos
+		\draw[bend left=12] (B) to (C); % EdgesID 585: Zenon to Nikadas
+		\draw[bend left=12] (C) to (A); % EdgesID 2181: Nikadas to Demetrios
+		\draw[bend left=12] (C) to (B); % EdgesID 278: Nikadas to Zenon
+	\end{tikzpicture}
+	\caption{Simple sketch of the Network visualization based on the social actors and interactions interpreted from P.Cair.Zen. I 59016 (TM 677).}
+	\label{fig:net-677}
+\end{figure}
